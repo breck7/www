@@ -1,0 +1,31 @@
+title Overview -- /X11
+../site.scroll
+
+h1 X11 browsers for W3
+
+p Under X11, the following possibilities exist for accessing W3 data. See the list of <a href="../Status.html">W3 products</a>.
+
+ul
+ li The Viola project provides an interface to W3 (violawww)
+ li The Erwise browser, running using Motif;
+ li The tkWWW browser using the TK toolkit
+ li The MidasWWW browser using Midas gadgets;
+ li Dan Connolly at Convex, Inc. has developped a browser under motif using Tcl. unfortunately not public domian.
+ li Dan has made available code to make Frame into a HTML editor.
+
+p Other interesting possibilities for this include building one on top of
+
+ul
+ li The Andrew toolkit (ATK) from Carnegie Mellon University. (The sources are released with X11).
+ li The TMlib library from someone at Apollo. The distribution terms are basically free. I have the code and documentation.
+ li The "interviews" C++ toolkit on top of X11
+ li The C++ wrappers for Motif which have been made sort of public (but would need licensing agreements) from univerity of Lowell.
+ li The Tcl toolkit, as used by Dan. A Tcl hypertext widget is now available from somewhere.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/X11/Overview.html">info.cern.ch/hypertext/WWW/X11/Overview.html</a>
+ addClass copyNote

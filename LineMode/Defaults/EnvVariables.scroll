@@ -1,0 +1,12 @@
+title EnvVariables -- /Defaults
+../../site.scroll
+
+h1 Environment variabales
+
+p Under unix, environment variables are used to pass information to programs to modify how they should run. They are used for <a name="1" href="Customisation.html">customizing www</a> for a particular user's requirements.
+
+p See also: VMS <a name="2" href="Installation&#95;VMS.html#3">logical names</a>, VM/CMS <a name="0" href="GlobalV.html">globalv</a>.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/EnvVariables.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/EnvVariables.html</a>
+ addClass copyNote

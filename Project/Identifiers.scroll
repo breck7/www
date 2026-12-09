@@ -1,0 +1,27 @@
+title Identifiers -- /Project
+../site.scroll
+
+h1 Identifiers
+
+p When chosing identifier names,
+
+ul
+ li Macros should be un upper case entirely unless they mimic and replace a genuine function.
+ li External names should be prefixed with HT to avoid confusion with other projects' code. Wthin the rest of the identifier, we use initial capitals a la Objective-C (e.g. HTSendBuffer).
+ li The macro SHORT&#95;NAMES is defined on systems in which external names must be unique to within 8 characters (case insesitive). If your names would clash, at the top of the .h file for a module you should include macros defining distinct short names:
+
+html
+ <pre>			#ifdef SHORT_NAMES
+ 			#define HTSendBufferHeader	HTSeBuHe
+ 			#define HTSendBuffer		HTSeBuff
+ 			#endif</pre>
+
+p (back to <a name="1" href="Coding.html">Overview</a>)
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Identifiers.html">info.cern.ch/hypertext/WWW/Project/Identifiers.html</a>
+ addClass copyNote

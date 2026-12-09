@@ -1,0 +1,12 @@
+title The Americal Association of Publishers
+../site.scroll
+
+h1 AAP
+
+p AAP stands for the American Asociation of Publishers, one of the first groups to fix on a common <a name="1" href="SGML.html">SGML</a> DTD.
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/AAP.html">info.cern.ch/hypertext/WWW/MarkUp/AAP.html</a>
+ addClass copyNote

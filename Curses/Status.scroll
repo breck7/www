@@ -1,0 +1,22 @@
+title WWW Project Status
+../site.scroll
+
+h1 Curses Browser
+
+p Assumes a character-grid terminal with cursor addressing, and provides a full-screen interface to the web.
+
+dl
+ dt Author
+ dd James Whitescarver, New Jersey Institute of Technology
+ dt Status
+ dd In beta test. A public access telnet server exists (address?)
+ dt Test site
+ dd Telnet eies2.njit.edu, login as www
+ dt More information
+ dd <a name="61" href="Release&#95;00.html">Release announcement</a>.
+ dt Related products
+ dd Other <a name="62" href="../Status.html">WWW products</a>.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Curses/Status.html">info.cern.ch/hypertext/WWW/Curses/Status.html</a>
+ addClass copyNote

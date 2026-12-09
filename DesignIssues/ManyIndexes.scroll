@@ -1,0 +1,38 @@
+title ManyIndexes -- /DesignIssues
+../site.scroll
+
+h1 Web of Indexes
+
+p In <a name="4" href="../index.html">WWW</a> , an <a name="3" href="Navigation.html#8">index</a> is a document like any other. An index may be built to cover a certain domain of information. For example, at CERN there is a <a name="1" href="http://crnvmc/FIND">CERN computer center document index</a> . There is a separate <a name="2" href="http://crnvmc/FIND/yellow?">functional telephone book index</a> . Indexes may be built by the original information provider, or by a third party as a value-added service.
+
+p Indexes may point to other indexes. An index search on one index may turn up another index in the result hit list. In this case, the following algorithm seems appropriate.
+
+h2 Index context
+
+p Most index searches nowadays, though some look like intelligent semantically aware searches, are basically associative keyword searches. That is, a document matches a search if there is a large correlation (with or without boolean operations) between the set of words it or its abstract contains and the set of words specified in the search. Let us consider extending these searches to linked indexes.
+
+p Each index has a certain context. This may be represented by a set of keywords which may be considered to apply implicitly to everything indexed. For example, in the CERN computer center documentation index, one may imagine that everything in it will be considered as pertaining to the CERN computer center. We might represent the context by the keyword list "CERN computer center documentation physics support".
+
+h2 Context narrowing
+
+p Suppose we search a general physics index with the keywords "CERN NEWSLETTER". That index may contain an entry with keyword "CERN" pointing to the CERN index. Therefore, a search on the first index will turn up the CERN index. We should then search the CERN index, but looking only for the keyword "NEWSLETTER". The keyword "CERN" is discarded, as it is assumed by the new context. In this simple model, we can assume that the contextwords could be used directly as the keywords for the index itself.
+
+p A simple algorithm, then, would be for the server to discard from a search list any keywords matching the index's context -- but is this really what we want to do? Perhaps those keywords have a more refined meaning within the context. For example, if I am looking for documents about document storage schemes at CERN, I might search the index with the keyword "documents". I don't want this to be discarded because it is in the context: I am looking for documents about documents. It is understood that we are already within the context of computer center documentation, so to ask about documentation in this context implies more than that I am looking for a document.
+
+p A more refined approach would therefore be to strip from the search those keywords which were used in order to find the index. The keyword list for the entry of one index within anotherthen reflects the change in context.
+
+h2 Context Broadening
+
+p We have discussed here only a narrowing of context, not a broadening. One can imagine also a reference to a broader context index. In this case, perhaps one should add to the search some keywords which come from the original context but were not expressed. This would be dangerous, and people would not like it as they often feel that they are expressing their request in absolute terms even when they are not. Also, they may have been trying to escape from too restricing a context.
+
+p One should also consider a search which <a name="7" href="TracingLinks.html">traces hypertext links</a> as well as using indexes.
+
+p See also: <a name="6" href="Navigation.html">Navigational techniques</a> , <a name="5" href="https://info.cern.ch/hypertext/Conferences/ECHT90/HTandIR.html">Hypertext and IR</a> ,
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/ManyIndexes.html">info.cern.ch/hypertext/WWW/DesignIssues/ManyIndexes.html</a>
+ addClass copyNote

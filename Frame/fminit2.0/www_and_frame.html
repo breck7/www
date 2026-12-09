@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>FrameMaker as a Global Hypertext Tool</title>
+ <script>/* This HTML was generated from www_and_frame.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/www_and_frame.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="I have just completed the first steps in integrating FrameMaker and the World Wide Web. You can now ">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="FrameMaker as a Global Hypertext Tool">
+ <meta property="og:description" content="I have just completed the first steps in integrating FrameMaker and the World Wide Web. You can now ">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="www_and_frame.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >WWW Meets FrameMaker</h1>
+<p id="particle9" class="scrollParagraph">I have just completed the first steps in integrating FrameMaker and the World Wide Web. You can now create, read, modify, and write web documents using FrameMaker. Soon, you should be able to use FrameMaker as a global hypertext browser.</p>
+<address>Daniel W. Connolly &lt;connolly@convex.com></address>
+<h1 id="particle13" >Theory of Operation</h1>
+<p id="particle15" class="scrollParagraph">FrameMaker supports an <a href="#MIF">interchange format</a> and an integrated conversion facility. See p. D-16 of <a href="#FrameMaker&#95;Reference">FrameMaker Reference</a> for full documentation.</p>
+<h2 id="particle17" >Reading HTML</h2>
+<p id="particle19" class="scrollParagraph">Basically, whenever you open or save a file (in MIF format), if the filename matches a suffix list, Frame invokes a shell script that can convert the file on the fly.</p>
+<p id="particle21" class="scrollParagraph">I modified the supplied <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/MifRead">MifRead</a> script to recognize HTML. Files ending with .html are filtered them through <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/fix-html.pl">fix-html.pl</a> , which brings conventional HTML files into SGML conformance. Then sgmls parses the file using <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/html.dtd">html.dtd</a> . (sgmls does a pretty good job of tolerating errors in SGML instances.)</p>
+<p id="particle23" class="scrollParagraph">Then <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/html2mml.l">html2mml.l</a> and the xlisp interpreter convert the sgmls output to Maker Markup Language. Finally, MifRead calls FrameUs mmltomif to generate the MIF file that FrameMaker will read.</p>
+<h2 id="particle25" >Writing HTML</h2>
+<p id="particle27" class="scrollParagraph">I modified the supplied <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/MifWrite">MifWrite</a> to convert MIF files saved with the .html extension to HTML. The xlisp program <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/mif2html.l">mif2html.l</a> does the whole conversion.</p>
+<h2 id="particle29" >Hypertext Constructs in Frame and WWW</h2>
+<p id="particle31" class="scrollParagraph">FrameMaker supports hypertext references using markers with MType=8 (Hypertext in the dialog box.) The active text is everyting from the marker to the next font change before and after the marker.</p>
+<p id="particle33" class="scrollParagraph">Associated with the marker is a text string. FrameMaker defines a set of hypertext commands. See p. 3-8 of <a href="#FrameMaker&#95;Reference">FrameMaker Reference</a> for details.</p>
+<p id="particle35" class="scrollParagraph">Three of the commands are supported by the www&#95;and&#95;frame package: gotolink, newlink, and message.</p>
+<p id="particle37" class="scrollParagraph">The syntax of gotolink is</p>
+<pre>gotolink filename:linkspec</pre>
+<pre>gotolink linkspec</pre>
+<pre>gotolink filename:firstpage</pre>
+<p id="particle45" class="scrollParagraph">which are translated to anchor start tags of the form:</p>
+<pre>&lt;A HREF="file:filename#linkspec"&gt;</pre>
+<pre>&lt;A HREF="#linkspec"&gt;</pre>
+<pre>&lt;A HREF="file:filename"&gt;</pre>
+<p id="particle53" class="scrollParagraph">The syntax of newlink is</p>
+<pre>newlink linkspec</pre>
+<p id="particle57" class="scrollParagraph">which I translated to</p>
+<pre>&lt;A NAME="linkspec"&gt;</pre>
+<p id="particle61" class="scrollParagraph">The syntax of message is</p>
+<pre>message clientname string</pre>
+<p id="particle65" class="scrollParagraph">which, if clientname is www, I translated to</p>
+<pre>&lt;A HREF="string"&gt;</pre>
+<p id="particle69" class="scrollParagraph">The catch is that you have to put the hypertext marker at the beginning of the anchor text. If you put it in the middle, Frame will recoginze the whole anchor, but these tools will only recognize the text between the marker and the next font change.</p>
+<p id="particle71" class="scrollParagraph">The inverse translations arenUt as fully functional. They currently map</p>
+<pre>&lt;A NAME="n" HREF="h"&gt;</pre>
+<p id="particle75" class="scrollParagraph">to</p>
+<pre>message www h</pre>
+<p id="particle79" class="scrollParagraph">The result is that target anchors are generally lost on input. This should be fixed shortly.</p>
+<h1 id="particle81" >Installation</h1>
+<h2 id="particle83" >The www&#95;and&#95;frame package</h2>
+<p id="particle85" class="scrollParagraph">The www&#95;and&#95;frame.tar.Z file will be available via anonymous ftp shortly from info.cern.ch in the pub/WWW/src directory.</p>
+<p id="particle87" class="scrollParagraph">The command</p>
+<pre>zcat www_and_frame.tar.Z | tar xvf -</pre>
+<p id="particle91" class="scrollParagraph">should properly install the package in a directory called .fminit2.0.</p>
+<h2 id="particle93" >The LISP interpreter: xlisp by David Betz</h2>
+<p id="particle95" class="scrollParagraph">Grab export.lcs.mit.edu:/contrib/winterp/xlisp/xlisp-2.1.almy.tar.Z via anonymous FTP. Then apply the patches in diffs&#95;from&#95;almy21. These patches prevent xlisp from writing diagnostics to stdout where they will be mixed in with conversion output.</p>
+<p id="particle97" class="scrollParagraph">Then build it using the included directions. You may have to tweak it a little for your system.</p>
+<p id="particle99" class="scrollParagraph">IUd like to make this package a little more ANSI/POSIX conformant if I get time. But for now, youUll have to do the typical Makefile editing.</p>
+<h2 id="particle101" >The SGML parser: sgmls by James Clark</h2>
+<p id="particle103" class="scrollParagraph">Grab ifi.uio.no:/pub/SGML/SGMLS/sgmls-0.8.tar or ftp.uu.net:/pub/text-processing/sgml/sgmls-0.8.tar.Z</p>
+<p id="particle105" class="scrollParagraph">This package is extremely high quality. It includes a configure shell script, and it is largely ANSI/POSIX compliant. It builds without modification on all the systems IUve tried.</p>
+<h1 id="particle107" >Try It Out!</h1>
+<h2 id="particle109" >Load the test file into FrameMaker</h2>
+<p id="particle111" class="scrollParagraph">Be sure you have the following requirements met first:</p>
+<ol id="particle113" ><li id="particle0" >The .fminit2.0 directory from the www&#95;and&#95;frame package is in the current directory or in your home directory.</li>
+<li id="particle1" >The suffixes file in that directory has an entry for html.</li>
+<li id="particle2" >The MifRead shell script in the fminit directory checks for html processing.</li>
+<li id="particle3" >The fix-html.pl perl script is executable and in your $PATH.</li>
+<li id="particle4" >The sgmls parser is executable and in your $PATH.</li>
+<li id="particle5" >The html.dtd file is in the current directory or accessible via the SGML&#95;PATH envariable. (See the sgmls man page for details.)</li>
+<li id="particle6" >The html2mml.l lisp program is in the current directory.</li></ol>
+<p id="particle115" class="scrollParagraph">Then start FrameMaker, chose open from the File menu and select test.html. FrameMaker will consult the suffixes file, and upon finding the html entry, it will run MifRead. MifRead will invoke fix-html.pl to bring test.html into SGML conformance. Then it will invoke sgmls to parse the file, and html2mml.l to convert the parsed SGML to Maker Markup Language. Finally, mmltomif is invoked to build an importable file.</p>
+<p id="particle117" class="scrollParagraph">You should be able to edit the file normally. Use only the paragraph tags in the catalog. You can, however, change any attributes of those tags.</p>
+<p id="particle119" class="scrollParagraph">You can add hypertext links by adding FrameMaker hypertext markers. For the marker text, the "gotolink foo:bar" and "newlink bar" syntaxes are supported. Plus, use "message www scheme&#58;//host/path#anchor" for full WWW addresses.</p>
+<p id="particle121" class="scrollParagraph">You will have to lock the file to use the hypertext links interactively. (use ESC-F-l-k to lock/unlock the file.)</p>
+<h2 id="particle123" >Save the test file in HTML format</h2>
+<p id="particle125" class="scrollParagraph">When you want to save the file, be sure these requirements are met:</p>
+<ol id="particle127" ><li id="particle0" >The MifWrite shell script is in the .fminit directory and checks for html processing.</li>
+<li id="particle1" >The xlisp interpreter is executable and in your $PATH.</li>
+<li id="particle2" >The mif2html.l lisp program is in the .fminit2.0 directory.</li></ol>
+<p id="particle129" class="scrollParagraph">Then just chose Save As... and be sure the extension is .html. Click the Maker Interchange Format option, and click OK. Frame will invoke MifWrite, which will invoke the mif2html.l lisp program.</p>
+<p id="particle131" class="scrollParagraph">The resulting file should be acceptable to the www browsers.</p>
+<h1 id="particle133" >Updates to the HTML DTD</h1>
+<p id="particle135" class="scrollParagraph">For the functionality that I implemented, no changes to the WWW code are necessary. HTML files and programs that generate HTML do require changes.</p>
+<p id="particle137" class="scrollParagraph">The FrameMaker integration is based on the premise that WWW will become an SGML compliant application. I am using <a href="http://info.cern.ch/hypertext/WWW/MarkUp/HTML.dtd">the DTD that I proposed recently</a> with some modifications to closely parallel HTML.c from the distributed code. I also consulted <a href="http://info.cern.ch/hypertext/WWW/MarkUp/HTML2.html">the proposed HTML2 definition</a> .</p>
+<p id="particle139" class="scrollParagraph">The <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/fix-html.pl">fix-html.pl</a> script should bring most existing HTML files into compliance.</p>
+<h1 id="particle141" >Future Directions</h1>
+<p id="particle143" class="scrollParagraph">The documentation for FrameMaker includes Integrating Applications with FrameMaker, which desciribes a mechanism where arbitrary RPC clients can be invoked from hypertext commands.</p>
+<p id="particle145" class="scrollParagraph">That is, the incantation</p>
+<pre>message www http://info.cern.ch/hypertext/WWW/MarkUp/HTML2.html</pre>
+<p id="particle149" class="scrollParagraph">could make an RCP call to a WWW client that would retrieve the indicated document and instruct FrameMaker to display that file.</p>
+<p id="particle151" class="scrollParagraph">This would turn FrameMaker into a global hypertext browser.</p>
+<h1 id="particle153" >To Do</h1>
+<ul id="particle155" ><li id="particle0" >Sometimes FrameMaker hides the paragraph tag in with the paragraph formatting in the MIF file. mif2html.l fails to recognize this situation. Hence the bogus &lt;/NIL> tag at the beginning of documents.</li>
+<li id="particle1" >Names of anchors are lost on conversion to MIF. This is just laziness.</li>
+<li id="particle2" >I didnUt convert FrameUs extended ASCII character set to anything sensible. Quotes will look funny.</li>
+<li id="particle3" >Traditionally, SGML systems verify documents on input and assume validity on input. This system does the reverse. I should verify output documents.</li>
+<li id="particle4" >I once had a keyboard macro rigged up for saving as MIF. ItUs kind of a pain to make about five clicks every time you want to save.</li></ul>
+<h1 id="particle157" >Bibliography</h1>
+<dl id="particle159" ><dt id="particle0" ><a name="MIF">MIF</a></dt>
+<dd id="particle1" >MIF ReferenceFrame Technology Corporation1010 Rincon CircleSan Jose, California 95131Part Number 41-01037-00April 1991</dd>
+<dt id="particle2" >FrameMaker Reference</dt>
+<dd id="particle3" >FrameMaker ReferenceFrame Technology Corporation1010 Rincon CircleSan Jose, California 95131Part Number 41-00524-00Septermber 1990</dd>
+<dt id="particle4" ></dt></dl>
+<hr>
+<p id="particle162" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Frame/fminit2.0/www<em>and</em>frame.html">info.cern.ch/hypertext/WWW/Frame/fminit2.0/www<em>and</em>frame.html</a></p>
+</body>
+</html>

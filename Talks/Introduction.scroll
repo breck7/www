@@ -1,0 +1,19 @@
+title Introduction -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 Introduction to Hypertext
+
+ul
+ li <a name="3" href="../WhatIs.html">What is it?</a>
+ li <a name="1" href="https://info.cern.ch/hypertext/History.html">History</a>
+ li <a name="2" href="https://info.cern.ch/hypertext/WWW/Talks/Informing.ps">What we do</a>
+ li <a name="4" href="https://info.cern.ch/hypertext/WWW/Talks/HTforms.html">Forms of Hypertext</a>
+ li <a name="5" href="https://info.cern.ch/hypertext/WWW/Talks/HTexamples.html">Examples</a>
+ li <a name="6" href="https://info.cern.ch/hypertext/WWW/Talks/HTproblems.html">Problems</a>
+ li <a name="7" href="https://info.cern.ch/hypertext/WWW/Talks/HTReading.html">Further Reading</a> &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="../People.html#Cailliau">RC</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/Introduction.html">info.cern.ch/hypertext/WWW/Talks/Introduction.html</a>
+ addClass copyNote

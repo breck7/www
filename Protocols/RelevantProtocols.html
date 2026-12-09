@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Protocol Specifications relevant to HyperText</title>
+ <script>/* This HTML was generated from RelevantProtocols.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/RelevantProtocols.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The a name=0 href=../index.htmlWorldWideWeb/a system can pick up information from many infor">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Protocol Specifications relevant to HyperText">
+ <meta property="og:description" content="The a name=0 href=../index.htmlWorldWideWeb/a system can pick up information from many infor">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="RelevantProtocols.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Relevant protocols</h1>
+<p id="particle9" class="scrollParagraph">The <a name="0" href="../index.html">WorldWideWeb</a> system can pick up information from many information sources, using existing protocols. Among these are file and news transfer protocols.</p>
+<h2 id="particle11" ><a name="11">File Transfer</a></h2>
+<p id="particle13" class="scrollParagraph">The file transfer protocol currently most used for accessing fairly stable public information over a wide area is "Anonymous FTP". This means the use of the internet File Transfer Protocol without authentication. As the WWW project currently operates for the sake of public information, anonymous FTP is quite appropriate, and WWW can pick up any information provided by anonymous FTP. FTP is defined in<a name="1" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc959.txt"> RFC 959</a> which includes material from many previous RFCs. (See also: <a name="2" href="../Addressing/FileAddressing.html"> file address syntax</a> ). Directories are browsed as hypertext. The browser will notice references to files which are in fact accessible as locally mounted (or on DECnet on VMS systems) and use direct access instead.</p>
+<p id="particle15" class="scrollParagraph">See also the prospero project and the <a name="10" href="https://info.cern.ch/Shift/shift0-4.dvi">shift</a> project, for more powerful file access systems.</p>
+<h2 id="particle17" >Network News</h2>
+<p id="particle19" class="scrollParagraph">The "Network News Transfer Protocol" (NNTP) is defined in<a name="3" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc977.txt"> RFC 977</a> by Kantor and Lampsley. This allows transient news information in the USENET news format to be exchanged over the internet. The format of news articles is defined in<a name="4" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc850.txt"> RFC 850, Standard for Interchange of USENET Messages</a> by Mark Horton. This in turn refers to the standard<a name="5" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc822.txt"> RFC 822</a> which defines the format of internet mail messages. News articles make good examples of hypertext, as articles contain references to other articles and news groups. News groups appear like directories, but more informative.</p>
+<h2 id="particle21" >Search and Retrieve</h2>
+<p id="particle23" class="scrollParagraph">The WWW project defines its own protocol for information transfer, called HTTP, for <a name="9" href="HTTP/AsImplemented.html">HyperText Transfer Protocol</a>. HTTP is a very simple internet protocol, similar in implementation to FTP and NNTP. The HTTP client sends a <a name="17" href="../Addressing/Addressing.html">document identifier</a> with or without search words, and the server responds with hypertext or plain text. Extensions are foreseen to allow for more elaborate queries and <a name="16" href="../DesignIssues/Formats.html#4">format negotiation</a>. The protocol runs over TCP, using one connection per document request. The browser acts as a pipeline, so that as data arrives from the server, it is presented to the reader on the fly.</p>
+<p id="particle25" class="scrollParagraph">Whilst the <a name="12" href="HTTP.html">HTTP</a> protocol provides a simple keyword search function, a famous search-and-retrieve protocol is Z39.50, and the version of it used by the <a name="13" href="https://info.cern.ch/hypertext/Products/WAIS/Overview.html">WAIS</a> project. (See also the WAIS-WWW <a name="14" href="../Daemon/WAISGate.html">gateway</a>).</p>
+<h2 id="particle27" >Gopher</h2>
+<p id="particle29" class="scrollParagraph">The Gopher distributed information system uses a lightweight <a name="15" href="https://info.cern.ch/hypertext/Gopher/gopher&#95;protocol/protocol.rtf">protocol</a> very similar to HTTP. Therefore, it is now included in every WWW client, so that the Gopher world can be browsed as part of the Web. Gopher menus are easily mapped onto hypertext links. Chances are that future versions of the Gopher and HTTP protocols will converge.</p>
+<hr>
+<p id="particle32" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html">info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html</a></p>
+</body>
+</html>

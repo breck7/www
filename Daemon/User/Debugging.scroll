@@ -1,0 +1,27 @@
+title Debugging -- /User
+../../site.scroll
+
+h1 Debugging the daemon
+
+p Suppose you think you have <a name="1" href="Installation.html">installed</a> a <a name="6" href="Guide.html">W3 server</a> but it doesn't work. That is, you have followed the <a name="2" href="Installation.html">installation instructions</a> and the test at the end fails. Here we assume you have used port 80. If you have a situation not handled by this problem-solving guide, please mail me.
+
+p Type
+
+html
+ <pre>	www http://myhost.domain:80/</pre>
+
+p What happens?
+
+ul
+ li <a name="3" href="CannotConnect.html">"Cannot connect to information server" message</a> .
+ li <a name="4" href="EmptyDoc.html">An empty document is displayed</a>
+ li <a name="7" href="NoAccess.html">A document containing the words "Document address invalid or access not authorised" is displayed</a>.
+ li <a name="5" href="BadOutput.html">A document is displayed, but not what you wanted the server to give in response to that document name</a> (/)
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/Debugging.html">info.cern.ch/hypertext/WWW/Daemon/User/Debugging.html</a>
+ addClass copyNote

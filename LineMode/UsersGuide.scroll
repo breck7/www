@@ -1,0 +1,38 @@
+title Documentation
+../site.scroll
+
+h1 Users Guide
+
+p . See the <a name="1" href="Defaults/QuickGuide.html">quick guide</a>.
+
+p General layout for the Users Guide section of documentation.<a name="0" href="https://info.cern.ch/hypertext/WWW/LineMode/Documentation.html"> Documentation should consist of </a> :
+
+h2 Product Description
+
+ul
+ li What is it ?
+ li What does it do ?
+ li What does it run on ?
+
+h2 How to use the product
+
+p Assuming that the system-wide setup has been done.
+
+ul
+ li Is there any kind of syntax needed per person ?
+ li What is the command line setup ? Are there any parameters or options ? Include some examples.
+ li Explain what commands appear within the program.
+ li Any other necessary and useful information.
+
+h2 How to install the product
+
+ul
+ li Obtaining the necessary files.
+ li Compilers required.
+ li Copying into system space.
+ li How to set a default home page.
+ li etc..
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/UsersGuide.html">info.cern.ch/hypertext/WWW/LineMode/UsersGuide.html</a>
+ addClass copyNote

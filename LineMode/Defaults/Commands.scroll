@@ -1,0 +1,58 @@
+title Commands -- /LineMode
+../../site.scroll
+
+h1 Commands
+
+p The following commands are available at the prompt within<a name="1" href="QuickGuide.html"> www</a> . Some are disabled when not applicable. All commands may be abbreviated. Case is not significant.
+
+dl
+ dt <a name="8">Help</a>
+ dd Gives a list of available commands depending on the context, the version number of the www program, and the<a name="4" href="http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html"> hypertext address</a> , (or UDI) of the document you are reading.
+ dt &lt.Return&gt.
+ dd Just hitting Return displays the next page of the current document.
+ dt &lt.number&gt.
+ dd Typing a number by itself follows the corresponding reference from the currently displayed document.
+ dt Find keywords
+ dd Queries the current index with the supplied keywords (separated by blanks). The interpretation of the keywords depends on the particular information server you're looking at. In most cases, it will search a database for entries matching the keywords, and will display the results with possibly links to further details. For more complex queries, instructions should be present in the cover page. The "Find" command can be omitted if the first keyword does not conflict with another www command.
+ dt Back
+ dd Goes back to the document you were reading before.
+ dt Home
+ dd Goes back to the first document you were reading.
+ dt Recall
+ dd Without a parameter, gives a numbered list of the documents you have visited. To select one, type "Recall" followed by the number.
+ dt <a name="2">List</a>
+ dd Gives a numbered list of the links from the current document, giving the title of the target documents (or addresses if no title). To follow a link, type the number by itself as above.
+ dt Next, Previous
+ dd Goes to the next or previous document in the list of pointers from the document that led to the current one. This is better explained with an example: suppose you are reading a document which looks like a menu, and you want to read all entries in turn. You first type "1" to read the first referred document (by following the first link), and then you type "next" or just "n" to read the next one from the menu, without actually coming back to the menu and typing "2", etc.
+ dt Go &lt.address&gt.
+ dd Goes to the document represented by the given<a name="5" href="http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html"> hypertext address</a> , which is interpreted relatively to the current document.
+ dt Up, Down
+ dd Scrolls up or down one page in the current document.
+ dt <a name="6">Source</a>
+ dd Followed by another command, causes raw source to be generated for that command. Useful for printing postscript files without formatting, with SOURCE PRINT. See <a name="7" href="SourceExamples.html">examples</a> .
+ dt Top, Bottom
+ dd Goes to the top or the bottom of the current document.
+ dt Verbose
+ dd Toggles verbose mode (for maintenance purposes).
+ dt Quit
+ dd Leaves the application.
+
+p On Unix versions, the following extra commands are available:
+
+dl
+ dt Print
+ dd Prints the current document, without the numbered document references. A background www is launched to do that, and its output is piped to the command defined by the environment variable WWW&#95;PRINT&#95;COMMAND ("lpr" by default).
+ dt &gt. file, &gt.&gt. file
+ dd Saves or appends the current document to the given file, without the numbered document references. A background www is launched to do that.
+ dt | command
+ dd Pipes the current document to the given command, without the numbered document references. A background www is launched to do that.
+ dt ! command
+ dd Executes the given shell command without leaving www.
+ dt CD (or LCD) directory
+ dd Changes the local working directory. "! cd directory" won't do this because it applies to a subshell.
+
+html <address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Commands.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Commands.html</a>
+ addClass copyNote

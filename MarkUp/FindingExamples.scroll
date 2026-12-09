@@ -1,0 +1,25 @@
+title FindingExamples -- /MarkUp
+../site.scroll
+
+h1 Finding HTML examples on the web
+
+p If you are looking for examples of HTML to copy, just browse the web for something which looks like the effect you want to achieve. Then get the source for that document, virtual or real (you may never know).
+
+p Most browsers have teh ability to give you the source text.
+
+p The line mode brower's <a name="2" href="../LineMode/Defaults/SourceExamples.html">SOURCE prefix</a> on a > or | command for example can be used, or you can use a <a name="1" href="../LineMode/Defaults/CommandLine.html#5">-source</a> option on the command line.
+
+p Some of the GUI browsers have an equivalent facility.
+
+ul
+ li Point
+
+dl
+ dt Glossary
+ dd definition
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/FindingExamples.html">info.cern.ch/hypertext/WWW/MarkUp/FindingExamples.html</a>
+ addClass copyNote

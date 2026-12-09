@@ -1,0 +1,66 @@
+title Bugs -- /WWW
+site.scroll
+
+h1 Things to be done
+
+p There are many of these ...if you have a moment, take your pick! Some of these would make good projects, or would be a way your organization could contribute to the building of the web.
+
+p There are also special lists of little things to do for each existing project such as the <a name="1" href="LineMode/Defaults/Bugs.html">line mode browser</a> , the <a name="2" href="NeXT/Implementation/Bugs.html">NeXT browser</a> , the common<a name="5" href="Library/Bugs.html"> library</a> , and the <a name="3" href="Daemon/Bugs.html">server</a> .
+
+h2 Client side
+
+dl
+ dt More clients
+ dd Clients exist for many platforms, but not all. Editors only exist on the NeXT, but will be really useful for sourcing info and group work. (Group editor?)
+ dt Search engines
+ dd Now the web of data and indexes exists, some really smart intelligent algorithms ("knowbots?") could run on it. Recursive index and link tracing, Just think...
+ dt Text from hypertext
+ dd We need a quick way to print a book from the web. (A simple method using TeX exists)
+
+h2 Server side
+
+dl
+ dt Server upgrade
+ dd Easier to install, port. Export directories as hypertext. Run shell scripts embedded in the directory for virtual documents and searches.
+ dt More Servers
+ dd See the <a name="4" href="https://info.cern.ch/hypertext/DataSources/Overview.html">list</a> of things we have thought of or been pointed to.
+ dt WAIS integration
+ dd WAIS protocol extensions to allow hypertext; HTML data type, docids to be conforming UDIs. Integrate WAIS in client too.
+ dt Integrate client and server
+ dd A client which generates HTML becomes a general purpose gateway. Especially useful for sites where general access to news, external internet, etc, is limited.
+
+h2 Other software
+
+dl
+ dt Gateways
+ dd JANET and DECnet for example. Real need.
+ dt HTTP enhancements
+ dd Format conversion, authorization, better logging information for statistics.
+ dt Mail manager
+ dd A hypertext view of a mail archive with lists of messages by author, topic, with links between messages. A friendly face on a mail archive would be a great project management tool.
+ dt HTTP enhancements
+ dd Format conversion, authorization, better logging information for statistics.
+ dt Form processing
+ dd If you can edit hypertext, you edit a hypertext form and return it. To be able to submit a form back to the server would allow special search patterns, administrative processing, electronic voting, ...
+ dt Graphic overview
+ dd Display the web from any document in a graphical form.
+
+h2 Documentation
+
+dl
+ dt Tutorials
+ dd Hypertext leading a new or prospective user through W3.
+ dt Canned demos
+ dd A hypertext path through some good represenattive places to visit. Maybe a script to make a timed presentation (with sound?).
+ dt Videos
+ dd Would save us giving so many talks!
+ dt Policy documents
+ dd Statements on NIR: collect from institutes, provide background for organizations making NIR policy decisions.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Bugs.html">info.cern.ch/hypertext/WWW/Bugs.html</a>
+ addClass copyNote

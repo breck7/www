@@ -1,0 +1,58 @@
+title WorldWideWeb Address Formats
+../site.scroll
+
+h1 W3 Naming Schemes
+
+p (See also: a <a name="6" href="../DesignIssues/Naming.html">discussion of design issues involved</a> , <a name="13" href="BNF.html">BNF syntax</a> , <a name="19" href="../index.html">W3 background</a>)
+
+p The format of a hypertext name consists of the name of the naming sub-scheme to be used, then a name in a format particular to that subscheme, then an optional anchor identifier within the document. For example, the format is for all internet-based access methods:
+
+p <a name="17">scheme</a> : // host.domain:port / path / path # anchor
+
+p A suffix # anchor id allows one to refer to a particular anchor within a document.
+
+p A suffix ? followed by words separated by + signs allows one to seach an index (see <a name="15" href="Search.html">details</a> ).
+
+p References from one document to another with a similar name may be abbreviated to a <a name="8" href="Relative.html">relative name</a> . This imposes certain restrictions on the way that the "path" is represented.
+
+p A special format is used to represent a <a name="9" href="Search.html">search on an index</a> . See also: the full <a name="12" href="BNF.html">BNF description</a> , about <a name="14" href="Escaping.html">escaping illegal characters</a> .
+
+h2 Examples
+
+html
+ <pre>         file://cernvax.cern.ch/usr/lib/WWW/defaut.html#123</pre>
+
+p This is a fully qualified file name, referring to a document in the file name space of the given internet node, and an imaginary anchor 123 within it.
+
+html
+ <pre>         #greg</pre>
+
+p This refers to anchor "greg" in the same document as that in which the name appears.
+
+h2 Naming sub-schemes
+
+p Different schemes usually use different<a name="0" href="../Protocols/RelevantProtocols.html"> protocols</a> on the network. The format of the address after the scheme name is a function of the particular scheme. In practice, all internet-based schemes have a common format for the node name and port. Schemes currently defined are as follows, with links to more details.
+
+dl
+ dt <a name="1" href="FileAddressing.html">file</a>
+ dd Access is provided to files, using whatever means the browser and/or gateways have to reach files on obscure machines.
+ dt <a name="2" href="NewsAddressing.html">news</a>
+ dd Access is provided to news articles, and newsgroups, normally using the NNTP protocol.
+ dt <a name="3" href="HTTPAddressing.html">http</a>
+ dd Access is provided to any other information using the HTTP search and retrieve <a name="16" href="../Protocols/HTTP/AsImplemented.html">protocol</a> . The internal addressing of the information system is mapped onto a W3 path.
+ dt <a name="10" href="TelnetAddressing.html">telnet</a>
+ dd Access is provided by an interactive telnet session. This is provided ONLY as an interface to other existing online systems which cannot or have not been mapped onto the W3 space.
+ dt <a name="11" href="GopherAddressing.html">gopher</a>
+ dd Access is provided using the "gopher" protocol. The gopher protocol is similar to HTTP but uses separate concepts of menus and text files rather than hypertext.
+ dt <a name="18" href="WAISAddressing.html">wais</a>
+ dd Access is provided using the WAIS adaptaion of the Z39.50 protocol.
+ dt x500
+ dd Format to be defined.
+
+p Systems (such as WAIS) which are not currently accessed directly be W3 servers may be accessed though gateways, in which case the document address is encoded within the http address of the document in the gateway. Browsers which do not have the ability to use certain protocols may (in principle) be configured to automaticaly use certain gateways for certain addressing schemes.
+
+p This will allow, for example, simple PC-based clients to follow links through X500 name servers.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/Addressing.html">info.cern.ch/hypertext/WWW/Addressing/Addressing.html</a>
+ addClass copyNote

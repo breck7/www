@@ -1,0 +1,58 @@
+title Installation -- /User
+../../site.scroll
+
+h1 Installing a daemon under inetd
+
+p The usual way to install a daemon is to either run it from the bootstrap command file (for example /etc/rc) so that it runs continuously, or to set up the internet daemon (inetd) to run it when a call comes in.
+
+p There is a csh script to do all this for BSD systems, which should be run from the directory in which you have compiled the daemon.
+
+h2 
+
+p Copy the daemon program or shell script (<a name="6" href="Guide.html"> httpd</a> in this example) into a suitable directory such as /usr/etc/httpd. Protect it from anyone writing to it except root.
+
+p Put "http" in the /etc/services file, or use the name of a specific service of your own if you want to use have a special port number.
+
+p (Exceptions: on a NeXT, see using the <a name="3" href="https://info.cern.ch/hypertext/WWW/Daemon/User/NetInfo.html">NetInfomanager</a> . On any machine running NIS (yellow pages), see specicial instructions ).
+
+p For example,
+
+html
+ <pre>www		80/tcp			# WorldWideWeb server</pre>
+
+p Put a line in the internet daemon configuration file, /etc/inetd.conf. For example,
+
+html
+ <pre>www	stream	tcp	nowait	nobody	/usr/etc/httpd		httpd -l /private/adm/httpd-log.txt</pre>
+
+p (That was all one line.) Here "www" is used as a link between the services file and inetd.conf: it could have been any identifier. "nobody" is the user name under which you want the daemon to run, which determines what privileges it has for example to read data. The inted.conf format varies from system to system so copy the format of other lines in your version.
+
+p Note: there seem to be, on the NeXT at least, a limit of 4 arguments passed across by inetd!When you have updated inted.conf, find out which process is running inetd, and send it a "HUP" signal. On BSD unix (For system V, use ps-el for ps aux) this looks like:
+
+html
+ <pre>
+ 		&gt; ps aux | grep inetd | grep -v grep
+ 		root        85   0.0  0.9 1.24M  304K ?  S     0:01 /usr/etc/inetd
+ 		&gt; kill -HUP 85
+ 		&gt;</pre>
+
+h2 Also remember for httpd:
+
+p You must make or copy a rule file /etc/httpd.conf, unless you have used the -r option to change its location, or -R to disable it.
+
+p The -r option tells the daemon which rule file to use. See <a name="1" href="RuleFile.html">rule files</a> .
+
+p If a log file is required, make sure that the user name under which the daemon is run (the 5th field in the line above) has the right to write the file.
+
+p Test the server with the line mode browser by giving its address explicitly:
+
+html
+ <pre>			www http://myhost.dom.ain:80/junkdocumentname</pre>
+
+p If it doesn't work, you have probably missed something. See notes on <a name="4" href="Debugging.html">debugging</a> .
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/Inetd.html">info.cern.ch/hypertext/WWW/Daemon/User/Inetd.html</a>
+ addClass copyNote

@@ -1,0 +1,12 @@
+title WWW Project Status
+../site.scroll
+
+h1 Browser on CERNVM: status
+
+p The <a name="65" href="../LineMode/Status.html">line mode browser</a> has been ported, but does not allow cursor selection of links. Installed on CERNVM. Mail <a name="32" href="../People.html#BernersLee">TimBL</a> for details.
+
+p (Possible using ios3270 screen output package? See also methods of<a name="16" href="http://crnvmc/FIND/PUB.PROGLIB.HELPPROG.VMPACK(X/A/H+P)"> calling VM commands from FORTRAN</a> (and hence C?). You can call C from FORTRAN. You can call FORTRAN routines from C - Jamie Shiers has the manuals for C pragmas necessary. You can to a certain extent mix C and FORTRAN.)
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/VMClient/Status.html">info.cern.ch/hypertext/WWW/VMClient/Status.html</a>
+ addClass copyNote

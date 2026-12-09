@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>WorldWideWeb Address Formats for Files</title>
+ <script>/* This HTML was generated from FileAddressing.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/FileAddressing.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The format of a hypertext reference to a file is an extension of the unix naming system. The full ex">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="WorldWideWeb Address Formats for Files">
+ <meta property="og:description" content="The format of a hypertext reference to a file is an extension of the unix naming system. The full ex">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="FileAddressing.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >W3 addresses of files</h1>
+<p id="particle9" class="scrollParagraph">The format of a hypertext reference to a file is an extension of the unix naming system. The full explicit format is:</p>
+<p id="particle11" class="scrollParagraph">file : // node / directories / name</p>
+<p id="particle13" class="scrollParagraph">The actual protocols used by the client depend on the implementation of the browser and the environment. Typically, the browser will check to see whether the node is the local node, or a node for which files are available mounted in some form of distributed file system. If neither of these are the case, then the browser may try rpc, anonymous FTP or other protocols.</p>
+<h2 id="particle15" >Examples</h2>
+<pre>         file://cernvax.cern.ch/usr/lib/WWW/defaut.html</pre>
+<p id="particle19" class="scrollParagraph">This is a fully qualified file name.</p>
+<pre>         fred.html</pre>
+<p id="particle23" class="scrollParagraph">This <a name="0" href="Relative.html">relative name</a> , used within a file, will refer to a file of the same node and directory as that file, but the name fred.html.</p>
+<h2 id="particle25" >Improvements : Directory access</h2>
+<p id="particle27" class="scrollParagraph">The final file name should be optional. If the address ends with a '/', the browser should retrieve the contents of the specified directory and generate a page of virtual hypertext pointing to its contents. In addition, it could display an information file contained in that directory, if any is present. Suggested file names to search for in order : README.html, &#42;README&#42;.html, README, &#42;README&#42;, &#42;readme&#42;.</p>
+<hr>
+<p id="particle30" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/FileAddressing.html">info.cern.ch/hypertext/WWW/Addressing/FileAddressing.html</a></p>
+</body>
+</html>

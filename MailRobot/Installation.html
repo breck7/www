@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Installing the Mail Robot</title>
+ <script>/* This HTML was generated from Installation.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Installation.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Here are the steps necessary to install the a name=0 href=Overview.htmlMail Robot/a product ">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Installing the Mail Robot">
+ <meta property="og:description" content="Here are the steps necessary to install the a name=0 href=Overview.htmlMail Robot/a product ">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Installation.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Installation</h1>
+<p id="particle9" class="scrollParagraph">Here are the steps necessary to install the <a name="0" href="Overview.html">Mail Robot</a> product on your unix system.</p>
+<h2 id="particle11" >Customisation</h2>
+<p id="particle13" class="scrollParagraph">Set up the variables in <a name="1" href="https://info.cern.ch/hypertext/WWW/MailRobot/Implementation/listserv.h">listserv.h</a> and <a name="2" href="https://info.cern.ch/hypertext/WWW/MailRobot/Implementation/CommonMakefile">CommonMakefile</a> to suit your site.</p>
+<dl id="particle15" ><dt id="particle0" >POSTMASTER</dt>
+<dd id="particle1" >The address from which messages appear to come. Why not listserv? Perhaps to prevent mail loops.</dd>
+<dt id="particle2" >SECUREWWW</dt>
+<dd id="particle3" >The executable W3 line mode browser (v1.3 or later, so as to have the -listrefs option). This is a separate product. For security, www should be writable only by root.</dd>
+<dt id="particle4" >SERVERDIR</dt>
+<dd id="particle5" >The directory in which you want to put your mailing lists and help about them.</dd></dl>
+<h2 id="particle17" >Compile the programs</h2>
+<p id="particle19" class="scrollParagraph">Everything compiled on AEM's MicroVax II running ULTRIX 3.0 then TBL's NeXT without any problem at all. Your results may vary.</p>
+<h2 id="particle21" >Create your SERVDIR</h2>
+<p id="particle23" class="scrollParagraph">wherever you specified in listserv.h. Install a HELP file, perhaps using the example-files/HELP in this directory as a template.</p>
+<h2 id="particle25" >Set up an alias "listserv"</h2>
+<p id="particle27" class="scrollParagraph">Make an alias in your /etc/aliases (or /etc/sendmail/aliases, whatever you have) that points to this program, for example:</p>
+<pre>		listserv:	"|/usr/local/mail/listserv"
+		robot:		"|/usr/local/mail/listserv"</pre>
+<h2 id="particle31" >For each mailing list</h2>
+<p id="particle33" class="scrollParagraph">Create a name.info file giving a bit of information about that mailing list. see the &#42;.info files in the example-files subdirectory.</p>
+<p id="particle35" class="scrollParagraph">Create a name file in the same directory, consisting of email addresses one to a line of subscribers to a group. If it is for a brand-new group, create an empty file. Remember that this file must be writable by the mail daemon. The name of the file is just the name of the group.</p>
+<p id="particle37" class="scrollParagraph">Depending on how you have your mailing lists set up, you may need to add an alias to the /etc/aliases file for each of the mailing lists. For example:</p>
+<pre>	real-recipes: :include:/usr/local/mail/maillists/recipes</pre>
+<p id="particle41" class="scrollParagraph">So sending mail to real-recipes actually goes to each of the subscribers listed in /usr/local/mail/maillists/recipes</p>
+<h2 id="particle43" >Install listserv</h2>
+<p id="particle45" class="scrollParagraph">Install in the appropriate directory. Edit the CommonMakefile and then</p>
+<pre>		make install</pre>
+<h2 id="particle49" >Run newaliases</h2>
+<p id="particle51" class="scrollParagraph">This gets sendmail to read the changes in /etc/aliases.</p>
+<pre>		newaliases</pre>
+<h2 id="particle55" >Try it out</h2>
+<p id="particle57" class="scrollParagraph">Send mail to listserv with body</p>
+<pre>		HELP</pre>
+<p id="particle61" class="scrollParagraph">for example.</p>
+<hr>
+<p id="particle64" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MailRobot/Installation.html">info.cern.ch/hypertext/WWW/MailRobot/Installation.html</a></p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+title WAISGate -- /Daemon
+../site.scroll
+
+h1 The W.A.I.S. - WWW gateway
+
+p This is an example of a WWW <a name="5" href="Overview.html">server</a> and a<a name="3" href="https://info.cern.ch/hypertext/Products/WAIS/Overview.html"> WAIS</a> client. It uses the common WWW daemon <a name="1" href="Overview.html#13">sources</a> and also has one extra file, <a name="2" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/WAISGate.c">WAISGate.c</a> The <a name="6" href="User/Guide.html">command line syntax</a> is the same as for the normal W3 daemon, except that a rule file is not used. (No -r or -R options).
+
+p See a summary of <a name="4" href="https://info.cern.ch/hypertext/Products/WAIS/Sources/Overview.html">some data available through the gateway</a> .
+
+h2 WSRC files
+
+p The gateway keeps a cache of WAIS "source" files. These are files
+
+p describing WAIS servers. They are normally picked up automatically by searching a "directory of servers" index. Once the gateway has picked up a desciption of a server, it uses the description to describe the server to those who follow links to it.
+
+p These source files are converted into hypertext, and are kept in the directory /usr/local/lib/WAIS under the server name, port, and database name.
+
+p To add an extra source file to this cache by hand, feed it as standard input to the ParseWSRC program.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a><p></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/WAISGate.html">info.cern.ch/hypertext/WWW/Daemon/WAISGate.html</a>
+ addClass copyNote

@@ -1,0 +1,36 @@
+title Body -- /Project
+../site.scroll
+
+h1 Function body layout
+
+p With the body of functions, this is the way we aim to do it...we're not religious about it, but consistency helps. If you think your way is smarter, you may be right but this is the way we do it.
+
+p Whatever you do, NEVER make global changes to the indentation etc in a file without agreement from me first. (It screws up diffs and cde management as well as people).
+
+h2 Indentation
+
+ul
+ li Put opening { at the end of the same line as the if, while, etc which affects the block;
+ li Align the closing brace with the START of that opening line;
+ li Indent everything between { and } by an extra 4 (FOUR) spaces.
+ li Never indent preprocessor instructions (#ifdef, etc), nor increase the indentation level on account of preprocessor instructions.
+ li Block comments should start with /&#42; in column 1, end end with &#42;/ in column 1. In between, having &#42;&#42; in column 1 is conventional but not necessary for very large comments.
+ li Comment the closing braces of conditionals and other blocks with the type of block, including the correct sense of the condition of the block being closed if there was an "else", of the function name. For example,
+
+html
+ <pre>			    if (cb[k]==0) {	/* if black */
+ 				foo = bar;
+ 			    } else {		/* if white */
+ 				foo = foobar;
+ 			    }			/* if white */
+ 			} 		/* switch on character */
+ 		    } 			/* loop on lines */
+ 		}			/* scan_lines()	*/</pre>
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Body.html">info.cern.ch/hypertext/WWW/Project/Body.html</a>
+ addClass copyNote

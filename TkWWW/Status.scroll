@@ -1,0 +1,25 @@
+title WWW Project Status
+../site.scroll
+
+dl
+ dt 
+
+h1 tkWWW Browser status
+
+p Browser for X11 using the "tk" toolkit. Can run scripts written in tk as well as browse the web.
+
+dl
+ dt Author:
+ dd Joseph Wang, joe@athena.mit.edu
+ dt Status:
+ dd Available by anonymnous FTP.
+ dt Current version;
+ dd 0.4
+ dt Future plans:
+ dd When new hypertext widget is released, upgrade to an editor.
+ dt More information:
+ dd See the <a name="45" href="https://info.cern.ch/hypertext/WWW/TkWWW/README">README</a> file,<a name="46" href="https://info.cern.ch/hypertext/WWW/TkWWW/BUGS"> Bugs</a> ,<a name="47" href="https://info.cern.ch/hypertext/WWW/TkWWW/HISTORY"> History</a> ,<a name="48" href="https://info.cern.ch/hypertext/WWW/TkWWW/COPYING"> Copying conditions</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/TkWWW/Status.html">info.cern.ch/hypertext/WWW/TkWWW/Status.html</a>
+ addClass copyNote

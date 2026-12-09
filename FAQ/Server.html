@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Server -- /FAQ</title>
+ <script>/* This HTML was generated from Server.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Server.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Whats the difference between a server and a gateway ? Which one do I need ? Whats the easiest way ">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Server -- /FAQ">
+ <meta property="og:description" content="Whats the difference between a server and a gateway ? Which one do I need ? Whats the easiest way ">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Server.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >How to create a W3 server</h1>
+<h1 id="particle9" >(Warning: page under construction)</h1>
+<h2 id="particle11" >Questions</h2>
+<p id="particle13" class="scrollParagraph">What's the difference between a server and a gateway ? Which one do I need ? What's the easiest way to create a server ? How do I customize the distributed software to my needs ? How can I write an index server ?</p>
+<h2 id="particle15" >Basics</h2>
+<p id="particle17" class="scrollParagraph">Since this FAQ came up, a lot more documentation about starting servers has come onto the web, so it might pay you too browse a bit more. There are so many ways, that it might seem complicated, but in fact most of the methods are very easy.</p>
+<p id="particle19" class="scrollParagraph"><a name="1" href="../Daemon/Overview.html">The server that we distribute</a> as WWWDaemon is in two parts: a common HTDaemon program taking care of the communications, and a variable HTRetrieve function called by HTDaemon with the significant part of the address (i.e. after host) split as argument and keywords (look at the code). The default HTRetrieve function, located in HTRetrieve.c, only knows about finding files and sending them. To make an index server, you need an HTRetrieve that knows how to query a database, or otherwise find info, from keywords supplied after the '?' in the address. It can be as simple as a 'grep' in a series of files.</p>
+<p id="particle21" class="scrollParagraph">We provide 3 example index servers built this way: VMSHelpGate, which gives access to VMS help, FindGate which gives access to a mainframe search engine called XFind, and WAISGate, which speaks the WAIS protocol to contact their search engines. You can read about all this in the Web...</p>
+<p id="particle23" class="scrollParagraph">Oh yes, the ISINDEX tag should be returned by the server to notify the client that it accepts searches.</p>
+<p id="particle25" class="scrollParagraph">Page under construction.</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle30" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FAQ/Server.html">info.cern.ch/hypertext/WWW/FAQ/Server.html</a></p>
+</body>
+</html>

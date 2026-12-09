@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Examples of HTTP daemon rule files</title>
+ <script>/* This HTML was generated from RuleExamples.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/RuleExamples.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="A basic a href=RuleFile.htmlrule file/a for the a href=Guide.htmlhttp daemon/a might loo">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Examples of HTTP daemon rule files">
+ <meta property="og:description" content="A basic a href=RuleFile.htmlrule file/a for the a href=Guide.htmlhttp daemon/a might loo">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="RuleExamples.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Rule file examples</h1>
+<p id="particle9" class="scrollParagraph">A basic <a href="RuleFile.html">rule file</a> for the <a href="Guide.html">http daemon</a> might look like this:</p>
+<pre>map    /          /welcome.html
+map    /*         /u/john/public/*
+pass   /u/john/public/*
+fail   *</pre>
+<p id="particle13" class="scrollParagraph">The first line maps the root document onto a specific document about the server.</p>
+<p id="particle15" class="scrollParagraph">The second line maps all document names onto filenames in a particular directory.</p>
+<p id="particle17" class="scrollParagraph">The third line allows access to all documenst in that directory.</p>
+<p id="particle19" class="scrollParagraph">The fouth line disallows access to all other documents. (There won't be in any in this case because of the mapping, but its wise to put in for later).</p>
+<h2 id="particle21" >Second example</h2>
+<pre>map    /            /tnotes/welcome.html
+map    /tnotes/*    /u/john/public/*
+map    /seminars/*  /u/jane/seminars/*
+pass   /u/john/public/*
+pass   /u/jane/seminars/*.html
+fail   *</pre>
+<p id="particle25" class="scrollParagraph">The first line maps the root document onto a specific document about the server. (See <a href="../../Provider/Etiquette.html">etiquette</a>)</p>
+<p id="particle27" class="scrollParagraph">The second line maps all document names starting with /tnote/ onto filenames in a particular where john maintains the technical notes. If someone else takes over the technical notes, we can change this. Here we are starting to distinguish between document names and file names. This can be carried much further if necessary, but one level of mapping is enough to allow for changes of administration of different areas.</p>
+<p id="particle29" class="scrollParagraph">The third line separately maps the seminar information into Jane's directory.</p>
+<p id="particle31" class="scrollParagraph">The third and forth line enable access to anything in John's "public" directory, and any .html file in Jane's "seminar" directory tree. Note here that the &#42; maps to any sequence INCLUDING SLASHES so all files in any subdirectory of /u/jane/seminars will be enabled so long as they end in .html.</p>
+<p id="particle33" class="scrollParagraph">The bottom line will pick up for example any attempt to use the server to access non-html files in Jane's seminar directory.</p>
+<hr>
+<p id="particle36" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/RuleExamples.html">info.cern.ch/hypertext/WWW/Daemon/User/RuleExamples.html</a></p>
+</body>
+</html>

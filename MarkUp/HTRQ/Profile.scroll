@@ -1,0 +1,70 @@
+title Profile -- /HTRQ
+../../site.scroll
+
+html <address>Last Modified 22/9/92 by RC,CTB</address>
+
+h1 Profile elements
+
+h2 AUTH
+
+p Syntax:
+
+html
+ <pre>		AUTH WHO=String PWD=String</pre>
+
+p This specifies the authorisation for the user, giving the user ID and password. Note: this ID is not the same as the one used in CLIENT: it is possible that the ID is that of a person who happens to use the client through a different user.
+
+h2 PUBKEY
+
+p Syntax:
+
+html
+ <pre>		PUBKEY KEY=String</pre>
+
+p Public key, in case the server wants to encrypt data before sending it. See a very good summary of public-key cryptosystems in practice, including key certification issues, in the <a name="1" href="https://info.cern.ch/hypertext/PGP/pgpguide.doc">documentation of PGP</a> .
+
+h2 CLIENT
+
+p Information about the person requesting the data, the user ID (which may be different from the authorisation user ID), the host (s)he's on, the email address and the organisation worked for. The syntax is
+
+html
+ <pre>		CLIENT ID=String HOST=String EMAIL=String ORG=String</pre>
+
+dl
+ dt ID
+ dd represents the user on the given host.
+ dt HOST
+ dd The full domain name of the host machine on which the client program is running.
+ dt EMAIL
+ dd The contact address for the client. Optional.
+ dt ORG
+ dd The text of the client's affiliation. Optional.
+
+p [JFG] Perhaps use standard RFC-822 fields ? X.500 needed again !
+
+p I like the EMAIL field: servers can do some direct marketing :-) More seriously, inform their regular users on data updates, discount rates, change of public key, ... [RC: in other words, junk-hypertext. Forbidden in Germany? :-) ]
+
+h2 FORMAT
+
+html
+ <pre>		FORMAT
+ 			NAME=String PENALTY=String</pre>
+
+p Describes a format the client can accept, and the penalty. Multiple instances of FORMAT add them to a list of acceptable formats.
+
+p See <a name="3" href="../../Protocols/Penalties.html">Rules for penalty calculation</a> .
+
+h2 SOFTWARE
+
+html
+ <pre>		SOFTWARE PLATFORM=String PROGRAM=String VERSION=String</pre>
+
+p Information about the client software: the platform it's being run on, the program being used and its version.
+
+p Allows servers to adapt to the "market".
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#11">CTB</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/HTRQ/Profile.html">info.cern.ch/hypertext/WWW/MarkUp/HTRQ/Profile.html</a>
+ addClass copyNote

@@ -1,0 +1,20 @@
+title (No title)
+../site.scroll
+
+h1 The Line Mode Browser
+
+p In order to cover the very large number of computer users who still do not have windows, <a name="1" href="../People.html#Pellow">Nicola Pellow</a> has written a browser for dumb terminals.
+
+ul
+ li Coventional command-line interface
+ li Makes no assumptions about terminal
+ li Numeric references [1] as in papers
+ li Same world as other browsers
+
+p (<a name="2" href="../LineMode/Browser.html"> More</a> )
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/WWW/Talks/Authors.html">TBL, RC Feb 1991</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/LineMode.html">info.cern.ch/hypertext/WWW/Talks/LineMode.html</a>
+ addClass copyNote

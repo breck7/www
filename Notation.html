@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Notation -- /WWW</title>
+ <script>/* This HTML was generated from Notation.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Notation.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="This section has three parts:">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Notation -- /WWW">
+ <meta property="og:description" content="This section has three parts:">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Notation.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Notation</h1>
+<h2 id="particle9" ><a name="1">A. BNF notation for syntax</a></h2>
+<p id="particle11" class="scrollParagraph">This section has three parts:</p>
+<p id="particle13" class="scrollParagraph">(a) a straight copy of a section of RFC #822 Standard for ARPA Internet Text Messages, August 13, 1982,</p>
+<p id="particle15" class="scrollParagraph">(b) changes and additions to (a),</p>
+<p id="particle17" class="scrollParagraph">(c) a set of rules that we use everywhere and that are listed here once.</p>
+<h2 id="particle19" >(a) NOTATIONAL CONVENTIONS</h2>
+<p id="particle21" class="scrollParagraph">This specification uses an augmented Backus-Naur Form (BNF) notation. The differences from standard BNF involve naming rules and indicating repetition and "local" alternatives.</p>
+<h3 id="particle23" >1. RULE NAMING</h3>
+<p id="particle25" class="scrollParagraph">Angle brackets</p>
+<pre>				"&lt;" and "&gt;"</pre>
+<p id="particle29" class="scrollParagraph">are not used, in general. The name of a rule is simply the name itself, rather than</p>
+<pre>				&lt;name&gt;</pre>
+<p id="particle33" class="scrollParagraph">Quotation-marks enclose literal text (which may be upper and/or lower case). Certain basic rules are in uppercase, such as SPACE, TAB, CRLF, DIGIT, ALPHA, etc. Angle brackets are used in rule definitions, and in the rest of this document, whenever their presence will facilitate discerning the use of rule names.(Note for WWW: we never use them)</p>
+<h3 id="particle35" >2. RULE1 / RULE2: ALTERNATIVES</h3>
+<p id="particle37" class="scrollParagraph">Elements separated by slash ("/") are alternatives. Therefore "foo / bar" will accept foo or bar. NOTE: this rule is changed to use the vertical bar character "|" instead of slash, since the syntax for directory paths uses slashes heavily.</p>
+<h3 id="particle39" >3. (RULE1 RULE2): LOCAL ALTERNATIVES</h3>
+<p id="particle41" class="scrollParagraph">Elements enclosed in parentheses are treated as a single element. Thus, "(elem (foo | bar) elem)" allows the token sequences "elem foo elem" and "elem bar elem".</p>
+<h3 id="particle43" >4. &#42;RULE: REPETITION</h3>
+<p id="particle45" class="scrollParagraph">The character "&#42;" preceding an element indicates repetition. The full form is:</p>
+<pre> 		&lt;l&gt;*&lt;m&gt;element</pre>
+<p id="particle49" class="scrollParagraph">indicating at least l and at most m occurrences of element. Default values are 0 and infinity so that "&#42;(element)" allows any number, including zero; "1&#42;element" requires at least one; and "1&#42;2element" allows one or two.</p>
+<h3 id="particle51" >5. [RULE]: OPTIONAL</h3>
+<p id="particle53" class="scrollParagraph">Square brackets enclose optional elements; "[foo bar]" is equivalent to "&#42;1(foo bar)".</p>
+<h3 id="particle55" >6. NRULE: SPECIFIC REPETITION</h3>
+<pre>		"&lt;n&gt;(element)"</pre>
+<p id="particle59" class="scrollParagraph">is equivalent to</p>
+<pre>		"&lt;n&gt;*&lt;n&gt;(element)"</pre>
+<p id="particle63" class="scrollParagraph">that is, exactly n occurrences of (element). Thus 2DIGIT is a 2-digit number, and 3ALPHA is a string of three alphabetic characters.</p>
+<h3 id="particle65" >7. #RULE: LISTS</h3>
+<p id="particle67" class="scrollParagraph">A construct "#" is defined, similar to "&#42;", as follows:</p>
+<pre> 		&lt;l&gt;#&lt;m&gt;element</pre>
+<p id="particle71" class="scrollParagraph">indicating at least l and at most m elements, each separated by one or more commas (","). This makes the usual form of lists very easy; a rule such as '(element &#42;("," element))' can be shown as "1#element". Wherever this construct is used, null elements are allowed, but do not contribute to the count of elements present. That is, "(element),,(element)" is permitted, but counts as only two elements. Therefore, where at least one element is required, at least one non-null element must be present. Default values are 0 and infinity so that "#(element)" allows any number, including zero; "1#element" requires at least one; and "1#2element" allows one or two.</p>
+<h3 id="particle73" >8. ; COMMENTS</h3>
+<p id="particle75" class="scrollParagraph">A semi-colon, set off some distance to the right of rule text, starts a comment that continues to the end of line. This is a simple way of including useful notes in parallel with the specifications.</p>
+<h2 id="particle77" >(b) Changes and additions</h2>
+<p id="particle79" class="scrollParagraph">1) nonterminals are written starting with a capital and having capitals at embedded word starts, as in:</p>
+<pre>		RuleOfTerminalsAndNonTerminals</pre>
+<p id="particle83" class="scrollParagraph">2) a rule is written as</p>
+<pre>		NonTerminal ::= RuleOfTerminalsAndNonTerminals</pre>
+<p id="particle87" class="scrollParagraph">3) because the slash is heavily used in directory path names, the alternatives are separated by a vertical bar "|" rather than a slash.</p>
+<p id="particle89" class="scrollParagraph">4) sometimes it is necessary to specify a layout character sequence, such as newline. We have here adopted the conventions used in C strings:</p>
+<pre>		\n	newline
+		\r	carriage-return
+		\t	tab
+		\b	backspace
+		\f	form feed</pre>
+<p id="particle93" class="scrollParagraph">5) because the angle brackets are used by SGML, we will never use angle brackets to indicate nonterminals, but always use the way of writing nonterminals given above.</p>
+<h2 id="particle95" >(c) General rules</h2>
+<p id="particle97" class="scrollParagraph">HTTP data are written in line format, ie. line breaks are significant.</p>
+<h3 id="particle99" >Line breaks</h3>
+<pre>		CrLf ::= \r\n</pre>
+<p id="particle103" class="scrollParagraph"><a name="3"> </a></p>
+<h3 id="particle105" >Strings:</h3>
+<p id="particle107" class="scrollParagraph">The purpose of a string is to allow any sequence of printable characters and the space to be transmitted. A string is a sequence of ASCII characters, written using C's notation for strings. Thus, a string is surrounded by double-quote characters and excludes control characters.</p>
+<p id="particle109" class="scrollParagraph">If a double-quote character is used inside a string, it must appear as the sequence \" (backslash followed by double quote).</p>
+<p id="particle111" class="scrollParagraph">A control character can be represented by a backslash followed by its ASCII sequence number in octal notation.</p>
+<p id="particle113" class="scrollParagraph">The NUL is not representable.</p>
+<pre></pre>
+<p id="particle117" class="scrollParagraph"><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a></p>
+<hr>
+<p id="particle120" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Notation.html">info.cern.ch/hypertext/WWW/Notation.html</a></p>
+</body>
+</html>

@@ -1,0 +1,45 @@
+title W3 project - assorted design notes
+../site.scroll
+
+h1 <a name="18">Design Notes</a>
+
+p These are points arising from discussions, etc. Note that as the design takes shape, it goes straight into the web in place. Old points remaining here only have historical value. There is also a <a name="26" href="../DesignIssues/ToBeThoughtOf.html">to-be-thought-of</a> list.
+
+p Reverse chronological order:
+
+dl
+ dt Carl's legacy
+ dd Browser: <a name="31" href="https://info.cern.ch/hypertext/WWW/LineMode/Implementation/Carl&#95;Development/Updated&#95;User&#95;Guide.html">Updates</a> , wish-list, daemon Updates, wish-list.
+ dd 
+ dt 
+ dd 
+ dt <a name="29" href="http://info.cern.ch/timbl/Public/USTrip1992/Overview.html">Tim in US</a>
+ dd An incomplete trip report...
+ dt <a name="25" href="../DesignIssues/RCcomments.html">Robert's comments on the above</a>
+ dt <a name="23" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html">WWW Data Model</a>
+ dd June 92 -- provisional
+ dt <a name="27" href="../DesignIssues/Function.html">WWW Function</a>
+ dd June 92 -- provisional
+ dt <a name="22" href="../DesignIssues/ProtocolVersions.html#11">From Version to Version</a>
+ dd June 92 -- provisional for HTTP v2
+ dt <a name="20" href="../MarkUp/HTRQ.html">HTRQ definition</a>
+ dd May 92 -- provisional for HTTP v2
+ dt <a name="13" href="../Protocols/HTTP/HTTP2.html">HTTP2 definition</a>
+ dd May 92 -- provisional
+ dt <a name="14" href="../MarkUp/HTML2.html">HTML v2 definition</a>
+ dd May 92 -- provisional
+ dt <a name="7" href="../Project/Coding.html">Coding Standards</a>
+ dd Introduced Oct 1991
+ dt <a name="8" href="../Architecture/BrowserOverview.html">New architecture</a>
+ dd The browser architecure after the changes below.
+ dt <a name="6" href="../Architecture/Browser.html">New architecture changes</a>
+ dd Architecure changes necessray in browser Oct 91
+ dt <a name="11" href="https://www1/Users/barker/hypertext/WWW/Daemon/Perf000.html">Performance of FIND server</a>
+ dd 29 May 91
+ dt <a name="17" href="../Architecture/Letter&#95;1.html">Letter Re: Still no DTD, huh?</a>
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL, RC, CTB, JFG</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/WorkingNotes/Overview.html">info.cern.ch/hypertext/WWW/WorkingNotes/Overview.html</a>
+ addClass copyNote

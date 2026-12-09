@@ -1,0 +1,24 @@
+title WWW Project Status
+../site.scroll
+
+h1 <a name="17">CERNVM server status</a>
+
+p This is a service machine running under CERNVM, written partly in C and partly in IBM's "REXX" language. The communications code, in C, calls the REXX exec.
+
+dl
+ dt Authors
+ dd <a name="4" href="../People.html#BernersLee"> TBL</a> (C language part),<a name="5" href="../People.html#Pollermann"> BP</a> (REXX)
+ dt Status:
+ dd First version working.
+ dt 
+ dd New version with FIND, Yellow Pages, NEWS available, WHO data now included (through a fudge).
+ dt 
+ dd Document format negociation still to be included.
+ dt Next milestone:
+ dd <a name="15" href="Bugs.html">bug list</a> fixed.
+ dt More information:
+ dd <a name="14" href="Overview.html"> Overview</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FIND/Status.html">info.cern.ch/hypertext/WWW/FIND/Status.html</a>
+ addClass copyNote

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTML Guide: A Complete MarkUp Set</title>
+ <script>/* This HTML was generated from complete.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/complete.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The a name=id1 href=recommended.htmlrecommended usage/a is incomplete; it only includes thos">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTML Guide: A Complete MarkUp Set">
+ <meta property="og:description" content="The a name=id1 href=recommended.htmlrecommended usage/a is incomplete; it only includes thos">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="complete.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" ><a name="top">A Complete Set of Constructs</a></h1>
+<p id="particle9" class="scrollParagraph">The <a name="id1" href="recommended.html">recommended usage</a> is incomplete; it only includes those constructs that are easy to implement and explain. This section discusses a few more constructs that allow you to do anything that can legally be done. There are <a name="id2" href="supported.html">constructs beyond these</a>, but they can all be reduced to constructs shown here.</p>
+<h2 id="particle11" ><a name="structure">Document Structure</a></h2>
+<p id="particle13" class="scrollParagraph">An HTML document is a header part followed by a BODY element.</p>
+<p id="particle15" class="scrollParagraph">The header part consists of the TITLE, ISINDEX, and NEXTID elements which each appear zero or one time in any order. (see <a name="id3" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure1.html">ISINDEX test</a>, <a name="id5" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure2.html">no title test</a>)</p>
+<p id="particle17" class="scrollParagraph">The BODY start and end tags may be omitted. They will be inferred by SGML parsers. <a name="id4" href="recommended.html">"Recommended Usage"</a> is an example of this. This entity is an example of explicitly including the BODY tags.</p>
+<p id="particle19" class="scrollParagraph">The PLAINTEXT tag signals the end of the HTML text entity, and the beginning of a non-SGML data entity. (The format of the data is governed by the MIME text/plain content type.)</p>
+<p id="particle21" class="scrollParagraph">See Also:</p>
+<ul id="particle23" ><li id="particle0" ><a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure3.html">plaintext at the beginning of a document</a></li>
+<li id="particle1" ><a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure4.html">plaintext at the beginning of the body</a></li>
+<li id="particle2" ><a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure5.html">plaintext after the body</a></li>
+<li id="particle3" ><a href="tolerated.html#id1">tolerated errors in structure</a>.</li>
+<li id="particle4" ><a href="errors.html#structure">severe errors in structure</a>.</li></ul>
+<h2 id="particle25" >Header Elements</h2>
+<h3 id="particle27" ><a name="TITLE">TITLE</a></h3>
+<p id="particle29" class="scrollParagraph">The title can have an '&lt;' character, as long as it's not followed by a '/' and a letter. See <a name="id10" href="Text.html#CDATA">the section on SGML delimiters in CDATA</a>.</p>
+<h2 id="particle31" >Body Elements</h2>
+<p id="particle33" class="scrollParagraph">The normal text content of body elements may include several kinds of markup.</p>
+<p id="particle35" class="scrollParagraph">A comment that you shouldn't see: For copyrights, RCS keywords, etc.</p>
+<p id="particle37" class="scrollParagraph">processing instruction: If you've &#95;got&#95; to stick TeX macros or something in there, use this. The sample implementation won't even tell you it's there, though.</p>
+<h3 id="particle39" >Entity References</h3>
+<p id="particle41" class="scrollParagraph">Entity references are recognized in normal body elements (anyplace #PCDATA appears in the DTD) and attribute value literals. See <a name="id11" href="Text.html#Entities">the Entities section of "Text and Markup"</a> for more details. The HTML DTD defines the following entities for characters that might otherwise be parsed as markup:</p>
+<h4 id="particle43" >HTML Entities</h4>
+<dl id="particle45" ><dt id="particle0" >Name</dt>
+<dd id="particle1" >Definition</dd>
+<dt id="particle2" >lt</dt>
+<dd id="particle3" >&lt;</dd>
+<dt id="particle4" >gt</dt>
+<dd id="particle5" >&gt;</dd>
+<dt id="particle6" >amp</dt>
+<dd id="particle7" >&amp;</dd>
+<dt id="particle8" >quot"</dt>
+<dd id="particle9" >"</dd>
+<dt id="particle10" >apos</dt>
+<dd id="particle11" >'</dd></dl>
+<h4 id="particle47" >ISO Latin-1 Characters</h4>
+<p id="particle49" class="scrollParagraph">The HTML DTD references the public text "ISO 8879:1986//ENTITIES Added Latin 1//EN" to define entities for latin-1 characters, for example G&ouml;del was a famous mathemetician.</p>
+<h2 id="particle51" >Anchors</h2>
+<h3 id="particle53" >Order and Apperance of Attributes</h3>
+<p id="particle55" class="scrollParagraph"><a href="#top">name implied</a></p>
+<p id="particle57" class="scrollParagraph"><a name="xyz">HREF implied</a></p>
+<p id="particle59" class="scrollParagraph"><a name="xyz1" href="#top">HREF before name</a></p>
+<h3 id="particle61" >Quotes In Attribute Values</h3>
+<p id="particle63" class="scrollParagraph">In order to include quotes in the value of the content-type attribute, use "&amp;quot;" and "&amp;apos;" entity references: <a name="id13" href="ftp://ifi.uio.no/pub/SGML/SGMLS/sgmls-0.8.tar">link to SGMLS software distribution with fancy content-type attribute</a></p>
+<h4 id="particle65" >Note: Interpretation of Literals</h4>
+<p id="particle67" class="scrollParagraph">Section 7.9.3 of the SGML standard states</p>
+<ul id="particle69" ><li id="particle0" >An attribute value literal is interpreted as an attribute value by replacing references within it, ignoring Ee and RS, and replacing RE or SEPCHAR with SPACE.</li></ul>
+<p id="particle71" class="scrollParagraph">For the SGML-impared, Ee is Entity End (like EOF); RS is '\n'; RE is '\r'; SEPCHAR is '\t' and SPACE is ' '.</p>
+<p id="particle73" class="scrollParagraph">Since to date there are no HTML attributes containing newlines or spaces, that is not much of an issue.</p>
+<p id="particle75" class="scrollParagraph">@@But replacement of literals is. For one thing, this creates an interaction between the syntax of URLs and SGML syntax. We could resolve this issue by removing '&amp;' from <a href="http://info.cern.ch/hypertext/WWW/Addressing/BNF.html#xalpha">the URL syntax</a> .</p>
+<h3 id="particle77" >Headings</h3>
+<p id="particle79" class="scrollParagraph">Six levels of headings are defined:</p>
+<h4 id="particle81" >Level four heading</h4>
+<h4 id="particle83" >Another level four heading. It's long. It's only conventional and suggested that lines be less than 72 characters long. It's certainly not specified, defined, or required.</h4>
+<h5>Level five heading</h5>
+<h6>Level six heading</h6>
+<h3 id="particle89" >Paragraphs</h3>
+<p id="particle91" class="scrollParagraph">Normal paragraphs consist of text consisting of words, sentences, and other stuff. Line breaks are not significant. This is still the first paragraph of this section.</p>
+<p id="particle93" class="scrollParagraph">Here's the second paragraph. It's long. It's only conventional and suggested that lines be less than 72 characters long. It's certainly not specified, defined, or required.</p>
+<p id="particle95" class="scrollParagraph">A P tag isn't needed between a paragraph and some other element, like a heading.</p>
+<h3 id="particle97" >Ordered lists</h3>
+<p id="particle99" class="scrollParagraph">These are for things like lists of steps, where the order is significant.</p>
+<ol id="particle101" ><li id="particle0" >This is the first item of an unordered list.</li>
+<li id="particle1" >This is the second item. It's kinda long, and should wrap around on most screens.</li>
+<li id="particle2" >This is the third item.</li>
+<li id="particle3" >This is the fourth and final item.</li></ol>
+<h3 id="particle103" >Case of names is not significant: different cases</h3>
+<h3 id="particle105" >Case of names is not significant: both lower case</h3>
+<h3 id="particle107" >TYPEWRITER</h3>
+<p id="particle109" class="scrollParagraph">Anything you could put on a typewriter (or an ASCII display device, more precicesly) can be represented in a TYPEWRITER element: Tags: &lt;start&gt; &lt;/end&gt; Entity references: &amp;lt; &amp;amp; Tables made from tabs: col 1 col 2 col 3 col 4 1 3 4 2 3 4 1 2 3 4 Plus, you can use <a name="id14" href="recommended.html">hypertext links.</a> Linebreaks &#95;are&#95; significant. There should be three blank lines from here to here. The ASCII Horizontal Tab (HT) character should be interpreted as the smallest positive nonzero number of spaces which will leave the number of characters so far on the line as a multiple of 8. Its use is not recommended however.</p>
+<h2 id="particle111" >Literal Text Elements</h2>
+<pre>Comment declaration as data follows:
+&lt;!-- this would be a comment in PCDATA. It's data in RCDATA. --&gt;
+
+Markup declaration as data follows:
+&lt;!this would be an markup delcaration, which would be an
+error in PCDATA. It's data in RCDATA.&gt;
+
+Start tag follows:
+&lt;start&gt; tags are fine!
+&amp; as long as it's not followed by a letter or '#', it's fine!
+&amp;# is even ok, unless it's followed by a letter or a number.</pre>
+<p id="particle115" class="scrollParagraph">Tabs in XMP content:</p>
+<pre>This is literal text with tabs.		THESE	        words
+should line up under			THESE		words.</pre>
+<hr>
+<p id="particle120" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/complete.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/complete.html</a></p>
+</body>
+</html>

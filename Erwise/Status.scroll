@@ -1,0 +1,21 @@
+title WWW Project Status
+../site.scroll
+
+dl
+ dt 
+
+h1 Status of <a name="36">"Erwise" browser</a>
+
+p A multifont multiwindow browser. Editor features may be introduced later. Neat formatting.
+
+dl
+ dt Authors:
+ dd The <a name="37" href="../People.html#9">OHT-Erwise</a> (sic) team in Helsinki.
+ dt Status:
+ dd Extremely pre-documented (in Finish). Serious coding started around 1-March 1992. Alpha release available by anonymous FTP from info.cern.ch -- binaries only (sun4 works, decstation too, display requires motif) as of 15 April 1992. Source code released see www-talk August 92. No support
+ dt More information:
+ dd <a name="41" href="https://info.cern.ch/hypertext/Erwise/Review.html"> Review</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Erwise/Status.html">info.cern.ch/hypertext/WWW/Erwise/Status.html</a>
+ addClass copyNote

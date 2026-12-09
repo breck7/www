@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HyperText Design Issues: Link types</title>
+ <script>/* This HTML was generated from LinkTypes.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/LinkTypes.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="See a name=3 href=Topology.html#4discussion of whether links should be typed/a .">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HyperText Design Issues: Link types">
+ <meta property="og:description" content="See a name=3 href=Topology.html#4discussion of whether links should be typed/a .">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="LinkTypes.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Link Types</h1>
+<p id="particle9" class="scrollParagraph">See <a name="3" href="Topology.html#4">discussion of whether links should be typed</a> .</p>
+<p id="particle11" class="scrollParagraph">Descriptive (normal) link types are mainly for the benefit of users and tracing, and graphics representation algorithms. Some link types for example express relationships between the things described by two nodes.</p>
+<p id="particle13" class="scrollParagraph">A Is part of B / B includes A</p>
+<p id="particle15" class="scrollParagraph">A Made B / B is made by A</p>
+<p id="particle17" class="scrollParagraph">A Uses B / B is used by A</p>
+<p id="particle19" class="scrollParagraph">A refers to B / B is referred to by A</p>
+<h2 id="particle21" >Magic link types</h2>
+<p id="particle23" class="scrollParagraph">These have a significance known to the system, and may be treated in special ways. Many of these relate whole nodes, rather than particular anchors within them. (See also <a name="4" href="Topology.html#12">multiended links</a> and predicate logic) Suggestions:</p>
+<h2 id="particle25" >UseIndexThe destination is the related index for a search by a user reading this document who asks for an index search function.</h2>
+<p id="particle27" class="scrollParagraph">A document may have any number of index links, causing several indexes top be searched in a client-defined manner.</p>
+<h2 id="particle29" >UseGlossaryThe destination of the link is an index which should be used to resiolve glossary queries in the document. (Typically, a double-clik on a word which is not within an anchor).</h2>
+<p id="particle31" class="scrollParagraph">A document may have any number of glossary links.</p>
+<h2 id="particle33" >AnnotationThe information in the destination node is additional to that in the source node, and may be viewed at the same time. It may be filtered out (as a function of author?).</h2>
+<p id="particle35" class="scrollParagraph">Annotation is used by one person to write the equivalent of "margin notes" or other criticism on another's document, for example.</p>
+<p id="particle37" class="scrollParagraph"><a name="2" href="TracingLinks.html">Tracing</a> may ignore annotations when generating trees or sequences.</p>
+<h2 id="particle39" >Embedded informationIf this link is followed, the node at the end of it is embedded into the display of the source node. This is supported by Guide, but not many other systems. It is used, in effect, by those systems (VAX/notes under Decwindows, Microsoft Word) which allow "Outlining" -- expanding a tree bit by bit.</h2>
+<p id="particle41" class="scrollParagraph">The browser has a more difficult job to do if this is supported.</p>
+<h2 id="particle43" >person described by node A is author of node B</h2>
+<p id="particle45" class="scrollParagraph">This information can be used for protection, and informing authors of interest, for sending mail to authors, etc.</p>
+<h2 id="particle47" >person described by node A is interested in node B</h2>
+<p id="particle49" class="scrollParagraph">This information can be used for informing readers of changes.</p>
+<h2 id="particle51" ><a name="1">Node A is in fact a previous version of node B</a></h2>
+<h2 id="particle53" >Node A is in fact a set of differences between B and its previousversion. This information will probably not be stored as nodes, but be generated from regular diff files. or some other delta method.</h2>
+<hr>
+<p id="particle56" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/LinkTypes.html">info.cern.ch/hypertext/WWW/DesignIssues/LinkTypes.html</a></p>
+</body>
+</html>

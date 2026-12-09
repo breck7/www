@@ -1,0 +1,47 @@
+title Customisation -- /Defaults
+../../site.scroll
+
+h1 Customizing www
+
+p Customizing <a name="7" href="QuickGuide.html">www</a> 's behaviour is done with environment variables or their equivalent.
+
+p "<a name="11" href="EnvVariables.html"> Environment variable</a> " is a unix term. On VMS you should use a <a name="3" href="Installation&#95;VMS.html#3">logical name</a> . Under VM/CMS use a <a name="10" href="GlobalV.html">global variable</a> .
+
+p You can also customise www by defining your own "www" command to invoke www with certain <a name="2" href="CommandLine.html">command line options</a> set, such as the page length. See also how to make <a name="8" href="Shortcuts.html">shortcut commands (aliases)</a> .
+
+p A list of things you can customize with environment variables (or local equivalents) are as follows:-
+
+h2 <a name="9">WWW&#95;HOME</a>
+
+p The address of the first document to start with if you run www without a document name on the command line. For example, you can set it to
+
+html
+ <pre>	    http://info.cern.ch/hypertext/WWW/LineMode/Defaults/default.html</pre>
+
+p if you want to always use the home page on the CERN information server.
+
+p As the <a name="6" href="QuickGuide.html">line mode browser</a> is installed, it comes with a default copy of that home page, frozen at the time when the distribution was made. That page has (right at the bottom) a link back to the current version on our server. If you are installing www without privileges, you may not be able to install the home page, and so you will have to set WWW&#95;HOME to point to a local copy of the file, or to our server.
+
+p You can customize www to start at a page of your choice. You can write your own page, or use someone else's. All you have to do is to set the environment variable WWW&#95;HOME to the www address of your preferred home page. (When you are using www, you can see what an address looks like by typing help when you are reading a document - it tells you the address of that node).
+
+h2 NNTPSERVER
+
+p See how to set up the <a name="5" href="NewsServer.html">news server's address</a> .
+
+h2 <a name="12">WWW&#95;PRINT&#95;COMMAND</a>
+
+p Unix only. A quoted printf-style format string for the system command you wish to invoke with the www PRINT command. This should contain one %s marker where www should put the name of the document to be printed. The default is
+
+html
+ <pre>			www -n -na -p66 '%s' | lpr</pre>
+
+p (The single quotes around the %s are necessary in case the address contains shell metacharacters. When you define this variable, you may of course have to enclose the whole thing in double quotes, e.g.
+
+html
+ <pre>	setenv WWW_PRINT_COMMAND "www -n -na -p66 '%s' | lpr"</pre>
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Customisation.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Customisation.html</a>
+ addClass copyNote

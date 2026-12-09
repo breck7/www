@@ -1,0 +1,44 @@
+title RCcomments -- /DesignIssues
+../site.scroll
+
+h1 Comments on ideas from <a name="2" href="http://zippy.lcs.mit.edu:8000/timbl/trip/AtMIT/Overview.html#4">Tim's MIT stay</a>
+
+p Library 2000: persistence of information is important. It's my most important criterion for choosing the next office system: can you transfer the data to it?
+
+p Nice clean UDI camp: the UDI is a name for the query. If the query can be derived from the name somehow, and without implying a particular software tool to be used, so much the better. But think of persistence of information: do you want names to be compatible with SQL for the next century?
+
+p Quoting scheme: see <a name="1" href="https://info.cern.ch/hypertext/WWW/DesignIssues/ProtocolProblems.html#2">proposal</a> .
+
+p Commercial viewpoint: I hope this does not offend Brewster, but I hope, probably in vain, that the commercialists will stay out of the Web world. Selling information is like selling air and water to me, though of course you need to pay the people who provide the information. Your comment already points out some of the bad side-effects of selling per access, or worse, tariffs per type of information or per item! Like: today's newspaper is 10CHF because there is this item in it which everyone wants to know about.
+
+p Freezing queries: why do we need the distinction? Is a frozen copy a query from a frozen data base or a stored copy of the results of a live query? in the latter case, the UDI is just the UDI anyway.
+
+p Date information: surely important, but if you query, say, libraries, then it might be much more complex.
+
+p Argo etc. Are there people interested in the consortium idea?
+
+p On <a name="3" href="http://zippy.lcs.mit.edu:8000/timbl/trip/AtMIT/UPenn/Meeting.html">Argo requirements</a> :
+
+p Form filling: here we go into a real can of horrible worms. I think this is a perfect case for a next layer. The UDI will simply explode and not live very long. See <a name="4" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html#2">indirect nodes</a> .
+
+p Multiple formats: of course, but the example is bad: surely one can persuade the bus lines to provide the machine readable form somehow...(at least in the future)
+
+p Application launching: Yes.
+
+p Complex interaction: the web should get you to the information, nothing less but nothing more. Then one could launch an application based on EDI to provide the bookstore's form and make the order.
+
+p Client history: Maps are certainly needed.
+
+p Client software update: notification of version differences does not need to be part of the protocol, the version numbers fly across with each access. Servers should never be concerned with versions of browsers, (only of the HTTP protocol), Browsers can have very different functions from one version to the next without using a different protocol version. This is a non-issue.
+
+p Forwarding: see <a name="5" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html#2">indirect nodes.</a>
+
+p Native interfaces: the question is not so much whether that is powerful enough as whether that is maintainable.
+
+p Self-contained browser: true, but it makes for a big application, and may not do as good a job as native converters which can be launched. The configuration problem can certainly be solved, and it may be easier than building and maintaining built-in format handling which may never be completely compatible.
+
+p <a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/RCcomments.html">info.cern.ch/hypertext/WWW/DesignIssues/RCcomments.html</a>
+ addClass copyNote

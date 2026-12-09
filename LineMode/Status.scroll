@@ -1,0 +1,22 @@
+title WWW Project Status
+../site.scroll
+
+h1 <a name="42">Line Mode Browser Status</a>
+
+p This program gives WWW readership to anyone with a dumb terminal. Although it cannot be as flashy as a windows implementation, it covers a wide class of users who do still not have window facilities.
+
+dl
+ dt Authors
+ dd <a name="8" href="../People.html#Pellow"> NP</a> , <a name="24" href="../People.html#BernersLee">TBL</a>
+ dt Status:
+ dd Undergoing steady feature addition, but basically stable. Try it by telnet info.cern.ch (no user or password)
+ dt <a name="51">Platforms</a>
+ dd Almost anything. All unix systems, VMS with any flavour of TCP/IP, VM/CMS, PC (any reasonable socket library), MVS, (even the Mac).
+ dt Next target:
+ dd See <a name="25" href="Defaults/Features.html">features list</a> for ongoing history.
+ dt More information:
+ dd <a name="20" href="Defaults/QuickGuide.html">User Documentation</a> ,<a name="10" href="Defaults/Bugs.html"> Prioritzed list of things to be done</a> , <a name="61" href="Internals.html">Internals</a>.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Status.html">info.cern.ch/hypertext/WWW/LineMode/Status.html</a>
+ addClass copyNote

@@ -1,0 +1,153 @@
+title HTML Guide: A Complete MarkUp Set
+../../site.scroll
+
+h1 <a name="top">A Complete Set of Constructs</a>
+
+p The <a name="id1" href="recommended.html">recommended usage</a> is incomplete; it only includes those constructs that are easy to implement and explain. This section discusses a few more constructs that allow you to do anything that can legally be done. There are <a name="id2" href="supported.html">constructs beyond these</a>, but they can all be reduced to constructs shown here.
+
+h2 <a name="structure">Document Structure</a>
+
+p An HTML document is a header part followed by a BODY element.
+
+p The header part consists of the TITLE, ISINDEX, and NEXTID elements which each appear zero or one time in any order. (see <a name="id3" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure1.html">ISINDEX test</a>, <a name="id5" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure2.html">no title test</a>)
+
+p The BODY start and end tags may be omitted. They will be inferred by SGML parsers. <a name="id4" href="recommended.html">"Recommended Usage"</a> is an example of this. This entity is an example of explicitly including the BODY tags.
+
+p The PLAINTEXT tag signals the end of the HTML text entity, and the beginning of a non-SGML data entity. (The format of the data is governed by the MIME text/plain content type.)
+
+p See Also:
+
+ul
+ li <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure3.html">plaintext at the beginning of a document</a>
+ li <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure4.html">plaintext at the beginning of the body</a>
+ li <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/structure5.html">plaintext after the body</a>
+ li <a href="tolerated.html#id1">tolerated errors in structure</a>.
+ li <a href="errors.html#structure">severe errors in structure</a>.
+
+h2 Header Elements
+
+h3 <a name="TITLE">TITLE</a>
+
+p The title can have an '&lt;' character, as long as it's not followed by a '/' and a letter. See <a name="id10" href="Text.html#CDATA">the section on SGML delimiters in CDATA</a>.
+
+h2 Body Elements
+
+p The normal text content of body elements may include several kinds of markup.
+
+p A comment that you shouldn't see: For copyrights, RCS keywords, etc.
+
+p processing instruction: If you've &#95;got&#95; to stick TeX macros or something in there, use this. The sample implementation won't even tell you it's there, though.
+
+h3 Entity References
+
+p Entity references are recognized in normal body elements (anyplace #PCDATA appears in the DTD) and attribute value literals. See <a name="id11" href="Text.html#Entities">the Entities section of "Text and Markup"</a> for more details. The HTML DTD defines the following entities for characters that might otherwise be parsed as markup:
+
+h4 HTML Entities
+
+dl
+ dt Name
+ dd Definition
+ dt lt
+ dd &lt;
+ dt gt
+ dd &gt;
+ dt amp
+ dd &amp;
+ dt quot"
+ dd "
+ dt apos
+ dd '
+
+h4 ISO Latin-1 Characters
+
+p The HTML DTD references the public text "ISO 8879:1986//ENTITIES Added Latin 1//EN" to define entities for latin-1 characters, for example G&ouml;del was a famous mathemetician.
+
+h2 Anchors
+
+h3 Order and Apperance of Attributes
+
+p <a href="#top">name implied</a>
+
+p <a name="xyz">HREF implied</a>
+
+p <a name="xyz1" href="#top">HREF before name</a>
+
+h3 Quotes In Attribute Values
+
+p In order to include quotes in the value of the content-type attribute, use "&amp;quot;" and "&amp;apos;" entity references: <a name="id13" href="ftp://ifi.uio.no/pub/SGML/SGMLS/sgmls-0.8.tar">link to SGMLS software distribution with fancy content-type attribute</a>
+
+h4 Note: Interpretation of Literals
+
+p Section 7.9.3 of the SGML standard states
+
+ul
+ li An attribute value literal is interpreted as an attribute value by replacing references within it, ignoring Ee and RS, and replacing RE or SEPCHAR with SPACE.
+
+p For the SGML-impared, Ee is Entity End (like EOF); RS is '\n'; RE is '\r'; SEPCHAR is '\t' and SPACE is ' '.
+
+p Since to date there are no HTML attributes containing newlines or spaces, that is not much of an issue.
+
+p @@But replacement of literals is. For one thing, this creates an interaction between the syntax of URLs and SGML syntax. We could resolve this issue by removing '&amp;' from <a href="http://info.cern.ch/hypertext/WWW/Addressing/BNF.html#xalpha">the URL syntax</a> .
+
+h3 Headings
+
+p Six levels of headings are defined:
+
+h4 Level four heading
+
+h4 Another level four heading. It's long. It's only conventional and suggested that lines be less than 72 characters long. It's certainly not specified, defined, or required.
+
+html <h5>Level five heading</h5>
+
+html <h6>Level six heading</h6>
+
+h3 Paragraphs
+
+p Normal paragraphs consist of text consisting of words, sentences, and other stuff. Line breaks are not significant. This is still the first paragraph of this section.
+
+p Here's the second paragraph. It's long. It's only conventional and suggested that lines be less than 72 characters long. It's certainly not specified, defined, or required.
+
+p A P tag isn't needed between a paragraph and some other element, like a heading.
+
+h3 Ordered lists
+
+p These are for things like lists of steps, where the order is significant.
+
+ol
+ li This is the first item of an unordered list.
+ li This is the second item. It's kinda long, and should wrap around on most screens.
+ li This is the third item.
+ li This is the fourth and final item.
+
+h3 Case of names is not significant: different cases
+
+h3 Case of names is not significant: both lower case
+
+h3 TYPEWRITER
+
+p Anything you could put on a typewriter (or an ASCII display device, more precicesly) can be represented in a TYPEWRITER element: Tags: &lt;start&gt; &lt;/end&gt; Entity references: &amp;lt; &amp;amp; Tables made from tabs: col 1 col 2 col 3 col 4 1 3 4 2 3 4 1 2 3 4 Plus, you can use <a name="id14" href="recommended.html">hypertext links.</a> Linebreaks &#95;are&#95; significant. There should be three blank lines from here to here. The ASCII Horizontal Tab (HT) character should be interpreted as the smallest positive nonzero number of spaces which will leave the number of characters so far on the line as a multiple of 8. Its use is not recommended however.
+
+h2 Literal Text Elements
+
+html
+ <pre>Comment declaration as data follows:
+ &lt;!-- this would be a comment in PCDATA. It's data in RCDATA. --&gt;
+ 
+ Markup declaration as data follows:
+ &lt;!this would be an markup delcaration, which would be an
+ error in PCDATA. It's data in RCDATA.&gt;
+ 
+ Start tag follows:
+ &lt;start&gt; tags are fine!
+ &amp; as long as it's not followed by a letter or '#', it's fine!
+ &amp;# is even ok, unless it's followed by a letter or a number.</pre>
+
+p Tabs in XMP content:
+
+html
+ <pre>This is literal text with tabs.		THESE	        words
+ should line up under			THESE		words.</pre>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/complete.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/complete.html</a>
+ addClass copyNote

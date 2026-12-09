@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTML Guide: Recommended Usage</title>
+ <script>/* This HTML was generated from recommended.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/recommended.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="This part of a href=MarkUp.htmlthe HTML Reference/a shows recommended usage. These constructs ">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTML Guide: Recommended Usage">
+ <meta property="og:description" content="This part of a href=MarkUp.htmlthe HTML Reference/a shows recommended usage. These constructs ">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="recommended.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Recommended HTML Usage</h1>
+<p id="particle9" class="scrollParagraph">This part of <a href="MarkUp.html">the HTML Reference</a> shows recommended usage. These constructs are recommended because</p>
+<ul id="particle11" ><li id="particle0" >They conform to the SGML definition of HTML</li>
+<li id="particle1" >They are straightforward to implement</li>
+<li id="particle2" >They work on most existing browsers</li></ul>
+<p id="particle13" class="scrollParagraph">This section contains many suggestions, rules of thumb, and the like. Where the suggestions are not equivalent to <a name="id1" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>, the words "should," "may," etc. are linked to futher explanation.</p>
+<h2 id="particle15" >Structure of an HTML document</h2>
+<p id="particle17" class="scrollParagraph">An HTML document <a name="id2" href="complete.html#structure">should</a> start with a <a href="#TITLE">TITLE element</a>.</p>
+<p id="particle19" class="scrollParagraph">If the document is searchable, an <a name="id3" href="#ISINDEX">ISINDEX</a> element should come next.</p>
+<p id="particle21" class="scrollParagraph">After any TITLE and ISINDEX elements comes the BODY, which <a name="id4" href="tolerated.html#id1">should</a> start with an H1 element, followed by other elements character data.</p>
+<p id="particle23" class="scrollParagraph">See also: <a name="id13" href="tolerated.html#structure">tolerated structural errors</a>, <a name="id14" href="errors.html#structure">severe structural errors</a>.</p>
+<h2 id="particle25" >Header Elements</h2>
+<h3 id="particle27" ><a name="TITLE">TITLE</a></h3>
+<p id="particle29" class="scrollParagraph">The TITLE element should identify the document in a fairly wide context. Its content should fit on one line: it should be less than 72 characters with no linebreaks. It <a name="id5" href="complete.html#TITLE">should </a> not contain any '&lt;' characters.</p>
+<p id="particle31" class="scrollParagraph">The title may be used to identify the node in a history list, to label the window displaying the node, etc. It is not normally displayed in the text of a document itself. Contrast titles with <a href="#headings">headings </a>.</p>
+<h3 id="particle33" ><a name="ISINDEX">ISINDEX</a></h3>
+<p id="particle35" class="scrollParagraph">The presence of the ISINDEX element indicates the document is searchable.</p>
+<h2 id="particle37" >Body Elements</h2>
+<p id="particle39" class="scrollParagraph">Within the content of these elements, the characters '&lt;', '&gt;', and '&amp;' signal markup <a name="id12" href="Text.html#PCDATA">in many cases</a>. They <a name="id6" href="supported.html#delimiters">should </a> be written as "&amp;lt;", "&amp;gt;", and "&amp;amp;" respectively, to prevent this.</p>
+<h3 id="particle41" >Anchors</h3>
+<p id="particle43" class="scrollParagraph">A span of text can be marked as an anchor. Anchors can be used as the source of a hypertext link:</p>
+<p id="particle45" class="scrollParagraph">Choose <a href="tolerated.html">this</a> to view a neighbor document.</p>
+<p id="particle47" class="scrollParagraph">... or as the destination:</p>
+<p id="particle49" class="scrollParagraph"><a name="Fred">Fred Flinstone</a></p>
+<p id="particle51" class="scrollParagraph">See also: <a name="id15" href="tolerated.html#A">tolerated errors in anchors</a>, <a name="id16" href="errors.html#a">severe errors in anchors</a>.</p>
+<h3 id="particle53" ><a name="headings">Headings</a></h3>
+<p id="particle55" class="scrollParagraph">Headings are used to break the body into sections and subsections. Several levels of headings are defined:</p>
+<h4 id="particle57" >Level four headings are for sub-sub-sub headings</h4>
+<h3 id="particle59" >Paragraphs</h3>
+<p id="particle61" class="scrollParagraph">Text that isn't marked up as some other element forms a paragraph.</p>
+<p id="particle63" class="scrollParagraph">Normal paragraphs consist of text consisting of words, sentences, and other stuff. Line breaks have no significance except to separate words. This is still the first paragraph of this section.</p>
+<p id="particle65" class="scrollParagraph">This is the second paragraph. Paragraphs are separated by P elements. HTML is relatively flat, and paragraph breaks are not allowed inside lists, headers, anchors, etc.</p>
+<h3 id="particle67" >Lists</h3>
+<ul id="particle69" ><li id="particle0" >This is the first item of an unordered list.</li>
+<li id="particle1" >This is the second item. It's kinda long, and should wrap around on most screens.</li>
+<li id="particle2" >This is the third item. It's only one paragraph, but it's got a paragraph tag at the end.</li>
+<li id="particle3" >This is the fourth and final item.</li></ul>
+<h3 id="particle71" >Glossaries</h3>
+<dl id="particle73" ><dt id="particle0" >term</dt>
+<dd id="particle1" >definition</dd>
+<dt id="particle2" >another term</dt>
+<dd id="particle3" >and its definition, which is long enough that it should wrap around on most screens.</dd></dl>
+<h3 id="particle75" >Address</h3>
+<p id="particle77" class="scrollParagraph">The address element indicates the author or source of the document:</p>
+<address>DWC connolly@convex.com</address>
+<h3 id="particle81" >TYPEWRITER</h3>
+<p id="particle83" class="scrollParagraph">The TYPEWRITER element is used for characters that have already been formatted for a typewriter-like device. Markup is recognized in this element just as in the normal body paragraphs. But after processing tags and entity references, the data is displayed as on a typewriter, rather than using typesetting conventions.</p>
+<p id="particle85" class="scrollParagraph">Line breaks are significant, and characters are rendered in a fixed-width font to preserve horizontal formatting.</p>
+<p id="particle87" class="scrollParagraph">For example, a portion of a man page might look like:</p>
+<p id="particle89" class="scrollParagraph">NOTES cat is able to correctly access files larger that two giga- bytes in size. SEE ALSO <a name="id7" href="man:/1/cp">cp(1)</a>, <a name="id8" href="man:/1/ex">ex(1)</a>, <a name="id9" href="man:/1/more">more(1)</a>, <a name="id10" href="man:/1/pr">pr(1)</a>, <a name="id11" href="man:/1/tail">tail(1)</a></p>
+<h2 id="particle91" >Literal Text Elements</h2>
+<h3 id="particle93" >XMP and LISTING</h3>
+<p id="particle95" class="scrollParagraph">These elements are used when you want to type the characters into the source document and have them show up in the output just like you typed them.</p>
+<p id="particle97" class="scrollParagraph">These elements act much like the TYPEWRITER element, but because markup is not recognized in their content, some character sequences can't be represented (SGML end tags, for example.) On the other hand, you don't have to meticulously mark up all the special characters.</p>
+<pre>You can draw pictures    /\
+ in example elements    /  \
+    see:                \__/</pre>
+<pre>This is literal text. THIS word
+should line up under  THIS word.
+
+There should be exactly three blank lines between here
+
+
+
+and here.</pre>
+<p id="particle103" class="scrollParagraph">These elements are the source of the most errors in HTML implementations. They should be used only for simple examples that don't contiain SGML markup constructs.</p>
+<hr>
+<p id="particle106" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/recommended.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/recommended.html</a></p>
+</body>
+</html>

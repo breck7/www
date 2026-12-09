@@ -1,0 +1,26 @@
+title CodingMarks -- /Project
+../site.scroll
+
+h1 Coding marks
+
+p Special marks have been left in the code to indicate points of future problems or points left dangling. These points are never precise or formal, but they exist as part of Life in the Universe...
+
+h3 Bugs
+
+p a comment of the form
+
+html
+ <pre>                   /*!! bug*/</pre>
+
+h3 Unclear point
+
+p a comment of the form
+
+html
+ <pre>                   /*?? phrase*/</pre>
+
+p <a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/CodingMarks.html">info.cern.ch/hypertext/WWW/Project/CodingMarks.html</a>
+ addClass copyNote

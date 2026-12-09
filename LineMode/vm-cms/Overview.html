@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Installing the line mode WWW browser on VM</title>
+ <script>/* This HTML was generated from Overview.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Overview.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="This is possible, and has been done at CERN and Rutherford labs, for example. However, the latest ve">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Installing the line mode WWW browser on VM">
+ <meta property="og:description" content="This is possible, and has been done at CERN and Rutherford labs, for example. However, the latest ve">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Overview.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Installing www on VM</h1>
+<p id="particle9" class="scrollParagraph">This is possible, and has been done at CERN and Rutherford labs, for example. However, the latest version has probably not been done. Because no two VM systems seem to be the same, you may have to change things in order to find things like libraries and standard C header files.</p>
+<p id="particle11" class="scrollParagraph">Here are some files which were used during the last port to VM. The C and H files are all the same as the unix distribution: take the LineMode and Library tar files.</p>
+<p id="particle13" class="scrollParagraph">(If you are at or connected to CERNVM you can of course pick up the WWW EXEC and WWW MODULE from the public disks there.)</p>
+<p id="particle15" class="scrollParagraph">Note that compiling with (DEF(VM,IBM,DEBUG,SHORT&#95;NAMES)) selects the code options for VM, in particular replaces long identifiers which are ambiguous when truncated with short identifiers. Do not worry about warnings about truncated identifiers, only worry about errors when two different identifiers are truncated to the same thing.</p>
+<dl id="particle17" ><dt id="particle0" ><a name="z4" href="https://info.cern.ch/hypertext/WWW/LineMode/vm-cms/WWW.EXEC">WWW EXEC</a></dt>
+<dd id="particle1" >Runs WWW MODULE .</dd>
+<dt id="particle2" ><a name="z5" href="https://info.cern.ch/hypertext/WWW/LineMode/vm-cms/MAKEW.EXEC">MakeW EXEC</a></dt>
+<dd id="particle3" >Generates the WWW MODULE from sources. See note on XA running below.</dd></dl>
+<h2 id="particle19" >Under VM/XA</h2>
+<p id="particle21" class="scrollParagraph">Andrew Sansum writes, "Well I've now got the WWW line mode browser going on VM. All it needed were a couple of extra options on the CMOD command of MAKEW, the AMODE and RMODE options allow XA mode to work. The RLDSAVE makes the module relocatable (at the cost of increased size), allowing users to run the module who have machines configured differently from the machine that built it.</p>
+<pre>'EXEC CMOD 'sources' (AMODE ANY RMODE ANY RLDSAVE MODNAME' modname</pre>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/vm-cms/Overview.html">info.cern.ch/hypertext/WWW/LineMode/vm-cms/Overview.html</a></p>
+</body>
+</html>

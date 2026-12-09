@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>/Net/cernvax/userd/tbl/hypertext/WWW/Addressing/Relative.html</title>
+ <script>/* This HTML was generated from Relative.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Relative.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The address of a hypertext document is normally given within the context of another hypertext docume">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="/Net/cernvax/userd/tbl/hypertext/WWW/Addressing/Relative.html">
+ <meta property="og:description" content="The address of a hypertext document is normally given within the context of another hypertext docume">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Relative.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Relative naming</h1>
+<p id="particle9" class="scrollParagraph">The address of a hypertext document is normally given within the context of another hypertext document. Where the addresses of the two documents are the similar, this allows only the difference between the two names to be given, saving space. An example is the address of the <a name="0" href="../MarkUp/Tags.html#13">destination of a hypertext link</a> , which is specified relative to the source document address.</p>
+<p id="particle11" class="scrollParagraph">(A futher practical advantage is that a group of documents may be transmitted without internal changes, or accessed using more than one address.)</p>
+<p id="particle13" class="scrollParagraph">This implies that certain characters ("/", "..") have a significance reserved for representing a hierarchical space, and must be recognized as such by both clients and servers.</p>
+<p id="particle15" class="scrollParagraph">In the <a name="1" href="Addressing.html">WWW address format</a> , the rules for relative naming are:</p>
+<ul id="particle17" ><li id="particle0" >If the "<a name="2" href="Addressing.html#17"> scheme</a> " parts are different, the whole absolute address must be given. Other wise, the scheme is omitted, and:</li>
+<li id="particle1" >If the "host" and/or "port" <a name="3" href="BNF.html#3">parts</a> are different, the host name and all the rest of the address must be given. The host name may be given using internet hostname conventions, ie domains may be omitted where different. This is not very well defined: one tends to assume that if any dot is present, then the full domain name is being given, up to the root (.) domain, while if there are no dots, the domain is the same as that of the hostname part of the the base address.</li>
+<li id="particle2" >If the access and host parts are the same, then the path may be given with the unix convention, including the use of ".." to mean indicate deletion of a path element. Within the path:</li>
+<li id="particle3" >If a leading slash is present, the path is absolute. Otherwise:</li>
+<li id="particle4" >The last part of the path of the base address (e.g. the filename of the current document) is removed, and the given relative address appended in its place.</li>
+<li id="particle5" >Within the result, all occurences "xxx/.." or "/." are recursively removed, where xxx is one path element (directory).</li></ul>
+<p id="particle19" class="scrollParagraph">The use of the slash "/" and double dot ".." in this case must be respected by all servers. If necessary, this may mean converting their local representations in order that these characters should not appear within path elements (see <a name="4" href="Escaping.html">"escaping"</a> ).</p>
+<hr>
+<p id="particle22" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/Relative.html">info.cern.ch/hypertext/WWW/Addressing/Relative.html</a></p>
+</body>
+</html>

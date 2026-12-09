@@ -1,0 +1,30 @@
+title HyperText Design Issues
+../site.scroll
+
+h1 Design Issues
+
+p This lists decisions to be made in the design or selection of a <a name="12" href="../WhatIs.html">hypermedia</a> information system. It assumes familiarity with the concept of hypertext. A summary of the uses of hypertext systems is followed by a list of features which may or may not be available. Some of the points appear in the Comms ACM July 88 articles on various hypertext systems. Some points were discussed also at <a name="11" href="https://info.cern.ch/hypertext/Conferences/ECHT90/Points.html">ECHT90</a> . Tentative answers to some design decisions from the CERN perspective are included.
+
+p Here are the criteria and features to be considered:
+
+ul
+ li <a name="3" href="Uses.html">Intended uses of the system.</a>
+ li <a name="2" href="Availability.html">Availability on which platforms?</a>
+ li <a name="6" href="Navigation.html">Navigational techniques and tools: browsing, indexing, maps, resource discovery, etc</a>
+ li <a name="4" href="Versioning.html">Keeping track of previous versions of nodes and their relationships</a>
+ li <a name="5" href="Multiuser.html">Multiuser access: protection, editing and locking, annotation.</a>
+ li <a name="7" href="Notification.html">Notifying readers of new material available</a>
+ li <a name="10" href="Topology.html">The topology of the web of links</a>
+ li <a name="8" href="LinkTypes.html">The types of links which can express different relationships between nodes</a>
+
+p These are the three important issues which require agreement betwen systems which can work together
+
+ul
+ li <a name="17" href="Naming.html">Naming and Addressing</a> of documents
+ li <a name="18" href="../Protocols/RelevantProtocols.html">Protocols</a>
+ li <a name="13" href="Formats.html">The format in which node content is stored and transferred</a>
+ li Implementation and optimisation - <a name="15" href="Caching.html">Caching</a> , smart browsers, knowbots etc., <a name="14" href="Formats.html#4">format conversion</a> , gateways.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Overview.html">info.cern.ch/hypertext/WWW/DesignIssues/Overview.html</a>
+ addClass copyNote

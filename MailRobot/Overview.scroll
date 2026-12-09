@@ -1,0 +1,26 @@
+title The Mail Robot
+../site.scroll
+
+h1 Mail Robot
+
+p The mail robot is a program which will accept incoming mail and allow remote users to:
+
+ul
+ li Subscribe to mailing lists (and unsubscribe)
+ li Retrieve information given a W3 addresss (URL)
+
+p Originally from UC Berkeley, an enhanced robot is distributed as part of the <a name="4" href="../index.html">world-wide web global information initiative</a>. Futhur information available is:
+
+dl
+ dt <a name="0" href="Help.html">Help</a>
+ dd The help file for users of the robot service
+ dt <a name="1" href="Installation.html">Installation</a>
+ dd Installation instructions for unix system managers
+ dt <a name="2" href="Bugs.html">Bugs</a>
+ dd Lists of improvements requested or needed.
+ dt <a name="3" href="Features.html">Change history</a>
+ dd A list of features introduced and bugs fixed.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MailRobot/Overview.html">info.cern.ch/hypertext/WWW/MailRobot/Overview.html</a>
+ addClass copyNote

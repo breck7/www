@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>UseOfCVS -- /Project</title>
+ <script>/* This HTML was generated from UseOfCVS.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/UseOfCVS.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="of a name=3 href=../IntroCVS.htmlintroducing CVS/a in WWW code management">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="UseOfCVS -- /Project">
+ <meta property="og:description" content="of a name=3 href=../IntroCVS.htmlintroducing CVS/a in WWW code management">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="UseOfCVS.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Use of CVS</h1>
+<h2 id="particle9" >History</h2>
+<p id="particle11" class="scrollParagraph">of <a name="3" href="../IntroCVS.html">introducing CVS</a> in WWW code management</p>
+<h2 id="particle13" >Short Description</h2>
+<p id="particle15" class="scrollParagraph">Code management in WWW is done with tools to be found in the directory hypertext/WWW/CodeManagexec.</p>
+<p id="particle17" class="scrollParagraph">CVS (Concurrent Versions System) is installed there, with all its sources.</p>
+<p id="particle19" class="scrollParagraph">CVS keeps all versions and all branches of a particular source file "f.c" in a single file "f.c,v". This file has a structure which uses the differences from version to version, so that it takes up much less space than the corresponding set of versions. Access to versions is through a command "check out" and a new version is incorporated into this file through a command "check in".</p>
+<p id="particle21" class="scrollParagraph">The set of all ",v" files used for an application is called its "repository". The repository is structured as a hierarchy of directories, just like the sources for the application would be.</p>
+<p id="particle23" class="scrollParagraph">You never touch the repository except through commands given to CVS.</p>
+<p id="particle25" class="scrollParagraph">Normally you will start work by checking out of the repository a complete set of source files into your private work space. CVS will extract the sources and create the necessary directory structure in your space.</p>
+<p id="particle27" class="scrollParagraph">Development can then go on independently of any other person working on the same version: each developer has his own private copies.</p>
+<p id="particle29" class="scrollParagraph">When you have work ready, you will check in your files: CVS will incorporate the changes of all modified files into the repository as a new version.</p>
+<p id="particle31" class="scrollParagraph">More important: when a different developer has checked in some work (e.g. a bug fix), you can incorporate that into your current work &#42;without&#42; having to check in, by the "update" operation. Developers synchronise once in a while through updates.</p>
+<p id="particle33" class="scrollParagraph">There are also various means of identifying important versions.</p>
+<h2 id="particle35" >WWW installation</h2>
+<p id="particle37" class="scrollParagraph">The directory CVSROOT is where CVS stores its bookkeeping files.</p>
+<p id="particle39" class="scrollParagraph">The directory CVSRepository is where CVS stores the sources in the RCS format, i.e. one file for all versions and branches of each source file.</p>
+<p id="particle41" class="scrollParagraph">Please do not touch CVSROOT nor CVSRepository, they are to be maintained by use of CVS commands only.</p>
+<h2 id="particle43" >CVS manual</h2>
+<p id="particle45" class="scrollParagraph">The <a name="1" href="https://info.cern.ch/hypertext/WWW/Project/CVSman.html">CVS</a> and <a name="2" href="https://info.cern.ch/hypertext/WWW/Project/RCSman.html">RCS</a> manuals are in the web.</p>
+<p id="particle47" class="scrollParagraph">(Note: Terry Hung introduced it at SLAC, but I believe we got it from the "standard" sources: prep.ai.mit.edu.)</p>
+<p id="particle49" class="scrollParagraph"><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau"> RC</a></p>
+<hr>
+<p id="particle52" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/UseOfCVS.html">info.cern.ch/hypertext/WWW/Project/UseOfCVS.html</a></p>
+</body>
+</html>

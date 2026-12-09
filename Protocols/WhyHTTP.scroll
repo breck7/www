@@ -1,0 +1,28 @@
+title (No title)
+../site.scroll
+
+h1 Why a new protocol?
+
+p Existing protocols cover a number of different tasks.
+
+ul
+ li Mail protocols allow the transfer of transient messages from a single author to a small number of recipients, at the request of the author.
+ li File transfer protocols allow the transfer of data at the request of either the sender or receiver, but allow little processing of the data at the responding side.
+ li News protocols allow the broadcast of transient data to a wide audience.
+ li Search and Retrieve protocols allow index searches to be made, and allow document access. Few exist: Z39.50 is one and could be extended for our needs.
+
+p The protocol we need for information access (<a name="1" href="HTTP.html#2"> HTTP</a> ) must provide
+
+ul
+ li A subset of the file transfer functionality
+ li The ability to request an index search
+ li Automatic format negotiation.
+ li The ability to refer the client to another server
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/WhyHTTP.html">info.cern.ch/hypertext/WWW/Protocols/WhyHTTP.html</a>
+ addClass copyNote

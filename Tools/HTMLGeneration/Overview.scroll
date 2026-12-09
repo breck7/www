@@ -1,0 +1,23 @@
+title Information under: ../HTMLGeneration
+../../site.scroll
+
+h1 HTMLGeneration
+
+html
+ <pre></pre>
+
+p Here are some example files you can use for generating HTML from lists of files and other things.
+
+dl
+ dt <a name="5" href="https://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/fix-html.pl">fix-html.pl</a>
+ dd written by Dan Connolly, is a perl script to legitimize existing HTML files into SGML-abiding HTML (as per the new <a name="6" href="https://info.cern.ch/hypertext/WWW/MarkUp/HTML.dtd">DTD</a> that Dan created).
+ dt <a name="4" href="https://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/ls2html.awk.txt">ls2html.awk</a>
+ dd is an awk script which will just take a list of names and generate a menu.
+ dt <a name="3" href="https://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/dir2html.txt">dir2html</a>
+ dd is a shell script which generates a menu of pointers to files with particular suffixes in a set of directories. It also includes a README file at the head of the hypertext list if one exists.
+
+p You can make any variations on these you like of course.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/Overview.html">info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/Overview.html</a>
+ addClass copyNote

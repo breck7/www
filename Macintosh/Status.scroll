@@ -1,0 +1,23 @@
+title WWW Project Status
+../site.scroll
+
+dl
+ dt 
+
+h1 Macintosh Browser Status
+
+p Implemented in (object oriented) Think-C using the Think-C human interface objects.
+
+dl
+ dt Author:
+ dd <a name="9" href="../People.html#Cailliau"> RC</a>, <a name="62" href="../People.html#Pellow">NP</a>
+ dt Status:
+ dd Multifont text object complete. Common code port complete. Integration complete. Pre-alpha version available for those desperate., works on coliur mac but not on big black and white ones it seems.
+ dt Next Milestone:
+ dd First release Dec 92.
+ dt More information:
+ dd <a name="13" href="Overview.html">Overview</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Macintosh/Status.html">info.cern.ch/hypertext/WWW/Macintosh/Status.html</a>
+ addClass copyNote

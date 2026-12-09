@@ -1,0 +1,26 @@
+title (No title)
+../site.scroll
+
+h1 The FIND server
+
+p This runs on CERNVM, providing information to the WWW hypertext world.
+
+p See further information:
+
+ul
+ li For users: How to search giving <a name="11" href="https://info.cern.ch/hypertext/DataSources/WHO/FieldNames.html">field names</a> .
+ li <a name="5" href="Bugs.html">Bug list</a> : Known problems and imporovements being considered, and<a name="9" href="Features.html"> Features added</a> .
+ li <a name="8" href="../Daemon/FINDGate.html">Technical notes</a> on the C part and running on VM
+ li The source: The <a name="10" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/FINDGate.c">C code</a> .
+ li A proposal the process of presenting this information as hypertext. "<a name="1" href="https://info.cern.ch/hypertext/WWW/FIND/Hyperizing&#95;FIND.wn/WNDocument.wn"> Hyperizing FIND</a> " (a WriteNow document)
+ li <a name="2" href="http://crnvmc/FIND/PUB.P.HELPCMS.FIND(X,G)">HELP on the CERNVM FIND command</a> . Also see the <a name="4" href="http://crnvmc/FIND/PUB.P.HELPCMS.NEWS(X,G)">NEWS</a> and <a name="3" href="http://crnvmc/FIND/PUB.P.HELPCMS.WHO(X,G)">WHO</a> commands. These are the commands which provide the equivalent functionality but on VM/CMS.
+ li <a name="12" href="Status.html">Status</a>
+ li <a name="7" href="Stored.html">Information stored</a> .
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FIND/Overview.html">info.cern.ch/hypertext/WWW/FIND/Overview.html</a>
+ addClass copyNote

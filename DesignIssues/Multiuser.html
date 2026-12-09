@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HyperText Design Issues: Multiuser access</title>
+ <script>/* This HTML was generated from Multiuser.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Multiuser.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Multiuser access is made easier with a client/server model.We obviously want this. We also need simu">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HyperText Design Issues: Multiuser access">
+ <meta property="og:description" content="Multiuser access is made easier with a client/server model.We obviously want this. We also need simu">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Multiuser.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Multiuser considerations</h1>
+<p id="particle9" class="scrollParagraph">Multiuser access is made easier with a client/server model.We obviously want this. We also need simultaneous reading and writing of the same database. This is done by locking parts or all of the database while they are updated. One has to decide on the unit of data to be locked. I (<a name="5" href="../People.html#BernersLee"> TBL</a> ) imagine that it would be a node, not a database.</p>
+<p id="particle11" class="scrollParagraph">There is a specific problem which all distributed hypertext systems have had to tackle, in <a name="6" href="LinkToLiving.html">linking to living documents</a>.</p>
+<h2 id="particle13" ><a name="2">Annotation</a></h2>
+<p id="particle15" class="scrollParagraph">Annotation is the linking of a new commentary node to someone else's existing node. It is the essence of a collaborative hypertext. An annotation does not modify the text necessarily: one can separate protection against writing and annotation.</p>
+<h2 id="particle17" ><a name="1">Protection</a></h2>
+<p id="particle19" class="scrollParagraph">Protection against unauthorized reading and writing is provided by servers. We use the word ªdomainº to describe a set of data which has the same protection. Life is simple if the domain is the database, or all the data administered by a given server. One can also add author-based protection to the contents of a node, or links, which have author information stored about them.</p>
+<p id="particle21" class="scrollParagraph">There is a problem illustrated by the following example. One might want to make a private annotation to something which is visible world-wide but unwritable. The annotation would be invisible to another reader: it would be stored in a private domain. The node itself is visible everywhere: it is stored in a public domain. This is a general problem of links being in a different domain to nodes.</p>
+<h2 id="particle23" ><a name="3">Private overlaid web</a></h2>
+<p id="particle25" class="scrollParagraph">A possible solution to this is to have, in the private domain, a partial copy of the public web, so that link information can be added to it. The copy of the net could also be used to tag on local cached copies of the contents of the remote nodes.</p>
+<p id="particle27" class="scrollParagraph">The writer would have to be aware of the domain into which he was writing. One could use a server per domain, but could imagine the need for more than one server per domain, or more than one domain per server.</p>
+<p id="particle29" class="scrollParagraph">See also: <a name="4" href="https://info.cern.ch/hypertext/Products/Microcosm/Microcosm.html#GenericLinking">Generic Linking</a></p>
+<h2 id="particle31" >Locking and modifying</h2>
+<p id="particle33" class="scrollParagraph">Modification of text in a multiuser environment requires in principle some sort of atomic locking feature, so that two users do not update the same text at the same time. In fact some systems do not have this and still survive quite well: it depends a lot on the human environment.</p>
+<p id="particle35" class="scrollParagraph">Practically, the HTTP protocol must contain a lock/unlock command, and some way of recovering from a lock left on by a vanished user. The actual implementation will depend on the server or gateway. In the case of files, then a number of possibilitie exist:</p>
+<ul id="particle37" ><li id="particle0" >One can write-protect the file temporarily. This unfortunately levaes no clue as to who has locked it, when and why. It is also indistinguishable from a genuine protection to a document which should not be modified</li>
+<li id="particle1" >One can create a lock file containing information about who/when/why, whose name is derived from the name of the file in question.</li></ul>
+<hr>
+<p id="particle40" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Multiuser.html">info.cern.ch/hypertext/WWW/DesignIssues/Multiuser.html</a></p>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>TelnetAddressing -- /Addressing</title>
+ <script>/* This HTML was generated from TelnetAddressing.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/TelnetAddressing.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="A telnet address is a spcecial case of a a name=2 href=Addressing.htmlW3 address/a.">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="TelnetAddressing -- /Addressing">
+ <meta property="og:description" content="A telnet address is a spcecial case of a a name=2 href=Addressing.htmlW3 address/a.">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="TelnetAddressing.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Telnet addressing</h1>
+<p id="particle9" class="scrollParagraph">A telnet address is a spcecial case of a <a name="2" href="Addressing.html">W3 address</a>.</p>
+<p id="particle11" class="scrollParagraph">When a telnet address is used, information can only be rertrieved using an interactive telnet session. This has the disadvantage that information cannot be indexed, searched, etc automatically, nor can it be gatewayed into other systems. The telnet addressing form is used to allow a pointer to information systems such as library information systems which have not been gatewayed into the web properly yet.</p>
+<p id="particle13" class="scrollParagraph">The syntax is, with [] indicating optional parts (see full <a name="1" href="BNF.html#55">BNF</a>)</p>
+<pre>		telnet : / /  [ user @ ] host  [ : port ]</pre>
+<p id="particle17" class="scrollParagraph">There should be no spaces. For example, the following are valid telnet addresses:</p>
+<pre>		telnet://www@info.cern.ch:23
+		telnet://www@info.cern.ch
+		telnet://info.cern.ch</pre>
+<dl id="particle21" ><dt id="particle0" ><a name="5" href="BNF.html#57">user</a></dt>
+<dd id="particle1" >is the optional name of the user to be used for login. If the username is omitted, then so must be the "@" sign. This is equivalent to the argument used with the -l option on the ucb telnet command. When the username is omitted, some access servers will prompt for a username and password.</dd>
+<dt id="particle2" ><a name="3" href="BNF.html#43">host</a></dt>
+<dd id="particle3" >This is the name of the server in internet form. A numeric form (e.g. 128.141.201.74) may be used, by the domain name form (e.g. info.cern.ch) is preferred. The host is mandatory.</dd>
+<dt id="particle4" ><a name="4" href="BNF.html#7">port</a></dt>
+<dd id="particle5" >This is a numeric port number. If a non-numeric string is used, it must be a defined service name. Note that as there is no central repository for service names (they are defined locaaly for each host), a service name is NOT an appropriate way to specify a port number for a hypertext address. If the port number is omitted the preceding colon must also be omitted. In this case, port number 23 is assumed.</dd></dl>
+<p id="particle23" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/TelnetAddressing.html">info.cern.ch/hypertext/WWW/Addressing/TelnetAddressing.html</a></p>
+</body>
+</html>

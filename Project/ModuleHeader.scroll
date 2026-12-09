@@ -1,0 +1,27 @@
+title ModuleHeader -- /Project
+../site.scroll
+
+h1 Module Header
+
+p The module header is the comment at the top of a .h or .c file. Information need not (except for the title) be repeated in both the .c and .h files. Of course History sections are separate. See a dummy <a name="1" href="https://info.cern.ch/hypertext/WWW/Project/Ex&#95;ModuleHeader.html">example</a>. Note:-
+
+ul
+ li 
+
+dl
+ dt Heading
+ dd To make it easy to spot the file in a long listing, put a header and te file name in the top right-hand corner.
+ dt Authors
+ dd Just a list to make the initials intelligible. Use initials in the history or in comments in the file.
+ dt History
+ dd A list of major changes of the file. You do not need to repeat information carried by a code management system or in an accompanying hypertext file.
+ dt Section headings
+ dd Sections in the file such as public data, private module-wide data, etc should be made visible. Two blank lines and a heading are useful for this.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/ModuleHeader.html">info.cern.ch/hypertext/WWW/Project/ModuleHeader.html</a>
+ addClass copyNote

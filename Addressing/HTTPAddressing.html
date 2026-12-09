@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTTPAddressing -- /Addressing</title>
+ <script>/* This HTML was generated from HTTPAddressing.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/HTTPAddressing.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="With an access code of http:, a protocol introduced for the WWW initiative is used to acquire data f">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTTPAddressing -- /Addressing">
+ <meta property="og:description" content="With an access code of http:, a protocol introduced for the WWW initiative is used to acquire data f">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="HTTPAddressing.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >HTTP Addressing</h1>
+<p id="particle9" class="scrollParagraph">With an access code of http:, a protocol introduced for the WWW initiative is used to acquire data from a server. This is the "Hypertext Transfer protocol", <a name="1" href="../Protocols/HTTP/AsImplemented.html">HTTP</a> , a simple search and retrieve (S and R) protocol.</p>
+<p id="particle11" class="scrollParagraph">The syntax of an http address is, with [] indicating optional parts (see <a name="5" href="BNF.html#1">BNF description</a> ),</p>
+<pre>		http : // hostname [ : port ] / path [ ? searchwords ]</pre>
+<p id="particle15" class="scrollParagraph">for example, the following are valid addresses:</p>
+<pre> 		http://info.cern.ch/hypertext/WWW/TheProject.html
+		http://crnvmc.cern.ch/FIND?sgml+examples</pre>
+<p id="particle19" class="scrollParagraph">HTTP addresses conform to the WWW conventions, including the possibility of using the <a name="4" href="Search.html">search format</a> . The significance of the items in the path part of the document name is completely up to the server. Different paths may be used to select different databases, different views of the same database, etc.</p>
+<dl id="particle21" ><dt id="particle0" >hostname</dt>
+<dd id="particle1" >This is the name of the server in internet form. A numeric form (e.g. 128.141.201.74) may be used, by the domain name form (e.g. info.cern.ch) is preferred. The hostname is mandatory.</dd>
+<dt id="particle2" >port</dt>
+<dd id="particle3" >This is a numeric port number. If a non-numeric string is used, it must be a defined service name. Note that as there is no central repository for service names (they are defined locaaly for each host), a service name is NOT an appropriate way to specify a port number for a hypertext address. If the port number is omitted the preceding colon must also be omitted. In this case, port number 2784 is assumed [This may change!].</dd></dl>
+<p id="particle23" class="scrollParagraph">See also: <a name="3" href="Addressing.html">WWW addressing in general</a> , <a name="2" href="../Protocols/HTTP.html">HTTP protocol</a> . &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/HTTPAddressing.html">info.cern.ch/hypertext/WWW/Addressing/HTTPAddressing.html</a></p>
+</body>
+</html>

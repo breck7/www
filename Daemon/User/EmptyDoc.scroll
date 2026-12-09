@@ -1,0 +1,24 @@
+title EmptyDoc -- /User
+../../site.scroll
+
+h1 You get an Empty document
+
+p The document sent back is empty, but there is no error message.
+
+p The inet daemon has started a process to run your server but it immediately failed. Possibilities include:
+
+ul
+ li The daemon may not be in the file specified, or may not be executable by the specified user (or, if user id not specified in your variety of inetd.conf, root)
+ li The rule file does not exist.
+ li You have written your own daemomn and it crashes.
+ li You are using ours and it crashes (mail us!)
+
+p Try <a name="1" href="https://info.cern.ch/hypertext/WWW/Daemon/User/DebugServer.html">running the daemon from a terminal window</a> to see what happens.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/EmptyDoc.html">info.cern.ch/hypertext/WWW/Daemon/User/EmptyDoc.html</a>
+ addClass copyNote

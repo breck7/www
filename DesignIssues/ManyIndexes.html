@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>ManyIndexes -- /DesignIssues</title>
+ <script>/* This HTML was generated from ManyIndexes.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/ManyIndexes.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="In a name=4 href=../index.htmlWWW/a , an a name=3 href=Navigation.html#8index/a is a">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="ManyIndexes -- /DesignIssues">
+ <meta property="og:description" content="In a name=4 href=../index.htmlWWW/a , an a name=3 href=Navigation.html#8index/a is a">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="ManyIndexes.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Web of Indexes</h1>
+<p id="particle9" class="scrollParagraph">In <a name="4" href="../index.html">WWW</a> , an <a name="3" href="Navigation.html#8">index</a> is a document like any other. An index may be built to cover a certain domain of information. For example, at CERN there is a <a name="1" href="http://crnvmc/FIND">CERN computer center document index</a> . There is a separate <a name="2" href="http://crnvmc/FIND/yellow?">functional telephone book index</a> . Indexes may be built by the original information provider, or by a third party as a value-added service.</p>
+<p id="particle11" class="scrollParagraph">Indexes may point to other indexes. An index search on one index may turn up another index in the result hit list. In this case, the following algorithm seems appropriate.</p>
+<h2 id="particle13" >Index context</h2>
+<p id="particle15" class="scrollParagraph">Most index searches nowadays, though some look like intelligent semantically aware searches, are basically associative keyword searches. That is, a document matches a search if there is a large correlation (with or without boolean operations) between the set of words it or its abstract contains and the set of words specified in the search. Let us consider extending these searches to linked indexes.</p>
+<p id="particle17" class="scrollParagraph">Each index has a certain context. This may be represented by a set of keywords which may be considered to apply implicitly to everything indexed. For example, in the CERN computer center documentation index, one may imagine that everything in it will be considered as pertaining to the CERN computer center. We might represent the context by the keyword list "CERN computer center documentation physics support".</p>
+<h2 id="particle19" >Context narrowing</h2>
+<p id="particle21" class="scrollParagraph">Suppose we search a general physics index with the keywords "CERN NEWSLETTER". That index may contain an entry with keyword "CERN" pointing to the CERN index. Therefore, a search on the first index will turn up the CERN index. We should then search the CERN index, but looking only for the keyword "NEWSLETTER". The keyword "CERN" is discarded, as it is assumed by the new context. In this simple model, we can assume that the contextwords could be used directly as the keywords for the index itself.</p>
+<p id="particle23" class="scrollParagraph">A simple algorithm, then, would be for the server to discard from a search list any keywords matching the index's context -- but is this really what we want to do? Perhaps those keywords have a more refined meaning within the context. For example, if I am looking for documents about document storage schemes at CERN, I might search the index with the keyword "documents". I don't want this to be discarded because it is in the context: I am looking for documents about documents. It is understood that we are already within the context of computer center documentation, so to ask about documentation in this context implies more than that I am looking for a document.</p>
+<p id="particle25" class="scrollParagraph">A more refined approach would therefore be to strip from the search those keywords which were used in order to find the index. The keyword list for the entry of one index within anotherthen reflects the change in context.</p>
+<h2 id="particle27" >Context Broadening</h2>
+<p id="particle29" class="scrollParagraph">We have discussed here only a narrowing of context, not a broadening. One can imagine also a reference to a broader context index. In this case, perhaps one should add to the search some keywords which come from the original context but were not expressed. This would be dangerous, and people would not like it as they often feel that they are expressing their request in absolute terms even when they are not. Also, they may have been trying to escape from too restricing a context.</p>
+<p id="particle31" class="scrollParagraph">One should also consider a search which <a name="7" href="TracingLinks.html">traces hypertext links</a> as well as using indexes.</p>
+<p id="particle33" class="scrollParagraph">See also: <a name="6" href="Navigation.html">Navigational techniques</a> , <a name="5" href="https://info.cern.ch/hypertext/Conferences/ECHT90/HTandIR.html">Hypertext and IR</a> ,</p>
+<p id="particle35" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle40" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/ManyIndexes.html">info.cern.ch/hypertext/WWW/DesignIssues/ManyIndexes.html</a></p>
+</body>
+</html>

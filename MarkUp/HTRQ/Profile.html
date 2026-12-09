@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Profile -- /HTRQ</title>
+ <script>/* This HTML was generated from Profile.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Profile.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Syntax:">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Profile -- /HTRQ">
+ <meta property="og:description" content="Syntax:">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Profile.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<address>Last Modified 22/9/92 by RC,CTB</address>
+<h1 id="particle9" >Profile elements</h1>
+<h2 id="particle11" >AUTH</h2>
+<p id="particle13" class="scrollParagraph">Syntax:</p>
+<pre>		AUTH WHO=String PWD=String</pre>
+<p id="particle17" class="scrollParagraph">This specifies the authorisation for the user, giving the user ID and password. Note: this ID is not the same as the one used in CLIENT: it is possible that the ID is that of a person who happens to use the client through a different user.</p>
+<h2 id="particle19" >PUBKEY</h2>
+<p id="particle21" class="scrollParagraph">Syntax:</p>
+<pre>		PUBKEY KEY=String</pre>
+<p id="particle25" class="scrollParagraph">Public key, in case the server wants to encrypt data before sending it. See a very good summary of public-key cryptosystems in practice, including key certification issues, in the <a name="1" href="https://info.cern.ch/hypertext/PGP/pgpguide.doc">documentation of PGP</a> .</p>
+<h2 id="particle27" >CLIENT</h2>
+<p id="particle29" class="scrollParagraph">Information about the person requesting the data, the user ID (which may be different from the authorisation user ID), the host (s)he's on, the email address and the organisation worked for. The syntax is</p>
+<pre>		CLIENT ID=String HOST=String EMAIL=String ORG=String</pre>
+<dl id="particle33" ><dt id="particle0" >ID</dt>
+<dd id="particle1" >represents the user on the given host.</dd>
+<dt id="particle2" >HOST</dt>
+<dd id="particle3" >The full domain name of the host machine on which the client program is running.</dd>
+<dt id="particle4" >EMAIL</dt>
+<dd id="particle5" >The contact address for the client. Optional.</dd>
+<dt id="particle6" >ORG</dt>
+<dd id="particle7" >The text of the client's affiliation. Optional.</dd></dl>
+<p id="particle35" class="scrollParagraph">[JFG] Perhaps use standard RFC-822 fields ? X.500 needed again !</p>
+<p id="particle37" class="scrollParagraph">I like the EMAIL field: servers can do some direct marketing :-) More seriously, inform their regular users on data updates, discount rates, change of public key, ... [RC: in other words, junk-hypertext. Forbidden in Germany? :-) ]</p>
+<h2 id="particle39" >FORMAT</h2>
+<pre>		FORMAT
+			NAME=String PENALTY=String</pre>
+<p id="particle43" class="scrollParagraph">Describes a format the client can accept, and the penalty. Multiple instances of FORMAT add them to a list of acceptable formats.</p>
+<p id="particle45" class="scrollParagraph">See <a name="3" href="../../Protocols/Penalties.html">Rules for penalty calculation</a> .</p>
+<h2 id="particle47" >SOFTWARE</h2>
+<pre>		SOFTWARE PLATFORM=String PROGRAM=String VERSION=String</pre>
+<p id="particle51" class="scrollParagraph">Information about the client software: the platform it's being run on, the program being used and its version.</p>
+<p id="particle53" class="scrollParagraph">Allows servers to adapt to the "market".</p>
+<p id="particle55" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#11">CTB</a></p>
+<hr>
+<p id="particle58" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/HTRQ/Profile.html">info.cern.ch/hypertext/WWW/MarkUp/HTRQ/Profile.html</a></p>
+</body>
+</html>

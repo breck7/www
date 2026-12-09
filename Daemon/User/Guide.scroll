@@ -1,0 +1,40 @@
+title Guide -- /User
+../../site.scroll
+
+h1 WWW Daemon user guide
+
+p The http daemon, <a name="13" href="Installation.html">httpd</a> , is a general server program which runs a w3 protocol, "<a name="15" href="../../Protocols/HTTP/AsImplemented.html"> HTTP</a> ".
+
+h2 More Information
+
+dl
+ dt <a name="9" href="https://info.cern.ch/hypertext/README.html">Distribution</a>
+ dd How to get the code.
+ dt <a name="12" href="Compilation.html">Compilation</a>
+ dd How to compile the daemon for your system.
+ dt <a name="20" href="Installation.html">Installation</a>
+ dd How to install a server under unix internet daemon
+ dt <a name="commands" href="CommandLine.html">Options</a>
+ dd Command line options at run time
+ dt <a name="3" href="RuleFile.html">Rule File</a>
+ dd The format of a rule file. By default, /etc/httpd.conf
+ dt <a name="14" href="Debugging.html">Debugging</a>
+ dd If it doesn't seem to work
+ dt <a name="18" href="../Bugs.html">Known bugs</a>
+ dd and improvements desired
+ dt <a name="19" href="../Features.html">History</a>
+ dd change list of improvements made and bug fixes.
+
+h2 Note
+
+p During the test phase of the WWW project, the port number to which the daemon listens was 2784. W3 has officially allocated port number 80. Servers should use port 80 and advertise their address with the explicit port number (i.e. http&#58;//host:80/etc...). Details of the final changeover plan will be advertised on the www-announce<a name="11" href="https://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html"> mailing list</a> .
+
+p Background: <a name="16" href="../../index.html">The W3 project</a> , <a name="17" href="../Overview.html">Other servers</a> .
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/Guide.html">info.cern.ch/hypertext/WWW/Daemon/User/Guide.html</a>
+ addClass copyNote

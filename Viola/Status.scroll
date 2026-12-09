@@ -1,0 +1,22 @@
+title WWW Project Status
+../site.scroll
+
+h1 <a name="35">Status of ViolaWWW</a>
+
+p A browser based on the "Viola" hypertext system. Multifont, neat buttons. One text window with "clone" facility. Bookmarks. History list. Future enhancements to include graphics and general SGML support.
+
+dl
+ dt Author:
+ dd <a name="27" href="../People.html#8"> Pei Wei</a>
+ dt Status:
+ dd Demod at JENC3 (10 May 1992). Index search facility now in. Works with monochrome display, and colour. Beta test source and binary available.
+ dt Curent release
+ dd 920730
+ dt Platforms:
+ dd Requires X11 R4 or later. Binaries available for sun4, decstation, SGI (15-Jul-92).
+ dt More information:
+ dd The <a name="33" href="https://info.cern.ch/hypertext/Viola-2.0/README">README file (old)</a> , <a name="44" href="https://info.cern.ch/hypertext/Viola/Installation.html">Installation instructions</a> ,<a name="38" href="https://xcf.berkeley.edu/misc/ht/projects/viola/violaWWW/todo.html"> To-Do list</a> ,<a name="39" href="https://xcf.berkeley.edu/misc/ht/projects/viola/violaWWW/news.html"> News</a> , <a name="40" href="https://info.cern.ch/hypertext/Viola/Review.html">Review</a> , <a name="59" href="../X11/Overview.html">Notes on X11 browers</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Viola/Status.html">info.cern.ch/hypertext/WWW/Viola/Status.html</a>
+ addClass copyNote

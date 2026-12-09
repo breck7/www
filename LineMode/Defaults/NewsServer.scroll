@@ -1,0 +1,41 @@
+title NewsServer -- /Defaults
+../../site.scroll
+
+h1 News Server address
+
+p To be able to read news, the www program needs the address of a news server. This is a machine which runs the NNTP protocol. If you already use internet news on your site, you will have one of these. There are several ways you can tell www which news server to use.
+
+p Note you may also have your machine enabled as being authorised to pick up news from the news server by that server's system manager.
+
+h2 Exception
+
+dl
+ dt On a NeXT
+ dd The NeXT defaults are read, looking for a value for "NewsHost" for application name "WorldWideWeb", then for a global default, then for application named "News".
+
+h2 All other cases
+
+h3 Set an environment variable
+
+p You can set the environment variable NNTPSERVER to be the internet address of the server. You can do this in your .login file. (On VMS, use a logical name, on VM/CMS, the CENV globalv table).
+
+h3 Use a file
+
+p The file /usr/local/lib/rn/server will be read if it exists and no environment variable is defined. It should contain the single line containing the name of the news server. This filename may be overridden at compile time by defining the SERVER&#95;FILE symbol to be the quoted string.
+
+h3 At compile time
+
+p If you are installing www for several people, you can set the default by defining the variable DEFAULT&#95;NEWS&#95;HOST to be the quoted string of the server name on the command line fo the compilation of the HTNews.c module For example, use the option (check your own compiler's command line syntax)
+
+html
+ <pre>			-DDEFAULT_NEWS_HOST="mynewshost.domain"</pre>
+
+h3 Use a domain name alias
+
+p If no other deafult news host is found, the software looks for a machine with name or alias "news" in the local domain. If your domain has a single news server which you would like to use as a default, and the person in charge of the domain name registration agrees, then make an alias "news" for the server. This will have the managemnt advantage that the administration can move the news server without any trouble later. (This is the way it is done at CERN).
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/NewsServer.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/NewsServer.html</a>
+ addClass copyNote

@@ -1,0 +1,38 @@
+title HTML Guide: MarkUp Supported by the Library
+../../site.scroll
+
+h1 <a name="top">HTML Extremes</a>
+
+p These are a little tricky, and might break some quick-and-dirty implementations. But they are parsed correctly by implementations based on <a name="id1" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/libHTML.tar.Z">libHTML</a>.
+
+p These constructs are not recommended.
+
+h2 Document Structure
+
+h4 The tags for this element have spaces in them.
+
+h4 Another H4 Just in case it missed the close tag with spaces
+
+h2 Header Elements
+
+h2 Body Elements
+
+h3 <a name="delimiters">Delimiter Recognition</a>
+
+p Character reference (not used in HTML): '&#SPACE;' and &#200;. And character from data: &, and from markup: &amp;.
+
+p And-hash from data: &# and from markup &amp;#.
+
+p Less-thans as data: &lt; &lt;1 &lt;-)
+
+p Less-than-slash as data: &lt;/ &lt;/1 &lt;/-)
+
+p greater-than (pretty much always data): > abc> 0>
+
+p comment: The sample implementation groks.
+
+p comment w/space between -- and &gt;:
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/supported.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/supported.html</a>
+ addClass copyNote

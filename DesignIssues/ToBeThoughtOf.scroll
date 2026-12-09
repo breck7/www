@@ -1,0 +1,16 @@
+title ToBeThoughtOf -- /DesignIssues
+../site.scroll
+
+h1 To Be Thought Of
+
+ul
+ li MIME and its applicability
+ li WAIS protocol merge
+ li Rewriting of Gopher, News, ... gateways?
+ li Hypertext in multiple formats? Interface modules for them?
+
+p <a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/ToBeThoughtOf.html">info.cern.ch/hypertext/WWW/DesignIssues/ToBeThoughtOf.html</a>
+ addClass copyNote

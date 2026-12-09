@@ -1,0 +1,52 @@
+title WWW Project History
+site.scroll
+
+h1 History to date
+
+p A few steps to date in the WWW project history are as follows:
+
+dl
+ dt March 1989
+ dd First <a name="14" href="Proposal.html">project proposal</a> written and circulated for comment<a name="2" href="People.html#BernersLee"> (TBL)</a> . Paper "HyperText and CERN" (in <a name="15" href="https://info.cern.ch/hypertext/WWW/HTandCERN.txt">ASCII</a> or <a name="16" href="https://info.cern.ch/hypertext/WWW/HTandCERN.wn">WriteNow</a> format) produced as background.
+ dt October 1990
+ dd Project <a name="10" href="Proposal.html">proposal</a> reformulated with encouragement from CN and ECP divisional management. <a name="3" href="People.html#Cailliau">RC</a> is co-author.
+ dt November 1990
+ dd Initial WorldWideWeb prototype developed on the NeXT<a name="4" href="People.html#BernersLee"> (TBL)</a> .
+ dt November 1990
+ dd <a name="5" href="People.html#Pellow">Nicola Pellow</a> joins and starts work on the line-mode browser .<a name="6" href="People.html#Pollermann"> Bernd Pollermann</a> helps get interface to CERNVM "FIND" index running. TBL gives a <a name="7" href="news:3199@cernvax.cern.ch">colloquium</a> on hypertext in general.
+ dt Christmas 1990
+ dd Line mode and NeXTStep browsers demonstrable. Acces is possible to hypertext files, CERNVM "FIND", and internet news articles.
+ dt Febraury 1991
+ dd <a name="8" href="https://info.cern.ch/hypertext/WWW/WorkplanECP-PT.html"> workplan</a> for the purposes of ECP division.
+ dt 26 February 1991
+ dd <a name="9" href="Talks/Title.html"> Presentation</a> of the project to the ECP group.
+ dt March 1991
+ dd Line mode browser (www) released to limited audience on priam vax, rs6000, sun4.
+ dt May 1991
+ dd <a name="11" href="https://info.cern.ch/hypertext/WWW/Administration/AS&#95;WorkPlan&#95;91.html"> Workplan</a> produced for CN/AS group
+ dt 17 May 1991
+ dd <a name="12" href="Talks/C5&#95;17&#95;May&#95;91.html"> Presentation</a> to C5 committee. General release of www on central CERN machines.
+ dt 12 June 1991
+ dd CERN <a name="13" href="Talks/ComputerSeminar.html">Computer Seminar</a> on WWW.
+ dt August 1991
+ dd Files available on the net, posted on alt.hypertext (6, 16, 19th Aug), comp.sys.next (20th), comp.text.sgml and comp.mail.multi-media (22nd). <a name="23" href="People.html#Groff">Jean-Francois Groff</a> joins the project.
+ dt October 1991
+ dd VMS/HELP and WAIS gateways installed. Mailing lists www-interest (now www-announce) and www-talk@info.cern.ch started. One year status report. Anonymous telnet service started.
+ dt December 1991
+ dd Presented poster and demonstration at <a name="18" href="https://info.cern.ch/hypertext/Conferences/HT91/Overview.html">HT91</a> . W3 browser installed on VM/CMS. CERN <a name="19" href="http://crnvmc/FIND?:cnl+204">computer newsletter</a> announces W3 to the HEP world.
+ dt 15 January 1992
+ dd Line mode browser release 1.1 available by anonymous FTP. See <a name="17" href="https://info.cern.ch/hypertext/WWW/News/9101.html">news</a> . Presentation to AIHEP'92 at La Londe.
+ dt 12 February 1992
+ dd Line mode v 1.2 annouced on alt.hypertext, comp.infosystems, comp.mail.multi-media, cern.sting, comp.archives.admin, and mailing lists.
+ dt May 1992
+ dd Presentation and <a name="20" href="https://info.cern.ch/hypertext/Conferences/JENC92/Demonstrations.html#3">demo</a> at <a name="21" href="https://info.cern.ch/hypertext/Conferences/JENC92/Sessions.html">JENC3</a> (Innsbruck). <a name="22" href="People.html#11">Carl Barker</a> joins the project.
+ dt June 1992
+ dd Presentation and demo at HEPVM (Lyon).
+ dt July 1992
+ dd Distribution of WWW through CernLib, including Viola. WWW library code ported to DECnet. Report to the Advisory Board on Computing.
+ dt August 1992
+ dd <a name="24" href="IntroCVS.html">introduction of CVS</a> for code management.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/History.html">info.cern.ch/hypertext/WWW/History.html</a>
+ addClass copyNote

@@ -1,0 +1,19 @@
+title Frequently Asked Questions on WWW
+../site.scroll
+
+h1 Frequently Asked Questions on W3
+
+p An FAQ list is really a cop-out from managed information. You should be able to find everything you want to know by browsing from the WWW project page, as everything should be arranged in a logical way. Here though are things which maybe didn't fit into the structure, with pointers to the answers which maybe did. Its an experiment, started May 92. The questioners are anonymous.
+
+ul
+ li <a name="z6" href="Bootstrap.html">I am just starting: how do I find out more?</a>
+ li <a name="1" href="KeepingTrack.html">How does www keep track of the available servers?</a>
+ li <a name="2" href="WAISandGopher.html">How does W3 compare with WAIS and Gopher</a> ?
+ li <a name="3" href="Server.html">How do I create my own server</a> ?
+ li <a name="4" href="NoInternet.html">Can I get W3 documents if I'm not on the internet</a> ?
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FAQ/List.html">info.cern.ch/hypertext/WWW/FAQ/List.html</a>
+ addClass copyNote

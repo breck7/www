@@ -1,0 +1,25 @@
+title WWW Project Status
+../site.scroll
+
+dl
+ dt 
+
+h1 Mail Robot
+
+p This is a "listserv" type program which maintains mailing lists, and allows W3 documents to be retrieved by electronic mail.
+
+dl
+ dt Author:
+ dd Various, modified by TBL.
+ dt Status:
+ dd Source available by anonymous FTP. (Oct 92)
+ dt Current version:
+ dd 1.0
+ dt Platforms:
+ dd Unix only.
+ dt More information:
+ dd <a name="58" href="Overview.html"> Overview</a>, <a name="69" href="Bugs.html">Bugs</a>, <a name="68" href="Features.html">change history</a>.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MailRobot/Status.html">info.cern.ch/hypertext/WWW/MailRobot/Status.html</a>
+ addClass copyNote

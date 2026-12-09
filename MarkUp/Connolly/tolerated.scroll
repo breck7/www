@@ -1,0 +1,88 @@
+title HTML Guide: Tolerated Errors
+../../site.scroll
+
+h1 Tolerating broken HTML writers
+
+p These are illegal according to SGML, but they're so prevalent that they're supported by the sample implementation.
+
+p Please stop generating HTML in this style!
+
+h2 <a name="id1">Document Structure</a>
+
+p The BODY element must start with some element. See: <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/error&#95;data&#95;starts&#95;body.html">an example document where this rule is broken</a>. Paragraph breaks are not allowed in headers, lists etc. They may be ignored or treated intelligently.
+
+ul
+ li a list item<p> with more than one paragraph
+
+h3 Muti-paragraph
+
+p heading
+
+h3 Unknown Tags
+
+p Tags that aren't known to the parser are treated as data by, for example, the MidasWWW-1.0 implementation. They should be ignored. There should be no tags around the word foo: foo.
+
+h2 Body Elements
+
+p Note that conforming SGML parsers will treat "&amp;", "&lt;", "&lt;/", and "&lt;!" as normal text characters when they are not followed by a letter. HTML producers are discouraged from taking advantage of this feature.
+
+h3 <a name="a">Anchors</a>
+
+h4 numeric IDs: <a href="#NeXT">NeXT</a> and <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html-mode">html-mode.el</a>
+
+p <a name="10">This</a> anchor's name starts with a digit, which is not a name start character.
+
+h4 unquoted attribute literals: <a href="#NeXT">NeXT</a> and <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html-mode">html-mode.el</a>
+
+p <a href="#NeXT">This anchor</a>'s href contains a '#', which is not a name character. It should lead to the NeXT implementation reference below anyway. <a href="http://slacvx.slac.stanford.edu/midaswww/v10/overview.html">This anchor</a>'s href contains ':' and '/', which are not a name characters. It should lead to the SLAC MidasWWW doc anyway.
+
+h2 Literal Text Elements
+
+h4 Historical Note
+
+p The original semantics of the XMP and LISTING elements is not representable in SGML. From <a href="http://info.cern.ch/hypertext/WWW/MarkUp/Tags.html">Tags used in HTML</a>:
+
+ul
+ li The text may contain any ISO Latin printable characters, including the tag opener, so long as it does not contain the closing tag in full.
+
+p But in section 7.6 of the SGML standard:
+
+ul
+ li The content of an element declared to be character data or replaceable character data is terminated only by an etago delimiter-in-context (which need not open a valid end-tag) ... .
+
+p The XMP and LISTING elements are deprecated in favor of the TYPEWRITER element.
+
+h4 Non-standard CDATA parsing: LineMode, MidasWWW, etc.
+
+html
+ <pre>This example section ends here: &lt;/foo .
+ 
+ Even though the above ETAGO begins a markup error,
+ this text is in a normal paragraph in conforming implementations.&lt;P&gt;
+ 
+ &lt;XMP&gt;
+ Just in case the foo close tag above wasn't recognized:</pre>
+
+h2 Known Implementations
+
+p The following systems are known to read and/or write HTML. They all have bugs.
+
+dl
+ dt Linemode Browser 1.3c
+ dd 
+ dt MidasWWW 1.0
+ dd The MidasWWW parses HTML into its internal data structures, and then offers the option to extract the data and write it to a file. It doesn't get it right all the time.
+ dt <a name="NeXT">NeXT editor</a>
+ dd From timbl@info.cern.ch
+ dt <a name="html-mode">html-mode.el</a>
+ dd from marca@@@
+ dt Viola
+ dd From Pei Wei @ O'Reilly (@@email address). Any known problems? I hear it's going to use <a name="id3" href="ftp://ftp.ifi.no/pub/text-processing/sgmls-0.8.tar">SGMLs</a>.
+ dt www&#95;and&#95;frame
+ dd @@Go get <a name="id5" href="ftp://info.cern.ch/pub/www/src/www&#95;and&#95;frame-0.3.tar.Z">The latest version</a> -- it should be current with this spec.
+ dt perl client
+ dd Just heard about it. haven't tried it. I don't think it supports entities.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/tolerated.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/tolerated.html</a>
+ addClass copyNote

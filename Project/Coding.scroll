@@ -1,0 +1,22 @@
+title Coding -- /Project
+../site.scroll
+
+h1 Coding Standards
+
+p This document describes a coding style for C code (and therefore largely for C++ and Objective-C code). The style is used by the W3 project used so that:-
+
+ul
+ li Code is portable and maintainable.
+ li Code is easily readable by other project members.
+
+p If you have suggestions, do send them. (We do not include points designed to allow automatic processing of code by parsers with an incomplete awareness of C syntax.). IF YOU DO NOT ABIDE BY THIS GUIDE YOUR CODE WILL ANNOY OTHER TEAM MEMBERS AND MAY NOT PORT.
+
+p The style guide is divided into sections on <a name="1" href="Language.html">Language features</a> ,<a name="10" href="Macros.html"> Macros</a> , <a name="9" href="ModuleHeader.html">Module header</a> , <a name="11" href="Modules.html">Modules in straight C</a> , <a name="2" href="Headings.html">Function header</a> , <a name="3" href="Body.html">Code style</a> , <a name="4" href="Identifiers.html">Identifiers</a> , Code management: the use of <a name="12" href="UseOfCVS.html">CVS</a> , <a name="7" href="IncludeFiles.html">Include files</a> ,<a name="8" href="Directories.html"> Directory structure</a> , special <a name="13" href="CodingMarks.html">marks</a> .
+
+p (See also pointers to some <a name="5" href="../CodingStandards.html">public domain styles</a> ). &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a><p></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Coding.html">info.cern.ch/hypertext/WWW/Project/Coding.html</a>
+ addClass copyNote

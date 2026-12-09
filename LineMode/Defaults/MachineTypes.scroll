@@ -1,0 +1,48 @@
+title MachineTypes -- /Defaults
+../../site.scroll
+
+h1 Machine types
+
+p The W3 code is distributed with machine-specific files for certain platforms.
+
+ul
+ li Binaries, where they exists, are in subdirectories of the /pub/www/bin distribution directory.
+ li Machine-specific Makefiles and other sources are in subdirectories of the Implementation (src) directory for a product.
+
+p The subdirectory names are as follows. Please consider all trademarks to be acknowledged as such.
+
+dl
+ dt apollo&#95;m68k
+ dd Apollo unix machines based on the M680x0 series CPU. (i.e. not HP snake)
+ dt decstation
+ dd Digital DECstations. (MIPS-based workstations)
+ dt mac
+ dd The Macintosh range from Apple.
+ dt next
+ dd NeXT -- all machines (non-RISC)
+ dt pc-nfs
+ dd IBM-PC compatible, with socket library from the PC-NFS product.
+ dt rs6000
+ dd IBM's rs6000 range of AIX workstations
+ dt sgi
+ dd Silicon Graphics Inc's workstations.
+ dt snake
+ dd HP700 and HP800 series.
+ dt sun3
+ dd The sun-3 (M68k based) series of workstations.
+ dt sun4
+ dd The sun4 (RISC) series of worksations.
+ dt vax&#95;ultrix
+ dd VAX machines running ultix for which gcc exists.
+ dt vax&#95;ultrix&#95;cc
+ dd VAX machines tunning ultrix, using the native cc compiler.
+ dt vms
+ dd The VMS operating system for DEC's VAX range.
+ dt unix
+ dd Generic unix source: if your machine is not listed, check these Makefiles for necessary changes fro yoru system then run them. If you need to make changes please mail back the new file to www-bug@info.cern.ch for inclusions in future releases.
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/MachineTypes.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/MachineTypes.html</a>
+ addClass copyNote

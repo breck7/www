@@ -1,0 +1,33 @@
+title HTTPAddressing -- /Addressing
+../site.scroll
+
+h1 HTTP Addressing
+
+p With an access code of http:, a protocol introduced for the WWW initiative is used to acquire data from a server. This is the "Hypertext Transfer protocol", <a name="1" href="../Protocols/HTTP/AsImplemented.html">HTTP</a> , a simple search and retrieve (S and R) protocol.
+
+p The syntax of an http address is, with [] indicating optional parts (see <a name="5" href="BNF.html#1">BNF description</a> ),
+
+html
+ <pre>		http : // hostname [ : port ] / path [ ? searchwords ]</pre>
+
+p for example, the following are valid addresses:
+
+html
+ <pre> 		http://info.cern.ch/hypertext/WWW/TheProject.html
+ 		http://crnvmc.cern.ch/FIND?sgml+examples</pre>
+
+p HTTP addresses conform to the WWW conventions, including the possibility of using the <a name="4" href="Search.html">search format</a> . The significance of the items in the path part of the document name is completely up to the server. Different paths may be used to select different databases, different views of the same database, etc.
+
+dl
+ dt hostname
+ dd This is the name of the server in internet form. A numeric form (e.g. 128.141.201.74) may be used, by the domain name form (e.g. info.cern.ch) is preferred. The hostname is mandatory.
+ dt port
+ dd This is a numeric port number. If a non-numeric string is used, it must be a defined service name. Note that as there is no central repository for service names (they are defined locaaly for each host), a service name is NOT an appropriate way to specify a port number for a hypertext address. If the port number is omitted the preceding colon must also be omitted. In this case, port number 2784 is assumed [This may change!].
+
+p See also: <a name="3" href="Addressing.html">WWW addressing in general</a> , <a name="2" href="../Protocols/HTTP.html">HTTP protocol</a> . &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/HTTPAddressing.html">info.cern.ch/hypertext/WWW/Addressing/HTTPAddressing.html</a>
+ addClass copyNote

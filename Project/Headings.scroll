@@ -1,0 +1,30 @@
+title Headings -- /Project
+../site.scroll
+
+h1 Function Headings
+
+p This style concerns the comments, and so is not essential to compilation. However, it helps readability of code written by a number of people. Some of these conventions may be arbitrary, but are none the less useful for that.
+
+h2 Format
+
+p See a <a name="1" href="https://info.cern.ch/hypertext/WWW/Project/Ex&#95;Heading.html">sample procedure heading</a> . Note:-
+
+ul
+ li White space of two lines separating functions.
+ li The identifier of the function right-justified to make it easy to find when flicking through a listing
+ li The separate definitions for standard and old C.
+ li The macros PUBLIC and PRIVATE (in <a name="2" href="IncludeFiles.html#1">HTUtils.h</a> ) expand to null and to "static" respectively. They show that one has thought about whether visibility is required outside the module, and they get over the overloading of the keyword "static" in C. Use one or the other. (Use for top level variables too).
+
+h2 Entry and exit condidtions
+
+p It is most important to document the function as seen by the rest of the world (especially the caller). The most important aspects of the appearance of the function to the caller are the pre- and post-conditions.
+
+p The pre conditions include the value of the parameters and structures they point to. Both include any requirements on or changes to global data, the screen, disk files, etc.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Headings.html">info.cern.ch/hypertext/WWW/Project/Headings.html</a>
+ addClass copyNote

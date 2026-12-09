@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Features added to www line-mode browser</title>
+ <script>/* This HTML was generated from Features.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Features.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Improvements made to the a name=7 href=QuickGuide.htmlline-mode browser/a are listed in reve">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Features added to www line-mode browser">
+ <meta property="og:description" content="Improvements made to the a name=7 href=QuickGuide.htmlline-mode browser/a are listed in reve">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Features.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Features added</h1>
+<p id="particle9" class="scrollParagraph">Improvements made to the <a name="7" href="QuickGuide.html">line-mode browser</a> are listed in reverse chronological order. (See also the <a name="3" href="Bugs.html">bug list</a> )</p>
+<h2 id="particle11" >Not yet released</h2>
+<ul id="particle13" ><li id="particle0" >Makefile for rs6000 fixed. (rs6000 cc does not have good -o flag). Binary available for rs6000 again.</li></ul>
+<h2 id="particle15" >16 Oct 92: Version 1.3a</h2>
+<ul id="particle17" ><li id="particle0" ><a name="12" href="Commands.html#6">SOURCE</a> command prefix allows printing, pipiping etc postscript source without formatting. SOURCE PRINT prints a postscript file. SOURCE > allows the original source to be saved.</li>
+<li id="particle1" ><a name="11" href="CommandLine.html#7">-listrefs</a> option allow noninteractive output to be followed by lists of addresses of documents referred to.</li>
+<li id="particle2" >MANUAL command takes a hypertext jump straight to the latest version of the online manual. (HELP is still local slightly context-sensitive help).</li></ul>
+<h2 id="particle19" >Oct 92 version 1.2l</h2>
+<ul id="particle21" ><li id="particle0" >Bug in Gopher access removed.</li>
+<li id="particle1" >Now uses common code library</li></ul>
+<h2 id="particle23" >version 1.2k</h2>
+<ul id="particle25" ><li id="particle0" >Default port number changed to 80 &#42;&#42;&#42;&#42;.</li></ul>
+<h2 id="particle27" >18 May 92 version 1.2h</h2>
+<ul id="particle29" ><li id="particle0" >PS command added to print document on local printer attached to a terminal. Special compilation flag SLAVE&#95;PRINTER.</li>
+<li id="particle1" >BUG FIX: Crashes on some machines only fixed (malloc length error on HTTP.c.)</li></ul>
+<h2 id="particle31" >version 1.2f</h2>
+<ul id="particle33" ><li id="particle0" >Bug fix: telnet under unix: -l option was put AFTER the host name. Fixed 27-Mar-92.</li></ul>
+<h2 id="particle35" >Version 1.2e</h2>
+<ul id="particle37" ><li id="particle0" >New command: 'Verbose' toggles verbose mode on/off as per '-v' command switch.</li>
+<li id="particle1" >New command: for Unix, 'cd' or 'lcd' changes the local working directory (as in FTP clients).</li>
+<li id="particle2" >Command input handled more efficiently. Should use readline() in the future, with completion on anchor names..</li>
+<li id="particle3" >Some minor bug fixes.</li></ul>
+<h2 id="particle39" >Version 1.2d</h2>
+<ul id="particle41" ><li id="particle0" >COMMENT tag introduced for future use only.</li>
+<li id="particle1" >Speed improvement: Use of a hash table for document names improves load time especially of documents with many links.</li></ul>
+<h2 id="particle43" >Version 1.2c</h2>
+<ul id="particle45" ><li id="particle0" >Bug fix: unknown tags without attributes caused text to be skipped until the end of the next tag. This lead to missing information (like phone numbers! ) in CERN yellow pages listing and a strange format for the xfind server.</li></ul>
+<h2 id="particle47" >Version 1.2b</h2>
+<p id="particle49" class="scrollParagraph">Release includes a few strict C bug fixes for the Mac, and adds makefile for pc-nfs.</p>
+<h2 id="particle51" >Version 1.2a</h2>
+<ul id="particle53" ><li id="particle0" >Feature: the -source option makes www load the unparsed source from HTML servers. See <a name="9" href="CommandLine.html#5">details</a> ...</li>
+<li id="particle1" >Tags MENU and DIR introduced for future use.</li>
+<li id="particle2" >Bug fix: The style was not set until a style change occured: therefore, formatting of any text before a heading etc was wrong (no paragraph spacing, indents, etc).</li>
+<li id="particle3" >Bug fix: Newlines in HTML source are not taken as blanks if they follow other white space. This caused initial blanks on some paragraphs when a newline followed a tag.</li></ul>
+<h2 id="particle55" >Feb 12 1992: Version 1.2</h2>
+<ul id="particle57" ><li id="particle0" >Binaries generated for unix and vms hosts, for general announcement. Code fixes for compilation on the various platforms.</li></ul>
+<h2 id="particle59" >Version 1.1c</h2>
+<ul id="particle61" ><li id="particle0" >www can be used as a filter: The - option (a dash by itself) makes it take HTML data from stdin. See <a name="8" href="CommandLine.html#4">details</a></li>
+<li id="particle1" >FTP directories contain pointers back to their parent directory.</li>
+<li id="particle2" >Bug fix: News access didn't work on little-endian machines (VAX etc).</li>
+<li id="particle3" >Bug fix: VMS descrip.mms file was not complete.</li></ul>
+<h2 id="particle63" >Version 1.1b</h2>
+<ul id="particle65" ><li id="particle0" >Bug fix: when using the ">" and "|" commands in www on a document whose name contained shell metacharacters, it failed.</li>
+<li id="particle1" >Bug fix: HTBrowse.h missing from source release.</li></ul>
+<h2 id="particle67" >Version 1.1a</h2>
+<ul id="particle69" ><li id="particle0" >Bug fix: news server address always taken as "cernvax" : see <a name="6" href="NewsServer.html">documentation</a></li></ul>
+<h2 id="particle71" >January 1992 Version 1.1</h2>
+<ul id="particle73" ><li id="particle0" >"Gopher" protocol added to allow access to those campus-wide systems using that protocol.</li>
+<li id="particle1" >"Telnet:" access added for information system which don't have a server at all;</li>
+<li id="particle2" >Allows gateways to be defined for arbitrary new (or old) naming schemes, eg setenv WWW&#95;wais&#95;GATEWAY //node:port/</li>
+<li id="particle3" >Bug fixes: the -n option didn't work properly in v1.0</li></ul>
+<h2 id="particle75" >Version 1.0 (released as alpha test only)</h2>
+<ul id="particle77" ><li id="particle0" >New archiecture, more modularity.</li>
+<li id="particle1" >"News" access added: picks up news using NNTP as the NeXT W3 browser does.</li>
+<li id="particle2" >Forward and reverse scrolling.</li>
+<li id="particle3" >"Next" and "Previous" commands added to allow to move to next article in a list.</li>
+<li id="particle4" >Bug fix: Searches are now only allowed on indexes.</li></ul>
+<h2 id="particle79" >Version 14a</h2>
+<ul id="particle81" ><li id="particle0" >Logfile option -l, and -h allows remote usage to be logged. (Existed in version 14, but bug in that log file was all one line!)</li>
+<li id="particle1" >If telnet used, default logfile /usr/adm/www-log- is used even though no -l logfileroot is specified.</li></ul>
+<h2 id="particle83" >November 1991 version 0.14</h2>
+<ul id="particle85" ><li id="particle0" >The &#96;Recall' command now displays references as &#96;R 1', &#96;R 2', etc. instead of just &#96;1', &#96;2', etc. so the user is reminded to type &#96;R &lt;number&gt;'.</li>
+<li id="particle1" >An out-of-range reference number will launch a keyword search if applicable. For instance, in the phone book, you can now type directly &#96;3755' instead of &#96;K 3755'.</li>
+<li id="particle2" >New command : &#96;(G)OTO &lt;address&gt;' jumps to the document specified by its hypertext address. The address may be absolute or relative to the current node.</li>
+<li id="particle3" >Clear screen after user input for NEWLIB and VM. NEWLIB-special source put in. VM version defaults to home page on //info.cern.ch.</li>
+<li id="particle4" >Entity handling &lt., &gt. and &amp. put in for text and TITLE fields.</li>
+<li id="particle5" >Bug fix: CR now ignored in remote FTP files which used to be displayed double-spaced.</li>
+<li id="particle6" >Bug fix: tabs in plain text were displayed as newlines! Now to next multiple of 8 columns.</li></ul>
+<h2 id="particle87" >version 0.12</h2>
+<ul id="particle89" ><li id="particle0" >-a xxx <a name="5" href="CommandLine.html#2">option</a> now allows the anchor format to be specified. The old -a option for anchor supression is renamed -na.</li>
+<li id="particle1" >Bug fix: occasional crash when going "back".</li>
+<li id="particle2" >Bug fix with the -n command line option. In non interactive mode the prompt was still produced.</li>
+<li id="particle3" >Now treats '\r' characters as '\n' characters.</li>
+<li id="particle4" >Reproduces last line of page at the top of the next page if a paragraph is split between them.</li>
+<li id="particle5" >Bug fix in FTP handling <a name="4" href="../../NeXT/Implementation/Features.html#9">as for NeXTStep editor</a> . (Could not access some sites).</li>
+<li id="particle6" >HTTP host addresses may now contain a port number after a colon to override the default.</li></ul>
+<h2 id="particle91" >15 August 1991 version 0.11</h2>
+<ul id="particle93" ><li id="particle0" >You can read the address of the current document in the HELP information.</li>
+<li id="particle1" >MVS and VM only: Line width reduced to 78 characters.</li></ul>
+<h2 id="particle95" >July 91 version 0.10</h2>
+<ul id="particle97" ><li id="particle0" >Bug fix for TOP commmand. Now functions correctly, and data is only buffered and formatted when the user requires more text, hence saving time.</li>
+<li id="particle1" >Can pick up on the users home environment, to display a certain intial page. Set variable (on VMS, logical name) WWW&#95;HOME to the full hypertext of the file or index you want to start with.</li>
+<li id="particle2" >Keyword search accepts longer strings.</li>
+<li id="particle3" >On VMS, VMS files may be accessed. The WWW address is still unix-like, with slashes, and is converted into VMS syntax by the browser. VMS users can now write their own hypertext and keep it on VMS, though it will only be readable (at the moment) from VMS machines.</li></ul>
+<h2 id="particle99" >June 91 version 0.9</h2>
+<ul id="particle101" ><li id="particle0" >Bug fix in anonymous FTP. The first version with a-ftp access.</li></ul>
+<h2 id="particle103" >24 May 91 version 0.8</h2>
+<ul id="particle105" ><li id="particle0" >Page size selection now works with -p (bug in version 0.7)</li>
+<li id="particle1" >Styles have been made more compact, plain text uses all 80 columns.</li>
+<li id="particle2" >Bug fix: Missing loop end condidtion caused crash when listing some documents</li>
+<li id="particle3" >Files with suffixes other than .HTML are treated as plain text.</li></ul>
+<h2 id="particle107" >21 May 91 version 0.7</h2>
+<ul id="particle109" ><li id="particle0" >Parameters avaliable on the command line :-</li></ul>
+<dl id="particle111" ><dt id="particle0" >-v</dt>
+<dd id="particle1" >Shows trace comments, including the pathways taken to locate a file.</dd>
+<dt id="particle2" >-n</dt>
+<dd id="particle3" >Makes the program non interactive with the user. No prompts are shown, and after the node is displayed it exits the program</dd>
+<dt id="particle4" >-p</dt>
+<dd id="particle5" >Turns off the paging. The page size can be selected by adding the value immediately after the 'p'.</dd>
+<dt id="particle6" >-a</dt>
+<dd id="particle7" >Stops positions of anchors being shown in the text.</dd></dl>
+<ul id="particle113" ><li id="particle0" >These options are particulary useful when redirecting the input into either a file or to the printer. They can also be used in any order on the command line, as long as 'WWW' is the first arguement.</li>
+<li id="particle1" >When the recall command is used to view what files have been visited, the titles of the files are used, rather than the file name. If there is no title then the file name is used.</li></ul>
+<h2 id="particle115" >14 May 91</h2>
+<ul id="particle117" ><li id="particle0" >The function HTOpen() called from HTAccess has been changed so that it takes two parameters instead of one. This extra one being a pointer to an address where the format style is stored as an integer. The translations of the integers to the formats can be seen in <a href="http://WWW.h" target="_blank">WWW.h</a>. At the momment this extra parameter is not used but will be in the near future so that more files can be accessed.</li></ul>
+<h2 id="particle119" >10 May 91</h2>
+<ul id="particle121" ><li id="particle0" >WWW now reads the formatted text into a double linked buffer one screen full at a time and then produces it on the screen. This enables checking of documents so that splitting of small paragraphs or titles does not occur at the bottom of the screen.</li>
+<li id="particle1" >An option is offered to return to the top of the present document being viewed.</li>
+<li id="particle2" >Tim added the necessary code so that WWW can now access remote files using anonymous FTP.</li></ul>
+<h2 id="particle123" >17 April 91</h2>
+<ul id="particle125" ><li id="particle0" >Modified WWW so that it is also executable on the SUN machines., i.e. using ordinary C.</li>
+<li id="particle1" >First version realeased on PRIAM, for testing by a few users, to gain feedback.</li>
+<li id="particle2" >Accepts keywords with the execute command.</li></ul>
+<h2 id="particle127" >8 April 91</h2>
+<ul id="particle129" ><li id="particle0" >Keywords can be entered on the command line.</li>
+<li id="particle1" >The input file is copied into a buffer as soon as it is opened, so that the input channel is closed as soon as possible and the server freed. The first 23 lines of the document are read into the buffer and produced onto the screen. As soon as this is done, the remaining file is read into the buffer so the input channel is closed.</li></ul>
+<h2 id="particle131" >7 March 91</h2>
+<ul id="particle133" ><li id="particle0" >Created an array called 'string&#95;space' which is filled with blank spaces to be used for printing out margins etc. This method of printing a string was found to be faster than individually printing spaces.</li>
+<li id="particle1" >A history mechanism has been included so that a list of all the documents viewed are stored so that the user can refer back to them using the BACK, HOME and RECALL commands.</li>
+<li id="particle2" >Changed code so that the browser can handle text which contains long words which exceed the allowed line length on their own. This is just done by continuing the word on the following line.</li>
+<li id="particle3" >Read titles and headings into a buffer before outputting so that in cases where the title has a word longer than the allowed line length can be dealt with (for example above).This could also be useful in helping to solve the above problem. Maybe extend the length of headings.</li></ul>
+<h2 id="particle135" >5 March 91</h2>
+<ul id="particle137" ><li id="particle0" >Handles a "LISTING" tag by treating it in the same way as an "XMP" tag. This is because, in the case of the line mode browser, the screen is limited to 80 columns and so the browser is unable to work with the 132 columns which the "LISTING" tag normally expects.</li>
+<li id="particle1" >Handles an "ADDRESS" tag, which left justifies the text.</li></ul>
+<h2 id="particle139" >27 Feb 91</h2>
+<ul id="particle141" ><li id="particle0" >Lists and the help menu are not so spread out, as before.</li>
+<li id="particle1" >The browser works with file numbers rather than the file pointers.</li>
+<li id="particle2" >Tidied up paging, with the last line of a page repeated at top of next.</li>
+<li id="particle3" >Deals with tags within anchors.</li></ul>
+<h2 id="particle143" >11 Feb 91</h2>
+<ul id="particle145" ><li id="particle0" >HTTP access to cernvm server, including FIND and NEWS tested.</li>
+<li id="particle1" >Browser can be executed by 'WWW' , 'YP' (yellow pages), 'XNEWS', or 'FIND'.</li>
+<li id="particle2" >"PLAINTEXT" tag added. Prints out the node exactly as it finds it in the file.</li>
+<li id="particle3" >Prompt only contains appropriate options, as does the help message.</li>
+<li id="particle4" >Keyword search option added.</li></ul>
+<h2 id="particle147" >Before Feb 91</h2>
+<ul id="particle149" ><li id="particle0" >Text formatting and line wrapping completed to a reasonable standard.</li>
+<li id="particle1" >Removed section of program where 'r' has to be entered in order to select a reference.</li>
+<li id="particle2" >When no hypertext references have been found, the browser informs the user, and doesn't offer the list option in the help menu.</li>
+<li id="particle3" >Produces an error message if the user tries to select a reference or menu, when no references have been found.</li>
+<li id="particle4" >Records whether an anchor is a NAME or an HREF.</li>
+<li id="particle5" >Stop &#42;&#42;&#42;&#42; END &#42;&#42;&#42;&#42; (now [End]) appearing in the wrong places. This problem appears due to the lines in the html file being too long, so this causes an error in the 'C' run time.</li>
+<li id="particle6" >Handles a glossary.</li>
+<li id="particle7" >&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</li></ul>
+<address><a name="1" href="http://info.cern.ch/hypertext/WWW/People.html#Pellow">Nicola P</a> ,<a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html"> Tim BL</a> ,<a name="10" href="http://info.cern.ch/hypertext/WWW/People.html#Groff"> JFG</a></address>
+<hr>
+<p id="particle154" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Features.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Features.html</a></p>
+</body>
+</html>

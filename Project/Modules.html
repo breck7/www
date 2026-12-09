@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Modules -- /Project</title>
+ <script>/* This HTML was generated from Modules.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Modules.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Object oriented programming classes are not supported.">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Modules -- /Project">
+ <meta property="og:description" content="Object oriented programming classes are not supported.">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Modules.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Rules for straight ANSI C:</h1>
+<h2 id="particle9" >Assumptions</h2>
+<p id="particle11" class="scrollParagraph">Object oriented programming classes are not supported.</p>
+<h2 id="particle13" >A program</h2>
+<p id="particle15" class="scrollParagraph">A program's executable code is made up of</p>
+<ul id="particle17" ><li id="particle0" >global variables, knowable to all code.</li>
+<li id="particle1" >several modules of routines and corresponding private global variables, some of the routines and/or variables may be exported to other modules.</li>
+<li id="particle2" >a main routine, which starts the program and normally exports nothing.</li></ul>
+<h2 id="particle19" >Source code files</h2>
+<p id="particle21" class="scrollParagraph">For maintenance, the source code is written as:</p>
+<ul id="particle23" ><li id="particle0" >one or more ".d" files containing definitions (no variables nor routines!) A ".d" file never generates code. The set of ".d" files implements a hierarchical tree of dependencies between the definitions.</li>
+<li id="particle1" >one or more modules, each consisting of a ".h" file and a ".c" file. A ".c" file always generates code. A ".h" file defines only what the module exports to others, and never generates any code. Its definitions may however depend on ".d" files.</li>
+<li id="particle2" >one main routine file, which is ".c" and possibly has no ".h" file (it normally exports nothing).</li></ul>
+<h2 id="particle25" >Simulating Modules with include files</h2>
+<p id="particle27" class="scrollParagraph">We try to simulate modules with include files. As stated above, the source of a module consists of:</p>
+<ul id="particle29" ><li id="particle0" >a ".h" file with the exported constants, variables and routine headers,</li>
+<li id="particle1" >a ".c" file with the private constants and variables and the code of all routines.</li></ul>
+<p id="particle31" class="scrollParagraph">The ".h" file is included by other modules, which must see the variable as extern during their compilation. The exporting module also needs the declarations, but without the "extern" keyword. Therefore either the declarations occur again inside the module's ".c" file or we find a mechanism of re-using the ".h" file. Writing the declarations twice means a maintenance problem when changes happen.</p>
+<p id="particle33" class="scrollParagraph">The following mechanism is proposed for including ".h" files:</p>
+<ul id="particle35" ><li id="particle0" >a declaration of an exported variable is preceded by the word "PROVIDE".</li>
+<li id="particle1" >every ".h" file uses</li></ul>
+<pre>                           #include &lt;Importation.d&gt;</pre>
+<p id="particle39" class="scrollParagraph">in order to define "PROVIDE" to be either null or "extern" depending on whether the word "IMPORT" is defined.</p>
+<ul id="particle41" ><li id="particle0" >If a variable is initialised, then its initial value is given as</li></ul>
+<pre>                           INITIALLY(initial value);</pre>
+<p id="particle45" class="scrollParagraph">(no equal sign!). Example for initialising exported integer i to 5:</p>
+<pre>                           PROVIDE int i INITIALLY(5);</pre>
+<p id="particle49" class="scrollParagraph">The file Importation.d contains:</p>
+<pre>                      #undef PROVIDE
+                      #ifdef IMPORT
+                         #define PROVIDE extern
+                         #define INITIALLY(s)
+                      #else
+                         #define PROVIDE
+                         #define INITIALLY(s) = s
+                         #endif</pre>
+<p id="particle53" class="scrollParagraph">Thus, in a module A which imports from a module B, the ".c" file starts with:</p>
+<pre>                      #define IMPORT
+                         #include "B.h"
+                         ...
+                         #undef IMPORT</pre>
+<p id="particle57" class="scrollParagraph">But module B's ".c" file has the line</p>
+<pre>                      #include "B.h"</pre>
+<p id="particle61" class="scrollParagraph">outside of "#define IMPORT" / "#undef IMPORT" brackets.</p>
+<p id="particle63" class="scrollParagraph">The ".h" file of a module never imports from other modules (but it can of course use #include for definitions).</p>
+<h2 id="particle65" >Global variables</h2>
+<p id="particle67" class="scrollParagraph">Because they are instantiated as code, they are written as a module.</p>
+<p id="particle69" class="scrollParagraph">Because there are only variables, the ".h" file contains all the declarations and the ".c" file is empty apart from an include for generation of the code. The ".c" file is simply:</p>
+<pre>                      #include "Globals.h"</pre>
+<h2 id="particle73" >The Main routine</h2>
+<p id="particle75" class="scrollParagraph">The main routine's ".c" file looks like:</p>
+<pre>                  #include &lt;... .h&gt;
+                      #include &lt;... .h&gt;
+
+                      #define IMPORT
+                      #include "Definitions.d"
+                      #include "Globals.h"
+                      #include "A.h"
+                      #include "B.h"
+                      #include "... ".h""
+                      #undef IMPORT
+
+
+                 void main() {
+                      ...
+                      ...
+                      }</pre>
+<p id="particle79" class="scrollParagraph"><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau"> RC</a></p>
+<hr>
+<p id="particle82" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Modules.html">info.cern.ch/hypertext/WWW/Project/Modules.html</a></p>
+</body>
+</html>

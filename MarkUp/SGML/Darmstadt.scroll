@@ -1,0 +1,31 @@
+title Darmstadt -- /SGML
+../../site.scroll
+
+h1 Darmstadt SGML archive
+
+p ...This seems to be a good opportunity to bring the <a name="1" href="../SGML.html">SGML</a> archive at Darmstadt (Germany) into mind again. ;-) It should be of interest especially for European SGML folks.
+
+html
+ <pre>	ftp.th-darmstadt.de [130.83.55.75]
+ 	directory pub/text/sgml/</pre>
+
+p All Davenport stuff may be found in pub/text/sgml/davenport. In the archive you'll also find free parsers etc.
+
+p Most files in this archive are updated automatically each Sunday. Ie, if a file/directory is updated at the reference site (here ftp.ora.com) it will be available in Darmstadt RSN.
+
+p More contributions are welcome. (Advice which TEI-L files to mirror would also be of interest -- my time does not allow to work this out by myself.) Archive access via mail-server will be available next January.
+
+html
+ <pre>Enjoy
+ 
+ --
+ Joachim
+ 
+ =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+ Joachim Schrod			Email: schrod@iti.informatik.th-darmstadt.de
+ Computer Science Department
+ Technical University of Darmstadt, Germany</pre>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/SGML/Darmstadt.html">info.cern.ch/hypertext/WWW/MarkUp/SGML/Darmstadt.html</a>
+ addClass copyNote

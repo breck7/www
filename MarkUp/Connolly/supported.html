@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTML Guide: MarkUp Supported by the Library</title>
+ <script>/* This HTML was generated from supported.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/supported.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="These are a little tricky, and might break some quick-and-dirty implementations. But they are parsed">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTML Guide: MarkUp Supported by the Library">
+ <meta property="og:description" content="These are a little tricky, and might break some quick-and-dirty implementations. But they are parsed">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="supported.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" ><a name="top">HTML Extremes</a></h1>
+<p id="particle9" class="scrollParagraph">These are a little tricky, and might break some quick-and-dirty implementations. But they are parsed correctly by implementations based on <a name="id1" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/libHTML.tar.Z">libHTML</a>.</p>
+<p id="particle11" class="scrollParagraph">These constructs are not recommended.</p>
+<h2 id="particle13" >Document Structure</h2>
+<h4 id="particle15" >The tags for this element have spaces in them.</h4>
+<h4 id="particle17" >Another H4 Just in case it missed the close tag with spaces</h4>
+<h2 id="particle19" >Header Elements</h2>
+<h2 id="particle21" >Body Elements</h2>
+<h3 id="particle23" ><a name="delimiters">Delimiter Recognition</a></h3>
+<p id="particle25" class="scrollParagraph">Character reference (not used in HTML): '&#SPACE;' and &#200;. And character from data: &, and from markup: &amp;.</p>
+<p id="particle27" class="scrollParagraph">And-hash from data: &# and from markup &amp;#.</p>
+<p id="particle29" class="scrollParagraph">Less-thans as data: &lt; &lt;1 &lt;-)</p>
+<p id="particle31" class="scrollParagraph">Less-than-slash as data: &lt;/ &lt;/1 &lt;/-)</p>
+<p id="particle33" class="scrollParagraph">greater-than (pretty much always data): > abc> 0></p>
+<p id="particle35" class="scrollParagraph">comment: The sample implementation groks.</p>
+<p id="particle37" class="scrollParagraph">comment w/space between -- and &gt;:</p>
+<hr>
+<p id="particle40" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/supported.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/supported.html</a></p>
+</body>
+</html>

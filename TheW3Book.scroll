@@ -1,0 +1,23 @@
+title TheW3Book -- /WWW
+site.scroll
+
+h1 World-Wide Web
+
+p Documentation on the World Wide Web is normally picked up by browsing with a W3 browser. If you need a printed copy, it is also available in "laTeX" and "Postscript" formats by anonymous FTP from node info.cern.ch.
+
+p This document introduces the "World Wide Web Book", a paper document derived from the hypertext about the project. The book contains
+
+ul
+ li General informaion about the project, people and history;
+ li A list of things to be done, including how YOU can put data onto the web;
+ li A technical discussion of the design issues in projects such as WWW;
+ li Actual details of the implementation of the WWW project
+ li Such low-level details as software architecures and coding standards
+
+p The text of the book has been automatically generated from the hypertext, so it may seem strange in places due to links in the hypertext which are not there in the printed copy.
+
+p The authors of the material are general members of the W3 team at CERN, except where otherwise noted.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/TheW3Book.html">info.cern.ch/hypertext/WWW/TheW3Book.html</a>
+ addClass copyNote

@@ -1,0 +1,30 @@
+title BuildingBackLinks -- /DesignIssues
+../site.scroll
+
+h1 Building back-links
+
+h2 Why back links?
+
+p This <a name="1" href="Topology.html#14">discussion on link topology</a> differetiates between systems with mon-directional and those with bidirection links. In practice, a system
+
+p in which different parts of the web have different capabilities cannot insist on bidirectional links.
+
+p Imagine, for example the publisher of a large and famous book to which many people refer but who has no interest in maintaining his end of their links or indeed in knowing who has refered to the book. In this case the link may be only of use to the person who made it.
+
+p However, there are cases in which the back-links are of great interest, and so they may be generated off line.
+
+h2 How?
+
+p One way is for a <a name="2" href="../Terms.html#daemon">daemon</a> to read all of the documenst on a particular domain, and make a database of the links, then redistribute to the servers the back links.
+
+p Another way is suggested by Phillip Hallam-Baker who "wondered about a tag being added to the get protocol to indicate where the text was being accessed from. This could then be used by intelligent servers to create back links - if this was desired. This would allow the wed to grow dynamicaly since I would know that logging onto any "key" W3 server I would be able to travel to all those parts of the web I was meant to..."
+
+p This method would also provide intersting statistics on the use of particular links, which would enhance the usage logging.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/BuildingBackLinks.html">info.cern.ch/hypertext/WWW/DesignIssues/BuildingBackLinks.html</a>
+ addClass copyNote

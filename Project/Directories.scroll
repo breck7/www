@@ -1,0 +1,17 @@
+title Directories -- /Project
+../site.scroll
+
+h1 Directory structure
+
+p This is an outline of the directory structure used to support multiple platforms.
+
+ul
+ li All code is under a subdirectory "Implementation" at the appropriate point in the tree.
+ li All object files are in a subdirectory Implementation/xxx where xxx is the machine name. See for example WWW/LineMode/Implementation/&#42;.
+ li Makefiles in the system-specific directories incldue a CommonMakefile which is in the parent Implementation directory (..).
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Directories.html">info.cern.ch/hypertext/WWW/Project/Directories.html</a>
+ addClass copyNote

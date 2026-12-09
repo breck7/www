@@ -1,0 +1,20 @@
+title Bugs -- VMS Help server
+../site.scroll
+
+h1 VMS Help server Bugs
+
+p This is a list of known bugs and desired improvements. Don't let it shrink too fast : send your bug reports and suggestions to <a name="1" href="../People.html#groff">Jean-Francois Groff</a> (jfg@cernvax.cern.ch).
+
+ul
+ li The keyword search works fine on any number of levels down, but then the generic daemon doesn't know how deep the server went, so anchor names lack the intermediate levels. Solution : generate anchor names relative to the input path (before '?').
+ li DANGER : Attempts to access VMS topics with a weird name like ":=" will crash the server because VMS will try to create a .HLP file with an invalid file specification due to these special characters. Solution : Make a good escaping system (that works with VMS and Un&#42;x styles as well). Crude and bulletproof solution : Ignore any offending topic name !
+ li Reference to another help library through @ will only search SYS$HELP for the corresponding .HLB file.
+ li We need an overview page that lists all help libraries available.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">JFG</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/VMSHelp/Bugs.html">info.cern.ch/hypertext/WWW/VMSHelp/Bugs.html</a>
+ addClass copyNote

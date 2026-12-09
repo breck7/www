@@ -1,0 +1,27 @@
+title Announcement&#95;00 -- FineWWW
+../site.scroll
+
+h1 Another tty-based browser (Beta)
+
+html <address>Date: Wed, 25 Nov 92 20:52:37 -0500<p>From: Thomas A. Fine &lt;fine@cis.ohio-state.edu><p>To: www-talk@nxoc01.cern.ch</address>
+
+p I just put my tty-based browser up for ftp. This is a Beta release (I guess I'll find out just how beta it is :-). It's written in perl, so you may also need to pick up perl.
+
+p You can get the browser via ftp from archive.cis.ohio-state.edu, in pub/w3browser/w3browser-0.1.shar.
+
+p It's a shar file, so unpack with
+
+html
+ <pre>			sh w3browser-0.1.shar</pre>
+
+p and it will create files in your current directory.
+
+p I've included my own version of termcap.pl (normally a standard perl distribution file, I think), because I found a bug in ours. I'll check after thanksgiving to see if there's a more recent version with an official bug fix.
+
+p Use, enjoy, comment, and flame.
+
+p tom
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FineWWW/Announcement_00.html">info.cern.ch/hypertext/WWW/FineWWW/Announcement_00.html</a>
+ addClass copyNote

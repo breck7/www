@@ -1,0 +1,22 @@
+title WWW Project Status
+../site.scroll
+
+h1 Status of WWW <a name="wwwnext">Browser-Editor on the NeXT</a>
+
+p This is a complete hypertext generation and browsing application, designed to test the concepts and design decisions of the WWW project.
+
+dl
+ dt Author
+ dd <a name="7" href="../People.html#BernersLee"> TBL</a>
+ dt Status:
+ dd Beta-test version or prototype available. Comments solicited. Basicaly FROZEN since summer '91 but minor bug fixes at times.
+ dt Latest version
+ dd 0.14 released Nov 22 1992. See <a name="z66" href="Implementation/Features.html">change history</a>.
+ dt Next target:
+ dd Serious upgrade to use common code. Date?
+ dt More information:
+ dd <a name="2" href="WorldWideWeb.html"> User Documentation</a> , <a name="z65" href="Implementation/Features.html">Change history</a>,<a name="3" href="Implementation/Bugs.html"> Prioritized list of things still to be done</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/Status.html">info.cern.ch/hypertext/WWW/NeXT/Status.html</a>
+ addClass copyNote

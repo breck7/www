@@ -1,0 +1,14 @@
+title HyperText Design Issues: Annotation
+../site.scroll
+
+h1 Annotation
+
+p Annotation is the linking of a new commentary node to someone else's existing node. It is the essence of a collaborative hypertext. (See<a name="1" href="Multiuser.html"> Multiuser considerations</a> )
+
+p There is a problem when the web includes more than one authentication domain. See ªprotectionº.
+
+p See also: <a name="5" href="LinkToLiving.html">The problem of linking to living documents</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Annotation.html">info.cern.ch/hypertext/WWW/DesignIssues/Annotation.html</a>
+ addClass copyNote

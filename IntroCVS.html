@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>IntroCVS -- /WWW</title>
+ <script>/* This HTML was generated from IntroCVS.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/IntroCVS.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="a name=0 href=http://info.cern.ch/hypertext/WWW/People.html#CailliauRC/a">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="IntroCVS -- /WWW">
+ <meta property="og:description" content="a name=0 href=http://info.cern.ch/hypertext/WWW/People.html#CailliauRC/a">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="IntroCVS.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Introduction of CVS</h1>
+<h2 id="particle9" >Aug 3 -- to keep in mind:</h2>
+<ul id="particle11" ><li id="particle0" >change directory structure only if necessary,</li>
+<li id="particle1" >change makefiles only if necessary</li>
+<li id="particle2" >develop a script that can change links in a set of .html files to a new value (since some source files are referred to from the documentation.)</li>
+<li id="particle3" >if 'src' is used by ASIS and the CERN Library, and 'implementation' is used only by us, then we should get rid of 'implementation'</li></ul>
+<h2 id="particle13" >aug 7 -- what about...</h2>
+<ul id="particle15" ><li id="particle0" >why do we need "extern" in front of function prototypes?</li></ul>
+<h2 id="particle17" >aug 10</h2>
+<ul id="particle19" ><li id="particle0" >more experiments with CVS give good feeling (except that we did not manage to remove a file). When a developer requests an update for a file of which he has a copy "A", CVS looks at the original version "O" that he checked out AND at the latest version "L" (as checked in by the other developer). If "L" differs from "O" in a part where "O" and "A" are the same, then that difference is propagated into "A". If "L" differs from "O" in a part where "A" also differs from "O". then that is a conflict. It is marked in "A" and a backup of the original "A" (before the update" is put in ".#A".</li></ul>
+<p id="particle21" class="scrollParagraph"><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a></p>
+<hr>
+<p id="particle24" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/IntroCVS.html">info.cern.ch/hypertext/WWW/IntroCVS.html</a></p>
+</body>
+</html>

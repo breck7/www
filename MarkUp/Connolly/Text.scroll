@@ -1,0 +1,87 @@
+title HTML Guide: Text and Markup
+../../site.scroll
+
+h1 Text and Markup
+
+p This part of <a name="id3" href="MarkUp.html">the HTML reference</a> is an explanation of SGML syntax as it applies to HTML. For lexical issues, the purpose is to take the standard and reduce it from the abstract system that is SGML to a concrete language, HTML. For structural issues, the purpose is to give you enough background to read <a name="id1" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>.
+
+h2 Structured Text
+
+p An HTML document is a hierarchy of elements. Each element has a name, some attributes, and some content. Most elements are represented in the document as a start tag, which gives the name and attributes, followed by the content, followed by the end tag. For example:
+
+p &lt;HTML> &lt;TITLE> A sample HTML document &lt;/TITLE> &lt;H1> An Example of Structure &lt;/H1> Here's a typical paragraph. &lt;P> &lt;UL> &lt;LI> Item one has an &lt;A NAME=anchor> anchor &lt;/A> &lt;LI> Here's item two. &lt;/UL> &lt;/HTML>  Some elements (e.g. P, LI) are "empty." They have no content. They show up as just a start tag.
+
+p For the rest of the elements, the content is a sequence of data characters and nested elements. The content must match the element's model group from its declaration in <a name="id17" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>.
+
+p Using the example from above, the content of the UL element is the sequence "LI, #PCDATA, A, LI, #PCDATA". This matches the model group from the UL element declaration: "(#PCDATA|LI|A)+".
+
+h2 Parsing Content Into Data and Markup
+
+p An HTML document is like a text file, except that some of the characters are interpreted as markup, rather than document content. The following table lists the special character sequences that separate data from markup in an HTML document.
+
+h3 <a name="delimiters">SGML delimiters</a>
+
+dl
+ dt CRO
+ dd Character Reference Open: "&amp;#", when followed by a letter or a digit, signals a character reference. SGML idioms include things like "&amp;#168;" and "&amp;#SPACE;". It is not used in HTML.
+ dt ERO
+ dd Entity Reference Open: "&amp;", when followed by a letter, signals an <a name="id2" href="#Entities">entity reference</a>.
+ dt <a name="ETAGO">ETAGO</a>
+ dd End Tag Open: "&lt;/", when followed by a letter, signals an <a href="#Tags">end tag. </a>
+ dt MDO
+ dd Markup Declaration Open: "&lt;!", when followed by a letter or "--" or "[", signals one of several SGML markup declarations. The only purpose it serves in HTML is to introduce <a name="id11" href="#Comments">comments</a>.
+ dt MSC
+ dd Marked Section Close: "]]", when followed by ">" signals the end of a marked section. While marked sections are not used by HTML, this sequence of characters is recognized and reported as an error by conforming SGML parsers.
+ dt PIO
+ dd Processing Instruction Open: "&lt;?" signals a processing instruction. It is not used in HTML.
+ dt STAGO
+ dd Start Tag Open: "&lt;", when followed by a letter, signals a <a href="#Tags">start tag</a>.
+
+h3 <a name="PCDATA">Normal Text: Parsed Character Data</a>
+
+p In <a name="id9" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>, the symbol PCDATA stands for parsed character data, the normal text characters in an HTML document.
+
+p The text consists of a stream of lines. The division into lines has no significance apart from indicating a word end.
+
+p All of the SGML delimiters listed in <a name="id16" href="#delimiters">the table of delimiters</a>are recognized in PCDATA.
+
+h3 <a name="CDATA">Raw Text: Character Data</a>
+
+p In <a name="id15" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>, the symbol CDATA stands for character data, the text without markup in an SGML document. Only the end tag open <a name="id14" href="#delimiters">delimiters</a> is recognized in CDATA.
+
+h2 <a name="Tags">Tags</a>
+
+p The characters in an SGML document are organized into a heirarchy of elements by the use of tags. Tags are set off from the data characters by angle brackets: '&lt;' and '&gt;'.
+
+h3 Names
+
+p The element name immediately follows "&lt;". Names consist of a letter followed by up to 33 letters, digits, periods, or hyphens. Names are not case sensitive.
+
+h3 Attributes
+
+p Following the element name, whitespace and attributes are allowed. An attribute consists of a name, an equal sign, and a value. Spaces are allowed around the equal sign.
+
+p The value is either a token or a literal. A token is up to 34 letters, digits, periods, or dashes. Tokens are case sensitive.
+
+p A literal is a string surrounded by single quotes or a string surrounded by double quotes. Entity references are processed inside attribute values as inside PCDATA. The length of an attribute value (after entity processing) is limited to 1024 characters.
+
+p Each attribute has a type, which puts constraints on the values it can have. For example, the NAME attribute of the A element is an ID. An ID is a name that must be unique among all IDs in the document.
+
+h2 <a name="Entities">Entities</a>
+
+p In order to include characters that would otherwise be parsed as markup, you can use entity references refer to some of characters.
+
+p An entity reference is an ampersand, followed by a name, followed by a semicolon. No spaces are allowed within an entity reference. For example:
+
+html
+ <pre>This is how you include a &amp;amp;lt;tag&amp;amp;gt; as data.</pre>
+
+h2 <a name="Comments">Comments</a>
+
+p Comment declarations can be used include information aimed at persons and tools that read the document in source form. This information will be ignored when the document is processed by an SGML parser.
+
+p Comments begin with the character sequence "&lt;!--" and end with "--", which must be followed by '&gt;'. (Technically, whitespace is allowed between the closing "--" and '&gt;'.) They are only allowed in PCDATA.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/Text.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/Text.html</a>
+ addClass copyNote

@@ -1,0 +1,61 @@
+title Ex1 -- /HTTP
+../../site.scroll
+
+h1 HTTP Response Examples
+
+p Possible replies one could imagine, encoded as SGML:
+
+html
+ <pre>&lt;!GDOC HTML&gt;
+ a normal HTML document
+ &lt;!/GDOC&gt;
+ &lt;!GDOC HTML&gt;</pre>
+
+p Document with preprocessing instructions:
+
+html
+ <pre>&lt;HEADER&gt;
+ normal HTML
+ &lt;FORMAT REP="Text/ASCII"&gt;
+ &lt;FILTER PROCESS="crypt-md5"  PROMPT="Delphi"&gt;
+ &lt;FILTER PROCESS="uncompress"&gt;
+ &lt;FILTER PROCESS="tar"&gt;
+ &lt;/HEADER&gt;
+ &lt;BODY&gt;
+ asdfghjklsdfghjklasdfghjksdfhjkzxcvbnmeryuioxcvbj
+ ewft76t8yytcvncncnryxmry02zmxnxjxb7wdtx7b7rtwbt87
+ &lt;/BODY&gt;
+ &lt;!/GDOC&gt;</pre>
+
+p A response indicating that authorisation is required:
+
+html
+ <pre>&lt;!GDOC HTERR STATUS=NEEDAUTH&gt;
+ &lt;DOMAIN HREF="/doc/delphi/*"&gt;
+ This is a Delphi collaboration document. You can only access it is
+ you can identiy yourself as a Delphi member.
+ &lt;!/GDOC&gt;</pre>
+
+p An error response:
+
+html
+ <pre>&lt;!GDOC HTERR STATUS=REFUSED&gt;
+ Sorry, you can only access this object within the CERN site
+ for copyright reasons. Complaints to
+ &lt;a href=http://crnvmc.cern.ch/WHO/fred&gt;Mr Bloggs&lt;/a&gt;.
+ &lt;!/GDOC&gt;</pre>
+
+p A forward response with a set of possible forward addresses:
+
+html
+ <pre>&lt;!GDOC HTFWD&gt;
+ &lt;LINK TYPE=FORWARD HREF=http://junk.edu/junk/junk.ps&gt;
+ &lt;LINK TYPE=FORWARD HREF=http://fred.com/junk/junk.ps&gt;
+ Directory lookup successful.
+ &lt;!/GDOC&gt;</pre>
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="../../People.html#11"> CTB</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/HTTP/Ex1.html">info.cern.ch/hypertext/WWW/Protocols/HTTP/Ex1.html</a>
+ addClass copyNote

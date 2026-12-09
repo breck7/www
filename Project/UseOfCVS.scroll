@@ -1,0 +1,50 @@
+title UseOfCVS -- /Project
+../site.scroll
+
+h1 Use of CVS
+
+h2 History
+
+p of <a name="3" href="../IntroCVS.html">introducing CVS</a> in WWW code management
+
+h2 Short Description
+
+p Code management in WWW is done with tools to be found in the directory hypertext/WWW/CodeManagexec.
+
+p CVS (Concurrent Versions System) is installed there, with all its sources.
+
+p CVS keeps all versions and all branches of a particular source file "f.c" in a single file "f.c,v". This file has a structure which uses the differences from version to version, so that it takes up much less space than the corresponding set of versions. Access to versions is through a command "check out" and a new version is incorporated into this file through a command "check in".
+
+p The set of all ",v" files used for an application is called its "repository". The repository is structured as a hierarchy of directories, just like the sources for the application would be.
+
+p You never touch the repository except through commands given to CVS.
+
+p Normally you will start work by checking out of the repository a complete set of source files into your private work space. CVS will extract the sources and create the necessary directory structure in your space.
+
+p Development can then go on independently of any other person working on the same version: each developer has his own private copies.
+
+p When you have work ready, you will check in your files: CVS will incorporate the changes of all modified files into the repository as a new version.
+
+p More important: when a different developer has checked in some work (e.g. a bug fix), you can incorporate that into your current work &#42;without&#42; having to check in, by the "update" operation. Developers synchronise once in a while through updates.
+
+p There are also various means of identifying important versions.
+
+h2 WWW installation
+
+p The directory CVSROOT is where CVS stores its bookkeeping files.
+
+p The directory CVSRepository is where CVS stores the sources in the RCS format, i.e. one file for all versions and branches of each source file.
+
+p Please do not touch CVSROOT nor CVSRepository, they are to be maintained by use of CVS commands only.
+
+h2 CVS manual
+
+p The <a name="1" href="https://info.cern.ch/hypertext/WWW/Project/CVSman.html">CVS</a> and <a name="2" href="https://info.cern.ch/hypertext/WWW/Project/RCSman.html">RCS</a> manuals are in the web.
+
+p (Note: Terry Hung introduced it at SLAC, but I believe we got it from the "standard" sources: prep.ai.mit.edu.)
+
+p <a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau"> RC</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/UseOfCVS.html">info.cern.ch/hypertext/WWW/Project/UseOfCVS.html</a>
+ addClass copyNote

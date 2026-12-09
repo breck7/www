@@ -1,0 +1,18 @@
+title VMS&#95;Shortcuts -- /LineMode
+../../site.scroll
+
+h1 VMS shortcut command
+
+p On VMS, to make a <a name="1" href="Shortcuts.html">shortcut command</a> , use a symbol:
+
+p $ Z :== 'WWW' """address"""
+
+p substituting Z with the shortcut command name, and the word "address" with the actual hypertext address.
+
+p Note that you MUST use single quotes around WWW, and THREE DOUBLE QUOTE CHARACTERS each side of the address. (That's DCL syntax for you!)
+
+html <address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/VMS_Shortcuts.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/VMS_Shortcuts.html</a>
+ addClass copyNote

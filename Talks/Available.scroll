@@ -1,0 +1,38 @@
+title Available -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 What's available?
+
+dl
+ dt <a name="7" href="LineMode.html">Browser</a> (NP)
+ dd Low sophistication, high penetration. Run on unix, VMS, etc... No assumptions about terminal.
+ dt <a name="8" href="NeXT&#95;Browser.html">Editor</a> (TBL)
+ dd High sophistication, low penetration. Runs on NeXT.
+
+h3 These use (&#42; =NeXT only):
+
+dl
+ dt Formats:
+ dd Plain text, Hypertext (<a name="4" href="../MarkUp/Tags.html"> HTML</a> ), Inernet message&#42;, or fire up local appliction&#42;.
+ dt Access methods:
+ dd Local file, Anonymous FTP, Internet news&#42;, "<a name="6" href="../Protocols/HTTP/AsImplemented.html"> HTTP</a> " servers for documents and indexes.
+
+h3 Data:
+
+dl
+ dt CERNVM
+ dd All "<a name="5" href="FINDGateway.html"> FIND</a> " data using HTTP server
+ dt HyperText
+ dd Documentation for WWW itself, CERN/RPC, overviews, etc...
+ dt Internet News
+ dd CERN groups + general interest.
+ dt Anonymous FTP
+ dd All sorts of interesting things...
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;(<a name="10" href="ToCome.html"> next</a> )
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/Available.html">info.cern.ch/hypertext/WWW/Talks/Available.html</a>
+ addClass copyNote

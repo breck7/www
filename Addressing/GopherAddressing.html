@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>W3 address syntax for Gopher documents</title>
+ <script>/* This HTML was generated from GopherAddressing.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/GopherAddressing.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Gopher addresses indicate that the gopher protocol should be used to access the information. The Gop">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="W3 address syntax for Gopher documents">
+ <meta property="og:description" content="Gopher addresses indicate that the gopher protocol should be used to access the information. The Gop">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="GopherAddressing.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Gopher addressing</h1>
+<p id="particle9" class="scrollParagraph">Gopher addresses indicate that the gopher protocol should be used to access the information. The Gopher protocol is a simple internet protocol similar to <a name="1" href="HTTPAddressing.html">HTTP</a> . It allows the transfer of menus or plain text files. (HTTP expresses both menus and plain text files as special cases of hypertext files). See the gopher protocol <a name="6" href="https://info.cern.ch/hypertext/Gopher/gopher&#95;protocol/protocol.rtf">notes</a> .</p>
+<p id="particle11" class="scrollParagraph">The syntax is, with [] indicating optional parts (see <a name="8" href="BNF.html#72">BNF</a> )</p>
+<pre>		gopher:// hostname [: port ] [/gtype/ [selector] ] [ ? search ]</pre>
+<p id="particle15" class="scrollParagraph">There should be no spaces. For example, the following are valid addresses:</p>
+<pre>		gopher://gopher.micro.umn.edu:70
+		gopher://gopher.micro.umn.edu:70/1/
+		gopher://gopher.micro.umn.edu:70</pre>
+<p id="particle19" class="scrollParagraph">The W3 address for a gopher item may be derived from the fields of a gopher menu line which has the format</p>
+<dl id="particle21" ><dt id="particle0" ><a name="4" href="BNF.html#43">host</a></dt>
+<dd id="particle1" >This is the name of the server in internet form. A numeric form (e.g. 128.141.201.74) may be used, by the domain name form (e.g. info.cern.ch) is preferred. The hostname is mandatory.</dd>
+<dt id="particle2" ><a name="3" href="BNF.html#7">port</a></dt>
+<dd id="particle3" >This is a numeric port number. If a non-numeric string is used, it must be a defined service name. Note that as there is no central repository for service names (they are defined locaaly for each host), a service name is NOT an appropriate way to specify a port number for a hypertext address. If the port number is omitted the preceding colon must also be omitted. In this case, port number 70 is assumed.</dd>
+<dt id="particle4" ><a name="7" href="BNF.html#70">gtype</a></dt>
+<dd id="particle5" >This is a gopher item type number, a (hopefully printable!) ASCII character. Currently these types are all ASCII decimal digit characters. Character "0" (hex 30) signifies a plain text file. Character "1" signifies a Menu. Character "7" signifies a searchable index. Character "8" should not be used in a W3 address: use <a name="2" href="TelnetAddressing.html">telnet addressing</a> instead. In general W3 terms, the type is the first part of the path. The rest of the path is the gopher selector string. The type field is a hint to the client as to how to represent the anchor, and how to follow it.</dd>
+<dt id="particle6" ><a name="9" href="BNF.html#75">selector</a></dt>
+<dd id="particle7" >This is the string to be sent to the gopher server to identify the information required.</dd></dl>
+<p id="particle23" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/GopherAddressing.html">info.cern.ch/hypertext/WWW/Addressing/GopherAddressing.html</a></p>
+</body>
+</html>

@@ -1,0 +1,13 @@
+title Bugs in Mail Robot
+../site.scroll
+
+h1 Bugs
+
+p This is a list of bugs in or improvements desired in the<a name="0" href="Overview.html"> Mail Robot.</a> See also the list of <a name="1" href="Features.html">bug fixes</a> .
+
+ul
+ li The INDEX command ought to be implemented, but for some reason always returns an empty list. Occasionally it seems to work.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MailRobot/Bugs.html">info.cern.ch/hypertext/WWW/MailRobot/Bugs.html</a>
+ addClass copyNote

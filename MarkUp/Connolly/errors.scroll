@@ -1,0 +1,26 @@
+title HTML Guide: Error Tests
+../../site.scroll
+
+h1 Illegal constructs
+
+p These are just plain broken. They're not legal SGML, and I don't know of any implementations that support them.
+
+h2 <a name="structure">Document structure</a>
+
+p Here's <a name="id6" href="recommended.html">an anchor with a </a>
+
+p paragraph break in it.
+
+h3 broken
+
+h4 headers busted headers
+
+h2 Body Elements
+
+h3 Anchors
+
+p <a name="xyz">Sample anchor</a> <a name="xyz" href="#xyz">ID already in use</a> I think this is a tag, since SHORTTAG YES is in the SGML decl: &lt;>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/errors.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/errors.html</a>
+ addClass copyNote

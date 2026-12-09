@@ -1,0 +1,70 @@
+title Hypertext Terms
+site.scroll
+
+h1 Hypertext Terms
+
+p This is a glossary of terms used within the <a name="0" href="index.html">WWW</a> project. In most cases, their use corresponds to converntional use in hypertext circles.
+
+dl
+ dt <a name="anchor">Anchor</a>
+ dd An area within a the content of a <a name="1" href="#node">node</a> which is the source or destination of a <a name="2" href="#link">link</a> . The anchor may be the whole of the node content. Typically, clicking a mouse on an anchor area causes the link to be followed, leaving the anchor at the opposite end of the link displayed. Anchors tend to be highlighted in a special way (always, or when the mouse is over them), or represented by a special symbol. An anchor may, and often does, correspond to the whole node. (also sometimes known as "span", "region", "button", or "extent").
+ dt <a name="annotation">Annotation</a>
+ dd The linking of a new commentary <a name="3" href="#node">node</a> to an existing node. If readers can annotate nodes, then they can immediately provide feedback if the information is misleading, out of date or plain wrong. Thus the quality of the information in the <a name="4" href="#web">web</a> can be improved. <a name="47" href="DesignIssues/Multiuser.html#2">(More...)</a>
+ dt <a name="authoring">Authoring</a>
+ dd A term for the process of writing a document. "Authoring" seems to have come into use in order to emphasise that document production involved more than just writing.
+ dt <a name="59">Back link</a>
+ dd A link in one direction implied from the existence of an explicit limk in the other direction. See: <a name="61" href="DesignIssues/BuildingBackLinks.html">Building back-links</a>
+ dt <a name="browser">Browser</a>
+ dd A program which allows a <a name="5" href="#reader">person</a> to read<a name="6" href="#hypertext"> hypertext</a> . The browser gives some means of viewing the contents of <a name="7" href="#node">nodes</a> , and of <a name="8" href="#navigation">navigating</a> from one node to another.
+ dt Button
+ dd An <a name="9" href="#anchor">anchor</a> which is the source of a <a name="10" href="#link">link</a> . Often, but not always, represented on screen to look like a push-button.
+ dt <a name="card">Card</a>
+ dd An alternative term for a <a name="11" href="#node">node</a> in a system (e.g. HyperCard, Notecards) in which the node size is limited to a single page of a limited size.
+ dt <a name="client">Client</a>
+ dd A program which requests services of another program. Normally, the <a name="12" href="#browser">browser</a> is a client of a data server.
+ dt <a name="database">Database</a>
+ dd We have used this vaguely as a term for a collection of <a name="13" href="#node">nodes</a> . We imagine management information for one of these being kept in one place and all being accessible by the same <a name="14" href="#server">server</a> . <a name="15" href="#link">Links</a> outside this are "external", and those inside are "internal". We do not imply anything about how the information shored be stored.
+ dt <a name="daemon">Daemon</a>
+ dd A program which runs independently of, for example the <a name="16" href="#browser">browser</a> . Daemons may perform various management tasks such as <a name="58" href="DesignIssues/Navigation.html#9">building indexes</a>, overviews, and <a name="60" href="#59">back-links</a>. Under unix, "daemon" is used for "<a name="56" href="#server"> server</a> ", because servers normally run independently.
+ dt <a name="Document">Document</a>
+ dd A term for a <a name="17" href="#node">node</a> on some systems (eg Intermedia). Sometimes used by others as a term for a collection of nodes on related topics, possible stored or distributed as one. The prefered term in W3 documentation.
+ dt <a name="domain">Domain</a>
+ dd We have used this specifically for a unit of protection. It could possibly correspond to a <a name="18" href="#database">database</a> , and in that case would be a better (less vague) term for it.
+ dt External
+ dd A <a name="19" href="#link">link</a> to a <a name="20" href="#node">node</a> in a different database. See <a name="21" href="#database">Database</a>
+ dt Host
+ dd A computer on a network. We use this term rather than the term "<a name="53" href="#node"> node</a> " which is often used for a document in a hypertext <a name="52" href="#web">web</a> .
+ dt <a name="hypermedia">Hypermedia</a>
+ dd MultiMedia <a name="22" href="#hypertext">Hypertext</a> . HyperMedia and HyperText tend to be used loosely in place of each other. Media other than text typically include graphics, sound, and video.<a name="23" href="WhatIs.html"> (More...)</a>
+ dt <a name="hypertext">Hypertext</a>
+ dd Text which is not constrained to be linear. <a name="24" href="WhatIs.html">(More...)</a>
+ dt <a name="index">Index</a>
+ dd Something which points at other data; a server facility which provides pointers to particular data as a function of a query; a table of contents of a book in hypertext form. (<a name="55" href="DesignIssues/WhatIsAnIndex.html"> More</a> ).
+ dt <a name="internal">Internal</a>
+ dd A <a name="25" href="#link">link</a> to a <a name="26" href="#node">node</a> in the same <a name="27" href="#database">database</a> . See <a name="28" href="#database">database</a> .
+ dt <a name="link">Link</a>
+ dd A relationship between two <a name="29" href="#anchor">anchors</a> , stored in the same or different<a name="30" href="#database"> database</a> . See <a name="31" href="#internal">"Internal"</a> and <a name="32" href="https://info.cern.ch/hypertext/WWW/external">"External"</a> .
+ dt <a name="navigation">Navigation</a>
+ dd The process of moving from one <a name="33" href="#node">node</a> to another through the hypertext<a name="34" href="#web"> web</a> . This is normally done by following <a name="35" href="#link">links</a> . Various features of a particular <a name="36" href="#browser">browser</a> may make this easier. These include keeping a history of where the user has been, and drawing diagrams of links between nearby nodes. <a name="45" href="DesignIssues/Navigation.html">(More...)</a>
+ dt <a name="node">Node</a>
+ dd A unit of information. Also known as a frame (KMS), card (Hypercard, Notecards). Used with this special meaning in hypertext circles: do not confuse with "node" meaning "network host". For user's benefits, we use the term "<a name="54" href="#Document"> document</a> " as this is the nearest term outside the hypertext world.
+ dt Protection
+ dd The prevention of unauthorized users from reading, or writing, a particular piece of data. Also known as "authentication", "access control", etc. <a name="48" href="DesignIssues/Multiuser.html#1">(More...)</a>
+ dt <a name="path">Path</a>
+ dd An ordered set of nodes or anchors which represent a sequence in which a<a name="37" href="#web"> web</a> can be read. A path may represent the sequence a reader actually used, or may be a sequence recommened to the reader by the author.
+ dt <a name="reader">Reader</a>
+ dd We have used this term for the person who browses, to distinguish him/her from the program (<a name="38" href="#browser"> browser</a> ) which (s)he uses.
+ dt <a name="server">Server</a>
+ dd A program which provides a service to another, known as the<a name="39" href="#client"> client</a> . In a <a name="40" href="#hypertext">hypertext</a> system, a server will provide hypertext information to a <a name="41" href="#browser">browser</a> . See also: <a name="57" href="#daemon">daemon</a> .
+ dt Tracing
+ dd The automatic finding of nodes by automatic <a name="42" href="#navigation">navigation</a> . Examples might be finding all nodes dependent on another node, all people interested in a given node, all modules which use a given module. Another example is a trace starting with more than one node, such as to find a node in common between two groups, or path linking two nodes.
+ dt <a name="50">Topology</a>
+ dd The allowable connectivity between nodes, anchors and links: for example, 1-1 or many-1 mappings.<a name="49" href="DesignIssues/Topology.html"> (More...)</a>
+ dt <a name="versioning">Versioning</a>
+ dd The storage and management of previous versions of a piece of information, for security, diagnostics, and interest. This is important when many users are allowed to edit the same material. <a name="46" href="DesignIssues/Versioning.html">(More...)</a>
+ dt <a name="web">Web</a>
+ dd A set of <a name="43" href="#node">nodes</a> interconnected by <a name="44" href="#link">links</a> . Often, the set of all the nodes which are interconnected. See also <a name="51" href="#50">Topology</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Terms.html">info.cern.ch/hypertext/WWW/Terms.html</a>
+ addClass copyNote

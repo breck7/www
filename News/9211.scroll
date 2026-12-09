@@ -1,0 +1,36 @@
+title 9211 -- /News
+../site.scroll
+
+h1 World-Wide Web News November 1992
+
+p (As usual, this is distributed in plain text form, but the original hypertext contains lots of links and may be read as http&#58;//info.cern.ch/hypertext/WWW/News/9211.html. If you don't have World-Wide Web software yet, telnet to info.cern.ch (128.141.201.74), and select information about the WorldWide Web.)
+
+h2 Client software
+
+p Three developments on the clients side. Tony Johnson of Boston University, developer of the <a name="10" href="../MidasWWW/Status.html">MidasWWW</a> browser for Motif, has ported it now to four X11 platforms and has a tar file of sources available on ftp&#58;//info.cern.ch/pub/www/src or ftp&#58;//freehep.scri.fsu.edu/freehep/networking&#95;news&#95;email/midaswww as midaswww&#95;1.0.tar.Z Tony also has plans to include graphics and text editing in the future.
+
+p Here at CERN, Nicola Pellow is back until the end of the year, and has picked up the <a name="11" href="../Macintosh/Status.html">Mac Browser</a> . She has a pre-alpha with basic functionality up, watch this space for the first release.
+
+p The full-screen client (using curses) has been released by Jim Whitescarver of NJIT, see <a name="12" href="../Curses/Release&#95;00.html">release note</a> for details.
+
+p The NeXTStep client has been revised. The 0.13 version generated bad SGML at times, so anyone using it to write hypertext is advised to upgrade to 0.14 immediately. The binary is in ftp&#58;//info.cern.ch/pub/www/bin/next/WorldWideWeb&#95;0.14.app.tar.Z
+
+h2 More and more hypertext on line
+
+p New W3 servers have appeared at <a name="4" href="http://kviexp.kvi.nl/">KVI</a> ad at <a name="6" href="https://ftp.cwi.nl/pub/www/default.html">CWI</a> both in the Netherlands,<a name="3" href="http://info.in2p3.fr./"> IN2P3</a> in France, and <a name="2" href="http://hoohoo.ncsa.uiuc.edu/">NCSA</a> in Illinois, USA. KVI and IN2P3 are both High Energy Physics institites. All the servers have local information as well as various other goodies.
+
+p CWI has a hypertext version of the Gnu documentation and of a guide to <a name="7" href="https://ftp.cwi.nl/pub/www/audio-formats/a00.html">Audio formats</a> , and NCSA has many things including hypertext documentation for the <a name="5" href="http://hoohoo.ncsa.uiuc.edu/docs/collage.html">X-Collage</a> system. Two CERN projects to produce online hypertext documentation recently are ADAMO and <a name="z13" href="http://rd13doc/">RD13</a>.
+
+p Meanwhile, <a name="8" href="http://fatty.law.cornell.edu./usr2/wwwtext/lii.table.html">Cornell Law school</a> have a server with hypertext of US Copyright Law... as law tends to be mostly cross-reference ("as defined in Sect1.2.2.(a) above") hypertext makes a lot of sense here!
+
+h2 Browse the WAIS servers
+
+p It's sometimes been a bit difficult browsing through what there is in the WAIS world. Now, looking for information under "types of server" on the web will lead you to hypertext lists of WAIS servers arranged by name of "source" and by internet domain. These lists are generated automatically at CERN from TMC's catalogue. Clicking on the source name takes you directly to the index. Currently there are 310 databases on 88 hosts accesible.
+
+p (Previous issue was <a name="1" href="9209.html">September 1992</a> )
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/News/9211.html">info.cern.ch/hypertext/WWW/News/9211.html</a>
+ addClass copyNote

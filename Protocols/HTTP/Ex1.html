@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Ex1 -- /HTTP</title>
+ <script>/* This HTML was generated from Ex1.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Ex1.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Possible replies one could imagine, encoded as SGML:">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Ex1 -- /HTTP">
+ <meta property="og:description" content="Possible replies one could imagine, encoded as SGML:">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Ex1.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >HTTP Response Examples</h1>
+<p id="particle9" class="scrollParagraph">Possible replies one could imagine, encoded as SGML:</p>
+<pre>&lt;!GDOC HTML&gt;
+a normal HTML document
+&lt;!/GDOC&gt;
+&lt;!GDOC HTML&gt;</pre>
+<p id="particle13" class="scrollParagraph">Document with preprocessing instructions:</p>
+<pre>&lt;HEADER&gt;
+normal HTML
+&lt;FORMAT REP="Text/ASCII"&gt;
+&lt;FILTER PROCESS="crypt-md5"  PROMPT="Delphi"&gt;
+&lt;FILTER PROCESS="uncompress"&gt;
+&lt;FILTER PROCESS="tar"&gt;
+&lt;/HEADER&gt;
+&lt;BODY&gt;
+asdfghjklsdfghjklasdfghjksdfhjkzxcvbnmeryuioxcvbj
+ewft76t8yytcvncncnryxmry02zmxnxjxb7wdtx7b7rtwbt87
+&lt;/BODY&gt;
+&lt;!/GDOC&gt;</pre>
+<p id="particle17" class="scrollParagraph">A response indicating that authorisation is required:</p>
+<pre>&lt;!GDOC HTERR STATUS=NEEDAUTH&gt;
+&lt;DOMAIN HREF="/doc/delphi/*"&gt;
+This is a Delphi collaboration document. You can only access it is
+you can identiy yourself as a Delphi member.
+&lt;!/GDOC&gt;</pre>
+<p id="particle21" class="scrollParagraph">An error response:</p>
+<pre>&lt;!GDOC HTERR STATUS=REFUSED&gt;
+Sorry, you can only access this object within the CERN site
+for copyright reasons. Complaints to
+&lt;a href=http://crnvmc.cern.ch/WHO/fred&gt;Mr Bloggs&lt;/a&gt;.
+&lt;!/GDOC&gt;</pre>
+<p id="particle25" class="scrollParagraph">A forward response with a set of possible forward addresses:</p>
+<pre>&lt;!GDOC HTFWD&gt;
+&lt;LINK TYPE=FORWARD HREF=http://junk.edu/junk/junk.ps&gt;
+&lt;LINK TYPE=FORWARD HREF=http://fred.com/junk/junk.ps&gt;
+Directory lookup successful.
+&lt;!/GDOC&gt;</pre>
+<p id="particle29" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="../../People.html#11"> CTB</a></p>
+<hr>
+<p id="particle32" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/HTTP/Ex1.html">info.cern.ch/hypertext/WWW/Protocols/HTTP/Ex1.html</a></p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+title FIND&#95;1 -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 FIND - Objective
+
+p To provide access to help information via keywords on all platforms (workstations, dumb terminals and paper) coming from the same source.
+
+p Help information (as seen by <a name="1" href="../People.html#Pollermann">me</a> ) comprises
+
+ul
+ li Person-oriented data: Phone number, E-mail addresses, accounts of individuals
+ li Service-oriented data: Phone numbers, short descriptions of services
+ li General information: news items, <a name="5" href="http://crnvmc/FIND/PUB.MMCNL.:MMCNL.030&#95;1&#95;&#95;3(X/G/H)">newsletter</a> articles, <a name="6" href="http://crnvmc/FIND/HELIOS.NOTES.:NA44.MIN&#95;&#95;41(X/G/H)">minutes</a> of meetings, and "infos" (which don't fit in anywhere else)
+ li Command help files for: VM, Cray, unix and VMS and DESY "NEWLIB" commands
+ li Program documentation for program library short writeups, user guides, reference manuals
+
+dl
+ dt 
+
+p (<a name="7" href="FINDGateway.html"> summary</a> ) (<a name="4" href="https://info.cern.ch/hypertext/WWW/Talks/FIND&#95;2.html">next</a>)&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="3" href="../People.html#Pollermann">BP</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/FIND_1.html">info.cern.ch/hypertext/WWW/Talks/FIND_1.html</a>
+ addClass copyNote

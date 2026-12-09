@@ -1,0 +1,14 @@
+title W3 access from JANET
+site.scroll
+
+h1 From JANET
+
+p If you in the United Kingdom, your machine may be on the Internet, using the JANET/IP service. If this is not yet the case, you will need to use the relay.
+
+p According to the instructions on the JANET Starter card, you should call nsfnet-relay.telnet which is a guest service, no account needed. Then telnet info.cern.ch from there.
+
+p (Support fopr the gateway is from telnet@uk.ac.nsfnet-relay. Thanks to Jill Foster (Newcastle) for this information.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/JANETAccess.html">info.cern.ch/hypertext/WWW/JANETAccess.html</a>
+ addClass copyNote

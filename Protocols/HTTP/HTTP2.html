@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTTP2 -- /HTTP</title>
+ <script>/* This HTML was generated from HTTP2.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/HTTP2.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The HTTP protocol implements the WWW a name=13 href=https://info.cern.ch/hypertext/WWW/Administr">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTTP2 -- /HTTP">
+ <meta property="og:description" content="The HTTP protocol implements the WWW a name=13 href=https://info.cern.ch/hypertext/WWW/Administr">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="HTTP2.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<address>Last modified 1/7/92 by RC</address>
+<h1 id="particle9" >Updates To HTTP</h1>
+<p id="particle11" class="scrollParagraph">The HTTP protocol implements the WWW <a name="13" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html">data model</a> .</p>
+<p id="particle13" class="scrollParagraph">In order to improve the functionality of WWW, the HyperText Transfer Protocol needs to be altered (see also: <a name="7" href="AsImplemented.html">current HTTP implementation,</a><a name="9" href="../../DesignIssues/ProtocolVersions.html#12"> from version to version,</a> our <a name="11" href="../../Notation.html#1">BNF</a> notation and the <a name="8" href="../HTTP.html">original HTTP design</a> ).</p>
+<p id="particle15" class="scrollParagraph">A prime concern is that servers must be able to skip data they don't understand. This will guarantee forward compatibility.</p>
+<h2 id="particle17" ><a name="5">Request</a></h2>
+<p id="particle19" class="scrollParagraph">As before, the client sends a request, but may specify additional information. The format of the new request is:</p>
+<pre>                  Request ::= Get | Put
+
+	          Get ::=   GET Udi [CiLang]/VersionNumber CrLf
+		            ClientInfo
+
+                  Put ::=   PUT Udi [Cilang]/VersionNumber CrLf
+		            ClientInfo CrLf
+                            DataInfo CrLf
+                            [body section]
+
+	          CiLang ::=  HTRQ</pre>
+<p id="particle23" class="scrollParagraph">Udi is the Universal Document Identifier.</p>
+<p id="particle25" class="scrollParagraph">CiLang specifies the language used to write the ClientInfo and the DataInfo after the GET line. At the moment only <a name="12" href="../../MarkUp/HTRQ.html">HTRQ</a> is defined .</p>
+<p id="particle27" class="scrollParagraph">VersionNumber gives the HTTP version being used by the client.</p>
+<p id="particle29" class="scrollParagraph">If the protocol version is not specified, the server assumes that the browser uses HTTP version 0.9 (before this update was carried out) (See "<a name="14" href="../../DesignIssues/ProtocolVersions.html"> From Version to Version</a> ").</p>
+<p id="particle31" class="scrollParagraph">GET means retrieve whatever data is identified by the Udi, so where the Udi refers to a data-producing process, or a script which can be run by such a process, it is this data which will be returned, and not the source text of the script or process.</p>
+<p id="particle33" class="scrollParagraph">PUT specifies that the data in the body section is to be stored under the supplied Udi, (but see constraint on <a name="16" href="../../MarkUp/HTRQ.html#13">modification times</a> ).</p>
+<p id="particle35" class="scrollParagraph">Where the Udi refers to a data-producing process, PUT is not applicable, and will fail. The process should label its response as non-editable.</p>
+<p id="particle37" class="scrollParagraph">[JFG] Beware here of lexical problems like different character sets on client and server, CR/LF conventions, etc. Also, elementary file locking should be provided.</p>
+<pre></pre>
+<h2 id="particle41" >Response</h2>
+<p id="particle43" class="scrollParagraph">The response from the server may be straight HTML (in the case of older servers), or may start with the following syntax:</p>
+<pre>                  RESPONSE=String HTTPV=VersionNumber CrLf
+                  ...</pre>
+<p id="particle47" class="scrollParagraph">String identifies the type of the response, VersionNumber identifies the HyperText Transfer Protocol version being used by the server. Then follows additional information depending on the response type.</p>
+<p id="particle49" class="scrollParagraph">The keywords, here in upper case, are case insensitive. Quotes may be ommited where String does not contain special characters (such as spaces).</p>
+<p id="particle51" class="scrollParagraph">The response String may have the following values (see <a name="15" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html">data model</a> ):</p>
+<dl id="particle53" ><dt id="particle0" >ERROR</dt>
+<dd id="particle1" >the server encountered an abnormal condition,</dd>
+<dt id="particle2" >FORWARD</dt>
+<dd id="particle3" >the data requested has been assigned a new Udi, the change is permanent. (N.B. this is an optimisation, which must, pragmatically, be included in this definition. Browsers should automatically relink to the new reference, where possible),</dd>
+<dt id="particle4" >REDIRECTION</dt>
+<dd id="particle5" >the data requested actually resides under a different Udi, however, the redirection may be altered on occasion (when making links to these kinds of document, the browser should default to using the Udi of the redirection document, but have the option of linking to the final document),</dd>
+<dt id="particle6" >QUERY</dt>
+<dd id="particle7" >the data is composed of (1) the identification of a server and (2) the algorithm in some arbitrary language, to be passed to the server which will use it to extract the data.</dd>
+<dt id="particle8" >INDEX</dt>
+<dd id="particle9" >the data is the "front page" of a data base, to which further search keys have to be supplied before desired data can be extracted. A search panel has to be put up by the browser. The front page is otherwise a normal HTML document, including the possibilities of containing anchors.</dd>
+<dt id="particle10" >DATA</dt>
+<dd id="particle11" >this is the data requested,</dd>
+<dt id="particle12" >CONFIRMATION</dt>
+<dd id="particle13" >the command transmitted has been successfully completed (PUT command).</dd></dl>
+<p id="particle55" class="scrollParagraph">Detailed syntax of the response is given in <a name="17" href="https://info.cern.ch/hypertext/WWW/Protocols/HTTP/HTRESP.html">HTRESP</a> .</p>
+<hr>
+<p id="particle58" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/HTTP/HTTP2.html">info.cern.ch/hypertext/WWW/Protocols/HTTP/HTTP2.html</a></p>
+</body>
+</html>

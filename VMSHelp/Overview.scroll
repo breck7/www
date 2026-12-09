@@ -1,0 +1,28 @@
+title Overview of the VMS Help server
+../site.scroll
+
+h1 VMS Help server
+
+p This server can provide WWW users with any information stored in VMS Help format. It currently runs on ONLINE as an experimental service to access standard VMS Help topics. We plan to install this server on VXCERN and other machines to access data stored in the VMS Help system by various CERN Experiment Groups.
+
+h3 Additional information available: :->
+
+dl
+ dt <a name="1" href="http://vxcrna.cern.ch/help">Try me ! </a>
+ dd An example server running at CERN
+ dt <a name="2" href="Features.html">Features</a>
+ dd Improvements made in chronological order.
+ dt <a name="3" href="Bugs.html">Bugs</a>
+ dd Known problems and improvements being considered.
+ dt <a name="4" href="../Daemon/VMSHelpGate.html">Technical notes</a>
+ dd Technical notes, installation procedure and source files.
+ dt <a name="5" href="../Daemon/Overview.html">Other servers</a>
+ dd Other exampels of W3 servers.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">JFG</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/VMSHelp/Overview.html">info.cern.ch/hypertext/WWW/VMSHelp/Overview.html</a>
+ addClass copyNote

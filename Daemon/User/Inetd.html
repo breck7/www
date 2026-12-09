@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Installation -- /User</title>
+ <script>/* This HTML was generated from Inetd.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Inetd.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The usual way to install a daemon is to either run it from the bootstrap command file (for example /">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Installation -- /User">
+ <meta property="og:description" content="The usual way to install a daemon is to either run it from the bootstrap command file (for example /">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Inetd.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Installing a daemon under inetd</h1>
+<p id="particle9" class="scrollParagraph">The usual way to install a daemon is to either run it from the bootstrap command file (for example /etc/rc) so that it runs continuously, or to set up the internet daemon (inetd) to run it when a call comes in.</p>
+<p id="particle11" class="scrollParagraph">There is a csh script to do all this for BSD systems, which should be run from the directory in which you have compiled the daemon.</p>
+<h2 id="particle13" ></h2>
+<p id="particle15" class="scrollParagraph">Copy the daemon program or shell script (<a name="6" href="Guide.html"> httpd</a> in this example) into a suitable directory such as /usr/etc/httpd. Protect it from anyone writing to it except root.</p>
+<p id="particle17" class="scrollParagraph">Put "http" in the /etc/services file, or use the name of a specific service of your own if you want to use have a special port number.</p>
+<p id="particle19" class="scrollParagraph">(Exceptions: on a NeXT, see using the <a name="3" href="https://info.cern.ch/hypertext/WWW/Daemon/User/NetInfo.html">NetInfomanager</a> . On any machine running NIS (yellow pages), see specicial instructions ).</p>
+<p id="particle21" class="scrollParagraph">For example,</p>
+<pre>www		80/tcp			# WorldWideWeb server</pre>
+<p id="particle25" class="scrollParagraph">Put a line in the internet daemon configuration file, /etc/inetd.conf. For example,</p>
+<pre>www	stream	tcp	nowait	nobody	/usr/etc/httpd		httpd -l /private/adm/httpd-log.txt</pre>
+<p id="particle29" class="scrollParagraph">(That was all one line.) Here "www" is used as a link between the services file and inetd.conf: it could have been any identifier. "nobody" is the user name under which you want the daemon to run, which determines what privileges it has for example to read data. The inted.conf format varies from system to system so copy the format of other lines in your version.</p>
+<p id="particle31" class="scrollParagraph">Note: there seem to be, on the NeXT at least, a limit of 4 arguments passed across by inetd!When you have updated inted.conf, find out which process is running inetd, and send it a "HUP" signal. On BSD unix (For system V, use ps-el for ps aux) this looks like:</p>
+<pre>
+		&gt; ps aux | grep inetd | grep -v grep
+		root        85   0.0  0.9 1.24M  304K ?  S     0:01 /usr/etc/inetd
+		&gt; kill -HUP 85
+		&gt;</pre>
+<h2 id="particle35" >Also remember for httpd:</h2>
+<p id="particle37" class="scrollParagraph">You must make or copy a rule file /etc/httpd.conf, unless you have used the -r option to change its location, or -R to disable it.</p>
+<p id="particle39" class="scrollParagraph">The -r option tells the daemon which rule file to use. See <a name="1" href="RuleFile.html">rule files</a> .</p>
+<p id="particle41" class="scrollParagraph">If a log file is required, make sure that the user name under which the daemon is run (the 5th field in the line above) has the right to write the file.</p>
+<p id="particle43" class="scrollParagraph">Test the server with the line mode browser by giving its address explicitly:</p>
+<pre>			www http://myhost.dom.ain:80/junkdocumentname</pre>
+<p id="particle47" class="scrollParagraph">If it doesn't work, you have probably missed something. See notes on <a name="4" href="Debugging.html">debugging</a> .</p>
+<address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle52" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/Inetd.html">info.cern.ch/hypertext/WWW/Daemon/User/Inetd.html</a></p>
+</body>
+</html>

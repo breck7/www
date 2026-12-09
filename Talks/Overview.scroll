@@ -1,0 +1,28 @@
+title Overview -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 Overview of talks given
+
+p These are pointers to the title pages of talks we have given so far. They share many slides!
+
+p Note: Select "<a name="6" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/WorldWideWeb.app/project.style"> project.style</a> " sheet. Set page width = 9 inches.
+
+dl
+ dt <a name="2" href="Title.html">Feb 91</a>
+ dd To Paolo Palazzi's ECP/PT group
+ dt <a name="3" href="https://info.cern.ch/hypertext/WWW/Talks/ForMapelli.html">14 May 91</a>
+ dd To Livio Mapelli's LHC test beam collaboration (off-line)
+ dt <a name="4" href="C5&#95;17&#95;May&#95;91.html">17 May 91</a>
+ dd To "C5" committee in CN
+ dt <a name="5" href="ComputerSeminar.html">12 June 91</a>
+ dd Computer Seminar
+ dt <a name="7" href="https://info.cern.ch/hypertext/WWW/Talks/HEPICS.html">August 91</a>
+ dd HEPICS talk by Judy Richards
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a><p></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/Overview.html">info.cern.ch/hypertext/WWW/Talks/Overview.html</a>
+ addClass copyNote

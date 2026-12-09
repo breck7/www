@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTML Guide: Tolerated Errors</title>
+ <script>/* This HTML was generated from tolerated.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/tolerated.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="These are illegal according to SGML, but theyre so prevalent that theyre supported by the sample i">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTML Guide: Tolerated Errors">
+ <meta property="og:description" content="These are illegal according to SGML, but theyre so prevalent that theyre supported by the sample i">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="tolerated.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Tolerating broken HTML writers</h1>
+<p id="particle9" class="scrollParagraph">These are illegal according to SGML, but they're so prevalent that they're supported by the sample implementation.</p>
+<p id="particle11" class="scrollParagraph">Please stop generating HTML in this style!</p>
+<h2 id="particle13" ><a name="id1">Document Structure</a></h2>
+<p id="particle15" class="scrollParagraph">The BODY element must start with some element. See: <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/error&#95;data&#95;starts&#95;body.html">an example document where this rule is broken</a>. Paragraph breaks are not allowed in headers, lists etc. They may be ignored or treated intelligently.</p>
+<ul id="particle17" ><li id="particle0" >a list item<p> with more than one paragraph</li></ul>
+<h3 id="particle19" >Muti-paragraph</h3>
+<p id="particle21" class="scrollParagraph">heading</p>
+<h3 id="particle23" >Unknown Tags</h3>
+<p id="particle25" class="scrollParagraph">Tags that aren't known to the parser are treated as data by, for example, the MidasWWW-1.0 implementation. They should be ignored. There should be no tags around the word foo: foo.</p>
+<h2 id="particle27" >Body Elements</h2>
+<p id="particle29" class="scrollParagraph">Note that conforming SGML parsers will treat "&amp;", "&lt;", "&lt;/", and "&lt;!" as normal text characters when they are not followed by a letter. HTML producers are discouraged from taking advantage of this feature.</p>
+<h3 id="particle31" ><a name="a">Anchors</a></h3>
+<h4 id="particle33" >numeric IDs: <a href="#NeXT">NeXT</a> and <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html-mode">html-mode.el</a></h4>
+<p id="particle35" class="scrollParagraph"><a name="10">This</a> anchor's name starts with a digit, which is not a name start character.</p>
+<h4 id="particle37" >unquoted attribute literals: <a href="#NeXT">NeXT</a> and <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html-mode">html-mode.el</a></h4>
+<p id="particle39" class="scrollParagraph"><a href="#NeXT">This anchor</a>'s href contains a '#', which is not a name character. It should lead to the NeXT implementation reference below anyway. <a href="http://slacvx.slac.stanford.edu/midaswww/v10/overview.html">This anchor</a>'s href contains ':' and '/', which are not a name characters. It should lead to the SLAC MidasWWW doc anyway.</p>
+<h2 id="particle41" >Literal Text Elements</h2>
+<h4 id="particle43" >Historical Note</h4>
+<p id="particle45" class="scrollParagraph">The original semantics of the XMP and LISTING elements is not representable in SGML. From <a href="http://info.cern.ch/hypertext/WWW/MarkUp/Tags.html">Tags used in HTML</a>:</p>
+<ul id="particle47" ><li id="particle0" >The text may contain any ISO Latin printable characters, including the tag opener, so long as it does not contain the closing tag in full.</li></ul>
+<p id="particle49" class="scrollParagraph">But in section 7.6 of the SGML standard:</p>
+<ul id="particle51" ><li id="particle0" >The content of an element declared to be character data or replaceable character data is terminated only by an etago delimiter-in-context (which need not open a valid end-tag) ... .</li></ul>
+<p id="particle53" class="scrollParagraph">The XMP and LISTING elements are deprecated in favor of the TYPEWRITER element.</p>
+<h4 id="particle55" >Non-standard CDATA parsing: LineMode, MidasWWW, etc.</h4>
+<pre>This example section ends here: &lt;/foo .
+
+Even though the above ETAGO begins a markup error,
+this text is in a normal paragraph in conforming implementations.&lt;P&gt;
+
+&lt;XMP&gt;
+Just in case the foo close tag above wasn't recognized:</pre>
+<h2 id="particle59" >Known Implementations</h2>
+<p id="particle61" class="scrollParagraph">The following systems are known to read and/or write HTML. They all have bugs.</p>
+<dl id="particle63" ><dt id="particle0" >Linemode Browser 1.3c</dt>
+<dd id="particle1" ></dd>
+<dt id="particle2" >MidasWWW 1.0</dt>
+<dd id="particle3" >The MidasWWW parses HTML into its internal data structures, and then offers the option to extract the data and write it to a file. It doesn't get it right all the time.</dd>
+<dt id="particle4" ><a name="NeXT">NeXT editor</a></dt>
+<dd id="particle5" >From <a href="mailto:timbl@info.cern.ch">timbl@info.cern.ch</a></dd>
+<dt id="particle6" ><a name="html-mode">html-mode.el</a></dt>
+<dd id="particle7" >from marca@@@</dd>
+<dt id="particle8" >Viola</dt>
+<dd id="particle9" >From Pei Wei @ O'Reilly (@@email address). Any known problems? I hear it's going to use <a name="id3" href="ftp://ftp.ifi.no/pub/text-processing/sgmls-0.8.tar">SGMLs</a>.</dd>
+<dt id="particle10" >www&#95;and&#95;frame</dt>
+<dd id="particle11" >@@Go get <a name="id5" href="ftp://info.cern.ch/pub/www/src/www&#95;and&#95;frame-0.3.tar.Z">The latest version</a> -- it should be current with this spec.</dd>
+<dt id="particle12" >perl client</dt>
+<dd id="particle13" >Just heard about it. haven't tried it. I don't think it supports entities.</dd></dl>
+<hr>
+<p id="particle66" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/tolerated.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/tolerated.html</a></p>
+</body>
+</html>

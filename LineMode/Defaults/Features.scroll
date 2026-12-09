@@ -1,0 +1,260 @@
+title Features added to www line-mode browser
+../../site.scroll
+
+h1 Features added
+
+p Improvements made to the <a name="7" href="QuickGuide.html">line-mode browser</a> are listed in reverse chronological order. (See also the <a name="3" href="Bugs.html">bug list</a> )
+
+h2 Not yet released
+
+ul
+ li Makefile for rs6000 fixed. (rs6000 cc does not have good -o flag). Binary available for rs6000 again.
+
+h2 16 Oct 92: Version 1.3a
+
+ul
+ li <a name="12" href="Commands.html#6">SOURCE</a> command prefix allows printing, pipiping etc postscript source without formatting. SOURCE PRINT prints a postscript file. SOURCE > allows the original source to be saved.
+ li <a name="11" href="CommandLine.html#7">-listrefs</a> option allow noninteractive output to be followed by lists of addresses of documents referred to.
+ li MANUAL command takes a hypertext jump straight to the latest version of the online manual. (HELP is still local slightly context-sensitive help).
+
+h2 Oct 92 version 1.2l
+
+ul
+ li Bug in Gopher access removed.
+ li Now uses common code library
+
+h2 version 1.2k
+
+ul
+ li Default port number changed to 80 &#42;&#42;&#42;&#42;.
+
+h2 18 May 92 version 1.2h
+
+ul
+ li PS command added to print document on local printer attached to a terminal. Special compilation flag SLAVE&#95;PRINTER.
+ li BUG FIX: Crashes on some machines only fixed (malloc length error on HTTP.c.)
+
+h2 version 1.2f
+
+ul
+ li Bug fix: telnet under unix: -l option was put AFTER the host name. Fixed 27-Mar-92.
+
+h2 Version 1.2e
+
+ul
+ li New command: 'Verbose' toggles verbose mode on/off as per '-v' command switch.
+ li New command: for Unix, 'cd' or 'lcd' changes the local working directory (as in FTP clients).
+ li Command input handled more efficiently. Should use readline() in the future, with completion on anchor names..
+ li Some minor bug fixes.
+
+h2 Version 1.2d
+
+ul
+ li COMMENT tag introduced for future use only.
+ li Speed improvement: Use of a hash table for document names improves load time especially of documents with many links.
+
+h2 Version 1.2c
+
+ul
+ li Bug fix: unknown tags without attributes caused text to be skipped until the end of the next tag. This lead to missing information (like phone numbers! ) in CERN yellow pages listing and a strange format for the xfind server.
+
+h2 Version 1.2b
+
+p Release includes a few strict C bug fixes for the Mac, and adds makefile for pc-nfs.
+
+h2 Version 1.2a
+
+ul
+ li Feature: the -source option makes www load the unparsed source from HTML servers. See <a name="9" href="CommandLine.html#5">details</a> ...
+ li Tags MENU and DIR introduced for future use.
+ li Bug fix: The style was not set until a style change occured: therefore, formatting of any text before a heading etc was wrong (no paragraph spacing, indents, etc).
+ li Bug fix: Newlines in HTML source are not taken as blanks if they follow other white space. This caused initial blanks on some paragraphs when a newline followed a tag.
+
+h2 Feb 12 1992: Version 1.2
+
+ul
+ li Binaries generated for unix and vms hosts, for general announcement. Code fixes for compilation on the various platforms.
+
+h2 Version 1.1c
+
+ul
+ li www can be used as a filter: The - option (a dash by itself) makes it take HTML data from stdin. See <a name="8" href="CommandLine.html#4">details</a>
+ li FTP directories contain pointers back to their parent directory.
+ li Bug fix: News access didn't work on little-endian machines (VAX etc).
+ li Bug fix: VMS descrip.mms file was not complete.
+
+h2 Version 1.1b
+
+ul
+ li Bug fix: when using the ">" and "|" commands in www on a document whose name contained shell metacharacters, it failed.
+ li Bug fix: HTBrowse.h missing from source release.
+
+h2 Version 1.1a
+
+ul
+ li Bug fix: news server address always taken as "cernvax" : see <a name="6" href="NewsServer.html">documentation</a>
+
+h2 January 1992 Version 1.1
+
+ul
+ li "Gopher" protocol added to allow access to those campus-wide systems using that protocol.
+ li "Telnet:" access added for information system which don't have a server at all;
+ li Allows gateways to be defined for arbitrary new (or old) naming schemes, eg setenv WWW&#95;wais&#95;GATEWAY //node:port/
+ li Bug fixes: the -n option didn't work properly in v1.0
+
+h2 Version 1.0 (released as alpha test only)
+
+ul
+ li New archiecture, more modularity.
+ li "News" access added: picks up news using NNTP as the NeXT W3 browser does.
+ li Forward and reverse scrolling.
+ li "Next" and "Previous" commands added to allow to move to next article in a list.
+ li Bug fix: Searches are now only allowed on indexes.
+
+h2 Version 14a
+
+ul
+ li Logfile option -l, and -h allows remote usage to be logged. (Existed in version 14, but bug in that log file was all one line!)
+ li If telnet used, default logfile /usr/adm/www-log- is used even though no -l logfileroot is specified.
+
+h2 November 1991 version 0.14
+
+ul
+ li The &#96;Recall' command now displays references as &#96;R 1', &#96;R 2', etc. instead of just &#96;1', &#96;2', etc. so the user is reminded to type &#96;R &lt;number&gt;'.
+ li An out-of-range reference number will launch a keyword search if applicable. For instance, in the phone book, you can now type directly &#96;3755' instead of &#96;K 3755'.
+ li New command : &#96;(G)OTO &lt;address&gt;' jumps to the document specified by its hypertext address. The address may be absolute or relative to the current node.
+ li Clear screen after user input for NEWLIB and VM. NEWLIB-special source put in. VM version defaults to home page on //info.cern.ch.
+ li Entity handling &lt., &gt. and &amp. put in for text and TITLE fields.
+ li Bug fix: CR now ignored in remote FTP files which used to be displayed double-spaced.
+ li Bug fix: tabs in plain text were displayed as newlines! Now to next multiple of 8 columns.
+
+h2 version 0.12
+
+ul
+ li -a xxx <a name="5" href="CommandLine.html#2">option</a> now allows the anchor format to be specified. The old -a option for anchor supression is renamed -na.
+ li Bug fix: occasional crash when going "back".
+ li Bug fix with the -n command line option. In non interactive mode the prompt was still produced.
+ li Now treats '\r' characters as '\n' characters.
+ li Reproduces last line of page at the top of the next page if a paragraph is split between them.
+ li Bug fix in FTP handling <a name="4" href="../../NeXT/Implementation/Features.html#9">as for NeXTStep editor</a> . (Could not access some sites).
+ li HTTP host addresses may now contain a port number after a colon to override the default.
+
+h2 15 August 1991 version 0.11
+
+ul
+ li You can read the address of the current document in the HELP information.
+ li MVS and VM only: Line width reduced to 78 characters.
+
+h2 July 91 version 0.10
+
+ul
+ li Bug fix for TOP commmand. Now functions correctly, and data is only buffered and formatted when the user requires more text, hence saving time.
+ li Can pick up on the users home environment, to display a certain intial page. Set variable (on VMS, logical name) WWW&#95;HOME to the full hypertext of the file or index you want to start with.
+ li Keyword search accepts longer strings.
+ li On VMS, VMS files may be accessed. The WWW address is still unix-like, with slashes, and is converted into VMS syntax by the browser. VMS users can now write their own hypertext and keep it on VMS, though it will only be readable (at the moment) from VMS machines.
+
+h2 June 91 version 0.9
+
+ul
+ li Bug fix in anonymous FTP. The first version with a-ftp access.
+
+h2 24 May 91 version 0.8
+
+ul
+ li Page size selection now works with -p (bug in version 0.7)
+ li Styles have been made more compact, plain text uses all 80 columns.
+ li Bug fix: Missing loop end condidtion caused crash when listing some documents
+ li Files with suffixes other than .HTML are treated as plain text.
+
+h2 21 May 91 version 0.7
+
+ul
+ li Parameters avaliable on the command line :-
+
+dl
+ dt -v
+ dd Shows trace comments, including the pathways taken to locate a file.
+ dt -n
+ dd Makes the program non interactive with the user. No prompts are shown, and after the node is displayed it exits the program
+ dt -p
+ dd Turns off the paging. The page size can be selected by adding the value immediately after the 'p'.
+ dt -a
+ dd Stops positions of anchors being shown in the text.
+
+ul
+ li These options are particulary useful when redirecting the input into either a file or to the printer. They can also be used in any order on the command line, as long as 'WWW' is the first arguement.
+ li When the recall command is used to view what files have been visited, the titles of the files are used, rather than the file name. If there is no title then the file name is used.
+
+h2 14 May 91
+
+ul
+ li The function HTOpen() called from HTAccess has been changed so that it takes two parameters instead of one. This extra one being a pointer to an address where the format style is stored as an integer. The translations of the integers to the formats can be seen in WWW.h. At the momment this extra parameter is not used but will be in the near future so that more files can be accessed.
+
+h2 10 May 91
+
+ul
+ li WWW now reads the formatted text into a double linked buffer one screen full at a time and then produces it on the screen. This enables checking of documents so that splitting of small paragraphs or titles does not occur at the bottom of the screen.
+ li An option is offered to return to the top of the present document being viewed.
+ li Tim added the necessary code so that WWW can now access remote files using anonymous FTP.
+
+h2 17 April 91
+
+ul
+ li Modified WWW so that it is also executable on the SUN machines., i.e. using ordinary C.
+ li First version realeased on PRIAM, for testing by a few users, to gain feedback.
+ li Accepts keywords with the execute command.
+
+h2 8 April 91
+
+ul
+ li Keywords can be entered on the command line.
+ li The input file is copied into a buffer as soon as it is opened, so that the input channel is closed as soon as possible and the server freed. The first 23 lines of the document are read into the buffer and produced onto the screen. As soon as this is done, the remaining file is read into the buffer so the input channel is closed.
+
+h2 7 March 91
+
+ul
+ li Created an array called 'string&#95;space' which is filled with blank spaces to be used for printing out margins etc. This method of printing a string was found to be faster than individually printing spaces.
+ li A history mechanism has been included so that a list of all the documents viewed are stored so that the user can refer back to them using the BACK, HOME and RECALL commands.
+ li Changed code so that the browser can handle text which contains long words which exceed the allowed line length on their own. This is just done by continuing the word on the following line.
+ li Read titles and headings into a buffer before outputting so that in cases where the title has a word longer than the allowed line length can be dealt with (for example above).This could also be useful in helping to solve the above problem. Maybe extend the length of headings.
+
+h2 5 March 91
+
+ul
+ li Handles a "LISTING" tag by treating it in the same way as an "XMP" tag. This is because, in the case of the line mode browser, the screen is limited to 80 columns and so the browser is unable to work with the 132 columns which the "LISTING" tag normally expects.
+ li Handles an "ADDRESS" tag, which left justifies the text.
+
+h2 27 Feb 91
+
+ul
+ li Lists and the help menu are not so spread out, as before.
+ li The browser works with file numbers rather than the file pointers.
+ li Tidied up paging, with the last line of a page repeated at top of next.
+ li Deals with tags within anchors.
+
+h2 11 Feb 91
+
+ul
+ li HTTP access to cernvm server, including FIND and NEWS tested.
+ li Browser can be executed by 'WWW' , 'YP' (yellow pages), 'XNEWS', or 'FIND'.
+ li "PLAINTEXT" tag added. Prints out the node exactly as it finds it in the file.
+ li Prompt only contains appropriate options, as does the help message.
+ li Keyword search option added.
+
+h2 Before Feb 91
+
+ul
+ li Text formatting and line wrapping completed to a reasonable standard.
+ li Removed section of program where 'r' has to be entered in order to select a reference.
+ li When no hypertext references have been found, the browser informs the user, and doesn't offer the list option in the help menu.
+ li Produces an error message if the user tries to select a reference or menu, when no references have been found.
+ li Records whether an anchor is a NAME or an HREF.
+ li Stop &#42;&#42;&#42;&#42; END &#42;&#42;&#42;&#42; (now [End]) appearing in the wrong places. This problem appears due to the lines in the html file being too long, so this causes an error in the 'C' run time.
+ li Handles a glossary.
+ li &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="1" href="http://info.cern.ch/hypertext/WWW/People.html#Pellow">Nicola P</a> ,<a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html"> Tim BL</a> ,<a name="10" href="http://info.cern.ch/hypertext/WWW/People.html#Groff"> JFG</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Features.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Features.html</a>
+ addClass copyNote

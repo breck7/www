@@ -1,0 +1,126 @@
+title HTML Guide: Recommended Usage
+../../site.scroll
+
+h1 Recommended HTML Usage
+
+p This part of <a href="MarkUp.html">the HTML Reference</a> shows recommended usage. These constructs are recommended because
+
+ul
+ li They conform to the SGML definition of HTML
+ li They are straightforward to implement
+ li They work on most existing browsers
+
+p This section contains many suggestions, rules of thumb, and the like. Where the suggestions are not equivalent to <a name="id1" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>, the words "should," "may," etc. are linked to futher explanation.
+
+h2 Structure of an HTML document
+
+p An HTML document <a name="id2" href="complete.html#structure">should</a> start with a <a href="#TITLE">TITLE element</a>.
+
+p If the document is searchable, an <a name="id3" href="#ISINDEX">ISINDEX</a> element should come next.
+
+p After any TITLE and ISINDEX elements comes the BODY, which <a name="id4" href="tolerated.html#id1">should</a> start with an H1 element, followed by other elements character data.
+
+p See also: <a name="id13" href="tolerated.html#structure">tolerated structural errors</a>, <a name="id14" href="errors.html#structure">severe structural errors</a>.
+
+h2 Header Elements
+
+h3 <a name="TITLE">TITLE</a>
+
+p The TITLE element should identify the document in a fairly wide context. Its content should fit on one line: it should be less than 72 characters with no linebreaks. It <a name="id5" href="complete.html#TITLE">should </a> not contain any '&lt;' characters.
+
+p The title may be used to identify the node in a history list, to label the window displaying the node, etc. It is not normally displayed in the text of a document itself. Contrast titles with <a href="#headings">headings </a>.
+
+h3 <a name="ISINDEX">ISINDEX</a>
+
+p The presence of the ISINDEX element indicates the document is searchable.
+
+h2 Body Elements
+
+p Within the content of these elements, the characters '&lt;', '&gt;', and '&amp;' signal markup <a name="id12" href="Text.html#PCDATA">in many cases</a>. They <a name="id6" href="supported.html#delimiters">should </a> be written as "&amp;lt;", "&amp;gt;", and "&amp;amp;" respectively, to prevent this.
+
+h3 Anchors
+
+p A span of text can be marked as an anchor. Anchors can be used as the source of a hypertext link:
+
+p Choose <a href="tolerated.html">this</a> to view a neighbor document.
+
+p ... or as the destination:
+
+p <a name="Fred">Fred Flinstone</a>
+
+p See also: <a name="id15" href="tolerated.html#A">tolerated errors in anchors</a>, <a name="id16" href="errors.html#a">severe errors in anchors</a>.
+
+h3 <a name="headings">Headings</a>
+
+p Headings are used to break the body into sections and subsections. Several levels of headings are defined:
+
+h4 Level four headings are for sub-sub-sub headings
+
+h3 Paragraphs
+
+p Text that isn't marked up as some other element forms a paragraph.
+
+p Normal paragraphs consist of text consisting of words, sentences, and other stuff. Line breaks have no significance except to separate words. This is still the first paragraph of this section.
+
+p This is the second paragraph. Paragraphs are separated by P elements. HTML is relatively flat, and paragraph breaks are not allowed inside lists, headers, anchors, etc.
+
+h3 Lists
+
+ul
+ li This is the first item of an unordered list.
+ li This is the second item. It's kinda long, and should wrap around on most screens.
+ li This is the third item. It's only one paragraph, but it's got a paragraph tag at the end.
+ li This is the fourth and final item.
+
+h3 Glossaries
+
+dl
+ dt term
+ dd definition
+ dt another term
+ dd and its definition, which is long enough that it should wrap around on most screens.
+
+h3 Address
+
+p The address element indicates the author or source of the document:
+
+html <address>DWC connolly@convex.com</address>
+
+h3 TYPEWRITER
+
+p The TYPEWRITER element is used for characters that have already been formatted for a typewriter-like device. Markup is recognized in this element just as in the normal body paragraphs. But after processing tags and entity references, the data is displayed as on a typewriter, rather than using typesetting conventions.
+
+p Line breaks are significant, and characters are rendered in a fixed-width font to preserve horizontal formatting.
+
+p For example, a portion of a man page might look like:
+
+p NOTES cat is able to correctly access files larger that two giga- bytes in size. SEE ALSO <a name="id7" href="man:/1/cp">cp(1)</a>, <a name="id8" href="man:/1/ex">ex(1)</a>, <a name="id9" href="man:/1/more">more(1)</a>, <a name="id10" href="man:/1/pr">pr(1)</a>, <a name="id11" href="man:/1/tail">tail(1)</a>
+
+h2 Literal Text Elements
+
+h3 XMP and LISTING
+
+p These elements are used when you want to type the characters into the source document and have them show up in the output just like you typed them.
+
+p These elements act much like the TYPEWRITER element, but because markup is not recognized in their content, some character sequences can't be represented (SGML end tags, for example.) On the other hand, you don't have to meticulously mark up all the special characters.
+
+html
+ <pre>You can draw pictures    /\
+  in example elements    /  \
+     see:                \__/</pre>
+
+html
+ <pre>This is literal text. THIS word
+ should line up under  THIS word.
+ 
+ There should be exactly three blank lines between here
+ 
+ 
+ 
+ and here.</pre>
+
+p These elements are the source of the most errors in HTML implementations. They should be used only for simple examples that don't contiain SGML markup constructs.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/recommended.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/recommended.html</a>
+ addClass copyNote

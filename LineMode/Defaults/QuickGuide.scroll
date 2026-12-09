@@ -1,0 +1,20 @@
+title User Guide for the WWW Line Mode Browser
+../../site.scroll
+
+h1 WWW Line Mode Browser
+
+p The World-Wide Web line-mode browser allows you to find information by following references and/or by using keywords.
+
+p References are numbers in [brackets] after particular phrases. Type the number and RETURN for more information on the phrase.
+
+p Some documents are indexes. These contain little text, but allow you to search for information with keywords. Type "find" or "f" (space) and the keywords. For example, "f sgml examples" searches the index for items with keywords SGML and EXAMPLE. You can only use the "find" command when it is present in the prompt. You can omit the "f" if the first keyword doesn't conflict with <a name="3" href="Commands.html">existing commands</a> .
+
+p Futher information: <a name="2" href="CommandLine.html">command line syntax</a> ,<a name="4" href="Shortcuts.html"> shortcuts</a> ,<a name="7" href="Installation.html"> installation</a> ,<a name="8" href="Customisation.html"> customization</a> ,<a name="5" href="http://info.cern.ch/hypertext/WWW/LineMode/More.html"> deeper details</a> .
+
+p Please send any bugs and suggestions to www-bug@info.cern.ch.
+
+html <address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/QuickGuide.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/QuickGuide.html</a>
+ addClass copyNote

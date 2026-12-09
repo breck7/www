@@ -1,0 +1,30 @@
+title Protocol Specifications relevant to HyperText
+../site.scroll
+
+h1 Relevant protocols
+
+p The <a name="0" href="../index.html">WorldWideWeb</a> system can pick up information from many information sources, using existing protocols. Among these are file and news transfer protocols.
+
+h2 <a name="11">File Transfer</a>
+
+p The file transfer protocol currently most used for accessing fairly stable public information over a wide area is "Anonymous FTP". This means the use of the internet File Transfer Protocol without authentication. As the WWW project currently operates for the sake of public information, anonymous FTP is quite appropriate, and WWW can pick up any information provided by anonymous FTP. FTP is defined in<a name="1" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc959.txt"> RFC 959</a> which includes material from many previous RFCs. (See also: <a name="2" href="../Addressing/FileAddressing.html"> file address syntax</a> ). Directories are browsed as hypertext. The browser will notice references to files which are in fact accessible as locally mounted (or on DECnet on VMS systems) and use direct access instead.
+
+p See also the prospero project and the <a name="10" href="https://info.cern.ch/Shift/shift0-4.dvi">shift</a> project, for more powerful file access systems.
+
+h2 Network News
+
+p The "Network News Transfer Protocol" (NNTP) is defined in<a name="3" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc977.txt"> RFC 977</a> by Kantor and Lampsley. This allows transient news information in the USENET news format to be exchanged over the internet. The format of news articles is defined in<a name="4" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc850.txt"> RFC 850, Standard for Interchange of USENET Messages</a> by Mark Horton. This in turn refers to the standard<a name="5" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc822.txt"> RFC 822</a> which defines the format of internet mail messages. News articles make good examples of hypertext, as articles contain references to other articles and news groups. News groups appear like directories, but more informative.
+
+h2 Search and Retrieve
+
+p The WWW project defines its own protocol for information transfer, called HTTP, for <a name="9" href="HTTP/AsImplemented.html">HyperText Transfer Protocol</a>. HTTP is a very simple internet protocol, similar in implementation to FTP and NNTP. The HTTP client sends a <a name="17" href="../Addressing/Addressing.html">document identifier</a> with or without search words, and the server responds with hypertext or plain text. Extensions are foreseen to allow for more elaborate queries and <a name="16" href="../DesignIssues/Formats.html#4">format negotiation</a>. The protocol runs over TCP, using one connection per document request. The browser acts as a pipeline, so that as data arrives from the server, it is presented to the reader on the fly.
+
+p Whilst the <a name="12" href="HTTP.html">HTTP</a> protocol provides a simple keyword search function, a famous search-and-retrieve protocol is Z39.50, and the version of it used by the <a name="13" href="https://info.cern.ch/hypertext/Products/WAIS/Overview.html">WAIS</a> project. (See also the WAIS-WWW <a name="14" href="../Daemon/WAISGate.html">gateway</a>).
+
+h2 Gopher
+
+p The Gopher distributed information system uses a lightweight <a name="15" href="https://info.cern.ch/hypertext/Gopher/gopher&#95;protocol/protocol.rtf">protocol</a> very similar to HTTP. Therefore, it is now included in every WWW client, so that the Gopher world can be browsed as part of the Web. Gopher menus are easily mapped onto hypertext links. Chances are that future versions of the Gopher and HTTP protocols will converge.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html">info.cern.ch/hypertext/WWW/Protocols/RelevantProtocols.html</a>
+ addClass copyNote

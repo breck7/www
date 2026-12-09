@@ -1,0 +1,31 @@
+title Function -- /DesignIssues
+../site.scroll
+
+h1 Function
+
+h2 Home document
+
+p When WWW starts up, it presents the user with a home document. [to be elaborated how this is selected].
+
+h2 Presentation
+
+p Documents are presented in one of three ways:
+
+ul
+ li as formatted SGML-source text, by WWW itself, with anchor display and selection possible,
+ li as text or PostScript, by WWW itself, with anchor display and selection possible,
+ li as any other format of document by a foreign program which understands the format, but with no anchor display (and hence no selection possible).
+
+h2 Navigation by link
+
+p Only tail anchors are visible. Choosing the tail anchor of a link (by double-clicking or typing a number etc.) WWW <a name="1" href="https://info.cern.ch/hypertext/WWW/DesignIssues/FunctionTraverse.html">traverses the link</a> and displays the target document, with the head anchor highlighted (if this is not the entire document)
+
+h2 Navigation by Search
+
+p A document which is an index will have an associated search panel (or prompt) where the user has to type search keywords. Confirmation of the keyword set (by typing return to the search panel) will lead to the search being done and the resulting list of data being displayed as a new document.
+
+html <address><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau">RC</a><p></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Function.html">info.cern.ch/hypertext/WWW/DesignIssues/Function.html</a>
+ addClass copyNote

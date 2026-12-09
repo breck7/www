@@ -1,0 +1,20 @@
+title Entities -- /MarkUp
+../site.scroll
+
+h1 Entities
+
+p The following entity names are used in <a name="1" href="MarkUp.html">HTML</a>, prefixed by ampersand and followed by a semicolon. They represent particular graphic characters which have special meanings in the markup, or are not part of the allowed character set.
+
+dl
+ dt lt
+ dd The less than sign &lt;
+ dt gt
+ dd The "greater than" sign &gt;
+ dt amp
+ dd The ampersand sign &amp; itself.
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Entities.html">info.cern.ch/hypertext/WWW/MarkUp/Entities.html</a>
+ addClass copyNote

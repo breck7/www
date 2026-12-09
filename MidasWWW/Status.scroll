@@ -1,0 +1,22 @@
+title MidasWWW Status
+../site.scroll
+
+h1 <a name="60">MidasWWW</a> Browser
+
+p Browser for X11 written using the "Midas" hypertext gadgetry. Motif look and feel.
+
+dl
+ dt Author:
+ dd Tony Johnson, Boston University, TonyJ@slacVX.slac.stanford.edu, a SLAC <a name="49" href="http://slacvm.slac.stanford.edu/FIND/wizards.html">WWWizard</a> .
+ dt Status:
+ dd Sources available for unix and VMS. See release <a name="65" href="Announce1.html">announcement</a> .
+ dt Plans:
+ dd Tony may make an editor out of it.
+ dt Availablity:
+ dd Source from ftp&#58;//info.cern.ch/pub/www/src or ftp&#58;//freehep.scri.fsu.edu/freehep/networking&#95;news&#95;email/midaswww as midaswww&#95;1.0.tar.Z
+ dt More information:
+ dd <a name="50" href="http://slacvx.slac.stanford.edu/MidasWWW/v10/overview.html"> Overview</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MidasWWW/Status.html">info.cern.ch/hypertext/WWW/MidasWWW/Status.html</a>
+ addClass copyNote

@@ -1,0 +1,30 @@
+title WAISAddressing -- /Addressing
+../site.scroll
+
+h1 W3 addresses for WAIS servers
+
+p Servers using the WAIS (<a name="2" href="https://info.cern.ch/hypertext/Products/WAIS/Overview.html">"Wide Area Information Systems"</a>) protocols from Thinking Machines may be accessed as part of the web using addresses of the form (see <a name="8" href="BNF.html#105">BNF description</a>)
+
+p w a i s : / / hostport / database ...
+
+p Access (currently) goes through a gateway which stores the "source" files which contain the descriptions of WAIS servers. This address corresponds to the address of an index. To this may optionally be appended either a search string or a document identifier.
+
+p Note that changes have been proposed to WAIS document id format, so this representation of them may have to change with that format. Currently the WAIS document address necessary for retrieval by a client requires the following information, which is orginally provided by the server in the hit list.
+
+dl
+ dt <a name="5" href="BNF.html#102">Document format</a>
+ dd This is normally "TEXT" but other formats such as PS, GIF, exist.
+ dt <a name="6" href="BNF.html#107">Document length</a>
+ dd This is needed by the client who must loop to retrie the whole document in slices.
+ dt <a name="7" href="BNF.html#99">Document identifier</a>
+ dd This is an entity consisting of numerically tagged fields. the binary representation used by WAIS is transformed for readability into a sequence of fields each consisting of a decimal tag, an equals sign (=) , the field value, and a semicolon. Within the field value, hex <a name="1" href="Escaping.html">escaping</a> is used for otherwise illegal characters.
+
+p See also: Other <a name="3" href="Addressing.html">W3 address formats</a>, <a name="4" href="BNF.html#105">BNF definition</a>.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a><p></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/WAISAddressing.html">info.cern.ch/hypertext/WWW/Addressing/WAISAddressing.html</a>
+ addClass copyNote

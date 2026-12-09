@@ -1,0 +1,90 @@
+title BNF -- /Addressing
+../site.scroll
+
+h1 W3 address syntax: BNF
+
+p This is a BNF-like description of the <a name="73" href="Addressing.html">W3 addressing syntax</a> . We use a vertical line "|" to indicate alternatives, and [brackets] to indicate optional parts. Spaces are representational only: no spaces are actually allowed within a W3 address. Single letters stand for single letters. All words of more than one letter below are entites described elsewhere in the syntax description. (Entity names are here linked to their definitions, probably making this difficult to read with the line mode browser.)
+
+p An absolute address specified in a link is an <a name="48" href="#47">anchoraddress</a> . The address which is passed to a server is a <a name="49" href="#22">docaddress</a> .
+
+dl
+ dt <a name="47">anchoraddress</a>
+ dd <a name="23" href="#22"> docaddress</a> [ # <a name="21" href="#20">anchor</a> ]
+ dt <a name="22">docaddress</a>
+ dd <a name="2" href="#1"> httpaddress</a> | <a name="52" href="#51">fileaddress</a> | <a name="93" href="#92">newsaddress</a> | <a name="56" href="#55">telnetaddress</a> | <a name="pros1" href="#pros">prosperoaddress</a> | <a name="78" href="#72">gopheraddress</a> | <a name="106" href="#105">waisaddress</a>
+ dt <a name="1">httpaddress</a>
+ dd h t t p : / / <a name="4" href="#3">hostport</a> [ / <a name="10" href="#9">path</a> ] [ ? <a name="12" href="#11">search</a> ]
+ dt <a name="pros">prosperoaddress</a>
+ dd p r o s p e r o : / / <a name="pros3" href="#3">hostport</a> / <a name="50" href="#9">path</a>
+ dt <a name="51">fileaddress</a>
+ dd f i l e : / / <a name="44" href="#43">host</a> / <a name="50" href="#9">path</a>
+ dt <a name="92">newsaddress</a>
+ dd n e w s : <a name="91" href="#90">groupart</a>
+ dt <a name="105">waisaddress</a>
+ dd waisindex | waisdoc
+ dt waisindex
+ dd w a i s : / / <a name="97" href="#3">hostport</a> / <a name="96" href="#95">database</a> [ ? <a name="98" href="#11">search</a> ]
+ dt waisdoc
+ dd w a i s : / / <a name="100" href="#3">hostport</a> / <a name="101" href="#95">database</a> / <a name="103" href="#102">wtype</a> / <a name="107" href="#24">digits</a> / <a name="99" href="#9">path</a>
+ dt <a name="90">groupart</a>
+ dd &#42; | <a name="88" href="#87">group</a> | <a name="86" href="#85">article</a>
+ dt <a name="87">group</a>
+ dd <a name="82" href="#81"> ialpha</a> [ . <a name="89" href="#87">group</a> ]
+ dt <a name="85">article</a>
+ dd <a name="83" href="#17"> xalphas</a> @ <a name="84" href="#43">host</a>
+ dt <a name="95">database</a>
+ dd <a name="94" href="#17">xalphas</a>
+ dt <a name="102">wtype</a>
+ dd <a name="104" href="#17">xalphas</a>
+ dt <a name="55">telnetaddress</a>
+ dd t e l n e t : / / [ <a name="58" href="#57">user</a> @ ] <a name="53" href="#3">hostport</a>
+ dt <a name="72">gopheraddress</a>
+ dd g o p h e r : / / <a name="64" href="#3">hostport</a> [/ <a name="71" href="#70">gtype</a> [ / <a name="67" href="#75">selector </a>] ] [ ? <a name="66" href="#11">search</a> ]
+ dt <a name="3">hostport</a>
+ dd <a name="6" href="#43"> host</a> [ : <a name="8" href="#7">port</a> ]
+ dt <a name="43">host</a>
+ dd <a name="38" href="#5"> hostname</a> | <a name="46" href="#45">hostnumber</a>
+ dt <a name="5">hostname</a>
+ dd <a name="59" href="#81"> ialpha</a> [ . <a name="60" href="#5">hostname</a> ]
+ dt <a name="45">hostnumber</a>
+ dd <a name="39" href="#24"> digits</a> . <a name="40" href="#24">digits</a> . <a name="41" href="#24">digits</a> . <a name="42" href="#24">digits</a>
+ dt <a name="7">port</a>
+ dd <a name="25" href="#24"> digits</a>
+ dt <a name="75">selector</a>
+ dd <a name="74" href="#9"> path</a>
+ dt <a name="9">path</a>
+ dd <a name="62" href="#61"> void</a> | <a name="14" href="#17">xalphas</a> [ / <a name="63" href="#9">path</a> ]
+ dt <a name="11">search</a>
+ dd <a name="15" href="#17"> xalphas</a> [ + <a name="68" href="#11">search</a> ]
+ dt <a name="57">user</a>
+ dd <a name="54" href="#17"> xalphas</a>
+ dt <a name="20">anchor</a>
+ dd <a name="19" href="#17"> xalphas</a>
+ dt <a name="70">gtype</a>
+ dd <a name="69" href="#13"> xalpha</a>
+ dt <a name="13">xalpha</a>
+ dd <a name="32" href="#30"> alpha</a> | $ | &#95; | @ | ! | % | ^ | & | &#42; | ( | ) | . | <a name="33" href="#27">digit</a>
+ dt <a name="17">xalphas</a>
+ dd <a name="16" href="#13"> xalpha</a> [ <a name="18" href="#17">xalphas</a> ]
+ dt <a name="81">ialpha</a>
+ dd <a name="79" href="#30"> alpha</a> [ <a name="80" href="#17">xalphas</a> ]
+ dt <a name="30">alpha</a>
+ dd a | b | c | d | e | f | g | h | i | j | k | l | m | n | o | p | q | r | s | t | u | v | w | x | y | z | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z
+ dt <a name="27">digit</a>
+ dd 0 |1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+ dt <a name="24">digits</a>
+ dd <a name="28" href="#27"> digit</a> [ <a name="26" href="#24">digits</a> ]
+ dt <a name="34">alphanum</a>
+ dd <a name="31" href="#30"> alpha</a> | <a name="29" href="#27">digit</a>
+ dt <a name="36">alphanums</a>
+ dd <a name="35" href="#34"> alphanum</a> [ <a name="37" href="#36">alphanums</a> ]
+ dt <a name="61">void</a>
+ dd 
+
+p See also: General <a name="76" href="Addressing.html">description</a> of this syntax, <a name="77" href="Escaping.html">Escaping</a> conventions. &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/BNF.html">info.cern.ch/hypertext/WWW/Addressing/BNF.html</a>
+ addClass copyNote

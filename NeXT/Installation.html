@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Installing WorldWideWeb on the NeXT</title>
+ <script>/* This HTML was generated from Installation.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Installation.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="To install the a name=0 href=WorldWideWeb.htmlWorldWideWeb/a program properly you will need ">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Installing WorldWideWeb on the NeXT">
+ <meta property="og:description" content="To install the a name=0 href=WorldWideWeb.htmlWorldWideWeb/a program properly you will need ">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Installation.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Installation</h1>
+<p id="particle9" class="scrollParagraph">To install the <a name="0" href="WorldWideWeb.html">WorldWideWeb</a> program properly you will need to be superuser. It is possible to use take a private copy of the program<a name="1" href="#private"> (see below)</a> if you really have to, but for a system-wide copy, the steps are as follows. If you are at CERN, you should use NFS to remotely mount the files (see <a name="7" href="UsingNFS.html">explanation</a> ). REMEMBER THE dwrite you need<a name="15" href="#14"> below</a>.</p>
+<ul id="particle11" ><li id="particle0" >Make a suitable directory to hold the release. cd to that directory.</li>
+<li id="particle1" >Get the tar file using <a name="13" href="../LineMode/Defaults/Distribution.html">anonymous FTP</a> .</li>
+<li id="particle2" >Take the .tar file using ftp or whatever (see <a name="12" href="https://info.cern.ch/hypertext/README.html">distribution</a> ) and unwrap it using tar .</li>
+<li id="particle3" >Become superuser</li>
+<li id="particle4" ><a name="4">Make a soft link from your LocalApps directory to the file WorldWideWeb itself</a> .</li></ul>
+<p id="particle13" class="scrollParagraph">The commands to do this are therefore (inserting the full path name of your directory where indicated, and the version number for vvv):-</p>
+<pre>		tar -xf WWWNeXTStepEditor_vvv.tar
+		su root
+		mkdir /LocalApps
+		ln -s /(fullpathname)/WorldWideWeb.app /LocalApps</pre>
+<p id="particle17" class="scrollParagraph">Don't do the mkdir step if you already have a /LocalApps directory</p>
+<h3 id="particle19" ><a name="private">Making a private copy</a></h3>
+<p id="particle21" class="scrollParagraph">If you don't have privilege, and you don't have the ear of someone who does, it is possible to take a private copy of the program. It is better, of course, to get it installed system-wide, but if desperate, procede as above but instead link the application to your own directory, and take a copy of the system default file as your own default file. The commands are therefore:-</p>
+<pre>		tar -xf WWWMeXTStepEditor_vvv.tar
+		ln -s /(fullpathname)/WorldWideWeb ~/Apps</pre>
+<h3 id="particle25" ><a name="6">Personal setup</a></h3>
+<p id="particle27" class="scrollParagraph">Each person who wants to use it on the machine, whether it is a system copy or his private copy, must before he can use WWW:</p>
+<ul id="particle29" ><li id="particle0" >Set his default NewsHost (can this be done system-wide?) to be the name of a server running the NNTP protocol. If he is already using "News" this will be unnecessary, as WWW will use News's default. (At CERN only, at the time of writing, a suitable news host was cernvax.cern.ch.) The <a name="14">shell command</a> is</li></ul>
+<pre>       		dwrite WorldWideWeb NewsHost (hostname)</pre>
+<p id="particle33" class="scrollParagraph">You (each user) may later want to create your own WWW subdirectory under your home directory. In that subdirectory you may like to put :</p>
+<ul id="particle35" ><li id="particle0" >A personal hypertext home page. This is a file default.html which will be displayed whenever the application is started. Create it by starting WWW to load the system default home page, editing it, then using the "<a name="11" href="Menus.html#21"> Save a copy in..HTML..</a> " item in the Window menu, and selecting your private WWW subdirectory.</li>
+<li id="particle1" >A personal blank note. This is a file blank.html which will be used as a template whenever you create a new hypertext file with the "<a name="9" href="Menus.html#22"> New file</a> " or "<a name="10" href="Menus.html#16"> Link to new</a> " commands. Create it by using the "<a name="8" href="Menus.html#22"> New file</a> " item in the "Window" menu and selecting your personal $(HOME)/WWW/blank.html as filename.</li>
+<li id="particle2" >A default <a name="2" href="Styles.html">style sheet</a> .</li></ul>
+<hr>
+<p id="particle38" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/Installation.html">info.cern.ch/hypertext/WWW/NeXT/Installation.html</a></p>
+</body>
+</html>

@@ -1,0 +1,92 @@
+title People involved in the WorldWideWeb project
+site.scroll
+
+h1 WWW people
+
+p This is a list of some of those who have contributed to the <a name="7" href="index.html">WWW project</a> , and whose work is linked into this web. Unless otherwise stated they are at CERN, Phone +41(22)767 plus the extension given below or look them up in the <a name="14" href="http://crnvmc.cern.ch./WHO">phone book</a> . Address: 1211 Geneva 23, Switzerland. See also: <a name="12" href="http://slacvm.slac.stanford.edu/FIND/wizards.html">Wizards at SLAC</a> .
+
+h2 Eelco van Asperen
+
+p Ported the line-mode browser the PC under PC-NFS; developed a curses version. Email: evas@cs.few.eur.nl.
+
+h2 <a name="11">Carl Barker</a>
+
+p Carl is at CERN for a six month period during his degree course at Brunel University, UK. Carl will be working on the server side, possibly on client authentication. Tel: 8265. Email: barker@cernnext.cern.ch
+
+h2 <a name="BernersLee">Tim Berners-Lee</a>
+
+p Currently in CN division. Before comming to CERN, Tim worked on, among other things, document production and text processing. He developped his first hypertext system, "Enquire", in 1980 for his own use (although unaware of the existence of the term HyperText). With a background in text processing, real-time software and communications, Tim decided that high energy physics needed a networked hypertext system and CERN was an ideal site for the development of wide-area hypertext ideas. Tim started the <a name="0" href="index.html">WorldWideWeb</a> project at CERN in 1989. He wrote the<a name="2" href="NeXT/WorldWideWeb.html"> application on the NeXT</a> along with most of the communications software. Phone: 3755, Email: timbl@info.cern.ch
+
+h2 <a name="Cailliau">Robert Cailliau</a>
+
+p Formerly in programming language design and compiler construction, Robert has been interested in document production since 1975, when he designed and implemented a widely used document markup and formatting system. He ran CERN's Office Computing Systems group from 87 to 89. He is a long-time user of Hypercard, which he used to such diverse ends as writing trip reports, games, bookkeeping software, and budget preparation forms. When he is not doing WWW's public relations, Robert is contributing browser software for the Macintosh platform, and analysing the needs of physics experiments for online data access. Phone: +41 (22) 767 50 05, Email: cailliau@cernnext.cern.ch
+
+h2 Dan Connolly
+
+p An early follower of the project, Dan wrote a private X-Windows editor for his company, and encouraged the use of proper SGML and MIME in the future. He wrote a <a name="15" href="https://info.cern.ch/hypertext/WWW/MarkUp/HTML.dtd">DTD for HTML</a> and an <a name="16" href="https://info.cern.ch/hypertext/WWW/Tools/HTMLGeneration/fix-html.pl">HTML legalizer</a> for old files. Email: connolly@pixel.convex.com.
+
+h2 Peter Dobberstein
+
+p While at the DESY lab in Hamburg (DE), Peter did the port of the line-mode browser onto MVS and, indirectly, VM/CMS. These were the most difficult of the ports to date. He also overcame many incidental problems in making a large amount of information in the <a name="6" href="http://crnvmc.cern.ch/FIND/DESY?">DESY database</a> available.
+
+h2 <a name="9">"Erwise" team</a>
+
+p Kim Nyberg, Teemu Rantanen, Kati Suominen and Kari Syd{nmaanlakka ('{' is 'a' with two dots above it.. we must get some character set description into HTML!) (under the supervision of Ari Lemmke) are "Erwise". At Helsinki Technical University, they are writing a Motif-based WWW browser (editor? we can hope...) for their undergraduate final year project. The team can be reached as erwise@cs.hut.fi and Ari as arl@cs.hut.fi.
+
+h2 Alain Favre
+
+p Alain is an undergraduate working with ECP/PT on a browser for Windows on PCs. Phone: 8265, no email yet. In CERN mostly in the afternoons.
+
+h2 David Foster
+
+p With wide experience in networking, and a current conviction information systems and PC/Windows being the way of the future, Dave is having a go at a MS-Windows browser/editor. Dave also has a strong interest in server technology and intelligent information retrieval algorithms.
+
+h2 <a name="Groff">Jean-Francois Groff</a>
+
+p Provided some useful input in the "design issues". During his stay at CERN as "cooperant", J-F joined the project in September 1991. He wrote the<a name="5" href="VMSHelp/Overview.html"> gateway to the VMS Help system</a> , worked on the new modular browser architecure, and helped support and present WWW at all levels. He is now porting the communications code to DECnet in order to set up servers for physics experiments. JF now works for NeXT Europe but continues his interest in the web...(<a name="23" href="People/Groff.html"> Contact</a> )
+
+h2 Tony Johnson
+
+p Tel: (415) 926 2278, TONYJ@scs.slac.stanford.edu.
+
+p Designer of <a name="21" href="Status.html#60">MidasWWW</a> . Boston University, collaborating with SLAC, SSC, etc. A SLAC server expert and a <a name="22" href="http://slacvm.slac.stanford.edu/FIND/wizards.html">WWWizard</a> .
+
+h2 Paul Kunz
+
+p Paul took the W3 word across to SLAC, installed the clients and inspired the setting up of servers by the <a name="19" href="http://slacvm.slac.stanford.edu/FIND/wizards.html">WWWizards</a> . Paul spreads enthusiasm for all sort of good ideas such as OO programming, NeXTs, etc...
+
+h2 Willem van Leeuwen
+
+p at NIKHEF, WIllem put up many <a name="10" href="http://nic.nikhef.nl./user/a03/www/default/NikhefGuide.html">servers</a> and has provided much useful feedback about the w3 browser code.
+
+h2 <a name="Pellow">Nicola Pellow</a>
+
+p With the project from November 1990 to August 1991, and October 1992 to ??. A graduate of Leicester Polytechnic, UK, Nicola wrote the original <a name="1" href="LineMode/Browser.html">line mode browser</a> . (<a name="20" href="People/Pellow.html"> More </a> ) Nicola is now (Oct 92) working on the <a name="24" href="Macintosh/Status.html">Mac browser</a> .
+
+h2 <a name="Pollermann">Bernd Pollermann</a>
+
+p Bernd is responsible for the "XFIND" indexes on the CERNVM node, for their operation and, largely, their contents. He is also the editor of the Computer Newsletter (CNL), and has experience in managing large databases of information. Bernd is in the AS group of CN division. He has contributed <a name="3" href="Status.html#17">code</a> for the FIND server which allows hypertext access to this large store of information. Phone: 2407, Office: 513-1-16, Email: bernd@cernvm.cern.ch
+
+h2 <a name="17">A</a> r<a name="17"> thur Secret</a>
+
+p A student at CERN during August and September 1992, Arthur wrote the first <a name="18" href="Daemon/Oracle/Overview.html">W3-Oracle gateway</a> .
+
+h2 Jonthan Streets
+
+p Online Support group, FNAL. Jonathan put up a VMS server using DCL and later C. He helped debug the Mac browser.
+
+h2 Pei Wei
+
+p Pei is the author of " Viola", a hypertext browser, and the ViolaWWW variant which is a WWW browser. He was at the University of California at Berkeley, Experimental Computing Facility, now full time with O'Reilly and Associates, Sebastopol, CA, USA. Email: wei@xcf.berkeley.edu
+
+h2 Bebo White
+
+p one of the <a name="25" href="http://slacvm.slac.stanford.edu/FIND/wizards.html">WWWizards</a> at SLAC, Bebo enthusiastically spreads the word. During a short stay at CERN in summer '92, Bebo put up a number of servers for information from the Aleph experiment.
+
+h2 James Whitescarver
+
+p New Jersey Institute of Technology. jim@eies2.njit.edu
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/People.html">info.cern.ch/hypertext/WWW/People.html</a>
+ addClass copyNote

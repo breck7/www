@@ -1,0 +1,30 @@
+title WorldWideWeb Address Formats for Files
+../site.scroll
+
+h1 W3 addresses of files
+
+p The format of a hypertext reference to a file is an extension of the unix naming system. The full explicit format is:
+
+p file : // node / directories / name
+
+p The actual protocols used by the client depend on the implementation of the browser and the environment. Typically, the browser will check to see whether the node is the local node, or a node for which files are available mounted in some form of distributed file system. If neither of these are the case, then the browser may try rpc, anonymous FTP or other protocols.
+
+h2 Examples
+
+html
+ <pre>         file://cernvax.cern.ch/usr/lib/WWW/defaut.html</pre>
+
+p This is a fully qualified file name.
+
+html
+ <pre>         fred.html</pre>
+
+p This <a name="0" href="Relative.html">relative name</a> , used within a file, will refer to a file of the same node and directory as that file, but the name fred.html.
+
+h2 Improvements : Directory access
+
+p The final file name should be optional. If the address ends with a '/', the browser should retrieve the contents of the specified directory and generate a page of virtual hypertext pointing to its contents. In addition, it could display an information file contained in that directory, if any is present. Suggested file names to search for in order : README.html, &#42;README&#42;.html, README, &#42;README&#42;, &#42;readme&#42;.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/FileAddressing.html">info.cern.ch/hypertext/WWW/Addressing/FileAddressing.html</a>
+ addClass copyNote

@@ -1,0 +1,27 @@
+title NoInternet -- /FAQ
+../site.scroll
+
+h1 No internet connection
+
+p You are not on the internet? You know you aren't because none of the useual commands are available to you like telnet and ftp. Don't worry: all is not lost. There are two possibilities.
+
+h2 If you are on DECnet
+
+p If you are on a DECnet, then you can use DECnet versions of the W3 software. You can get infromation from outside the DECnet you are on so long as somebody somewheer runs a gateway into the internet ona a machine which is connected to both.
+
+h2 By mail
+
+p If you have electronic mail, then it possible (though slow!) to get W3 information by mail. try sending a mail to listserv@info.cern.ch with a line in it saying just
+
+p HELP
+
+p to get back <a name="2" href="../MailRobot/Help.html">instructions</a>. Your mail system must have a mail gataeway onto internet mail, but hat is quite likely. You might have to take the internet address above and ask your friendly system manager how to convert it into the equivalent mail address on the system you are using. See more <a name="1" href="../MailRobot/Overview.html">about the robot</a>.
+
+dl
+ dt 
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FAQ/NoInternet.html">info.cern.ch/hypertext/WWW/FAQ/NoInternet.html</a>
+ addClass copyNote

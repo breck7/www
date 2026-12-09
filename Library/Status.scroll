@@ -1,0 +1,20 @@
+title Status of the WWW Common Library
+../site.scroll
+
+h1 <a name="57">Common Library</a>
+
+p The common code library is the basis for most browers. It contains the network access code and format handling.
+
+dl
+ dt Authors
+ dd TBL, JFG
+ dt Status:
+ dd To be avialable as a separate software product shortly (around Oct 1992).
+ dt Platforms
+ dd As <a name="52" href="#51">line mode browser</a>
+ dt More information
+ dd <a name="53" href="Bugs.html"> Things to be done</a> , <a name="54" href="Features.html">Change list</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Library/Status.html">info.cern.ch/hypertext/WWW/Library/Status.html</a>
+ addClass copyNote

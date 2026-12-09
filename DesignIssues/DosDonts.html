@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>DosDonts -- /DesignIssues</title>
+ <script>/* This HTML was generated from DosDonts.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/DosDonts.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Some general rules have been followed in the implementation. They are not strict, but should be resp">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="DosDonts -- /DesignIssues">
+ <meta property="og:description" content="Some general rules have been followed in the implementation. They are not strict, but should be resp">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="DosDonts.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Implementation Guidelines</h1>
+<p id="particle9" class="scrollParagraph">Some general rules have been followed in the implementation. They are not strict, but should be respected:</p>
+<h2 id="particle11" >No Sessions</h2>
+<p id="particle13" class="scrollParagraph">There are no sessions between client and server. The client may retain state, (i.e. it knows which path it has followed) but the server may not. Each time a link is followed, a connection with the server is established, the request made, the server's response sent back and the connection closed. Therefore there is no way that the server should know what it did with a client before the current request.</p>
+<p id="particle15" class="scrollParagraph">There is an exception to this in the access protection area, which is an optimisation and not a breach of the rule: normally, for protected data, the client should send its access validation for each request. This may be lengthy if several documents are retrieved in a row from the same protected server. Thus the server may choose to transmit an access key to the client on the first contact, and keep the access validation and key locally. The client uses the access key in its next request. Such keys should expire in reasonable time.</p>
+<p id="particle17" class="scrollParagraph">Another problem with having no sessions is when very long documents need to be transmitted: the client will normally not display anything before having received the entire document. This is disconcerting to the user. The server, knowing how long the document is, may decide to synthesise local nodes with parts, each part containing a link to the next part, and transmit only the first part (this may go on in parallel). The client may not be able to handle a very long document anyway.</p>
+<h2 id="particle19" >Short UDIs</h2>
+<p id="particle21" class="scrollParagraph">UDIs should be kept short and devoid of information that indicates the mechanism by which the document is retrieved. (in the theoretically clean implementation, the protocol information should not be present).</p>
+<p id="particle23" class="scrollParagraph">The motivation is that when a document changes implementation (e.g. from being a file to being part of a data base, or by moving to a different location, the anchors pointing to it should not have to change.</p>
+<p id="particle25" class="scrollParagraph">UDIs should only specify the contents.</p>
+<p id="particle27" class="scrollParagraph">The document itself decides what it is and how to produce its contents. Normal documents contain their own text. Indexes contain a cover page.</p>
+<p id="particle29" class="scrollParagraph">Indirect documents contain the mechanism for finding the real thing.</p>
+<p id="particle31" class="scrollParagraph">See <a name="2" href="https://info.cern.ch/hypertext/WWW/Administration/DataModel.html">data model</a></p>
+<h2 id="particle33" >Ignore silently</h2>
+<p id="particle35" class="scrollParagraph">Any information a client or server does not understand it should ignore without complaints. The motivation is forward compatibility. Commands sent by new browsers to old servers should be ignored by those servers. In any case, from the next version, client and server always send the version number of the HTTP protocol they use, so the more recent of the two can choose to downgrade to the older version. See <a name="3" href="ProtocolVersions.html">from version to version</a></p>
+<h2 id="particle37" >Protect investment in old links</h2>
+<p id="particle39" class="scrollParagraph">Links made to documents should not have to be changed when the location or the implementation of the document changes. This ideal situation cannot be implemented, but one can come close, by ensuring that as little as possible information about implementation is recorded in the UDI. Relocation can be handled by an indirect node of the forwarding type, change of implementation by one of the query type.</p>
+<p id="particle41" class="scrollParagraph"><a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#Cailliau"> RC</a></p>
+<hr>
+<p id="particle44" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/DosDonts.html">info.cern.ch/hypertext/WWW/DesignIssues/DosDonts.html</a></p>
+</body>
+</html>

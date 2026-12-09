@@ -1,0 +1,38 @@
+title VMS Help Gateway -- /Daemon
+../site.scroll
+
+h1 Gateway to VMS Help: Internals
+
+p These are technical and installation notes about the <a name="1" href="../VMSHelp/Overview.html">gateway to VMS Help</a> . Please send bug reports and suggestions to <a name="2" href="../People.html#groff">Jean-Francois Groff</a> (jfg@cernvax.cern.ch).
+
+h2 Sources
+
+p The program consists of the generic daemon <a name="3" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/HTDaemon.c">HTDaemon.c</a> , and a special function, stored in <a name="4" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/VMSHelpGate.c">VMSHelpGate.c</a> , to retrieve VMS Help data and convert it to HTML.
+
+h2 Installation
+
+p The files you need are as follows. You should customise them, putting in your own directory names.:
+
+dl
+ dt <a name="7" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/VMSHelp/launchgate.com">launchgate.com</a>
+ dd Runs the server as a detached process. Put a call to this from your sys$startup procedure, wherever that is. This detaches a job to use www&#95;server.com ans input, and a log file as output.
+ dt <a name="8" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/VMSHelp/www&#95;server.com">www&#95;server.com</a>
+ dd The server command file, a wrapper for the actual server executable. In this file, set the temporary directory for the storage of a cache of .HLP files. This file runs the executable.
+ dt <a name="9" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/VMSHelp/test.com">test.com</a>
+ dd Here is just an example of a file to build and test the server.
+ dt <a name="5" href="https://info.cern.ch/hypertext/WWW/Daemon/Implementation/VMSHelp/descrip.mms">descrip.mms</a>
+ dd This is an MMS file to build the executable. If you don't have MMS, you may be able to figure out from loking at it which commands you should use. You can find a machine running MMS and generate the equivalent .com files. See comments at the top of this file on how to run it.
+
+p The source files and executable .EXE are currently (October 92) available on HEP decnet in vxcrna::disk$d1:[jfg.www...]. Note also you can pick up the master sources from dxcern:: automatically by running
+
+p MMS /MACRO=(U=DXCERN::).
+
+p If you are not in HEP decnet, you should find the sources in the WWWDaemon&#95;v.vv.tar.Z file in the distribution. See the <a name="6" href="https://info.cern.ch/hypertext/README.html">README file</a>.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">JFG</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/VMSHelpGate.html">info.cern.ch/hypertext/WWW/Daemon/VMSHelpGate.html</a>
+ addClass copyNote

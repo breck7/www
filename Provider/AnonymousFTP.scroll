@@ -1,0 +1,31 @@
+title AnonymousFTP -- /Provider
+../site.scroll
+
+h1 Using Anonymous FTP
+
+p Anonymous FTP access means using the <a name="1" href="../Protocols/RelevantProtocols.html#11">FTP protocol</a> with username "anonymous" and a password which is the reader's mail address. It is a conventional way of publishing material on the internet.
+
+p It allows anyone on the internet (or gatewayed network) to access a SUBSET of your files. On a unix system, this involves setting up a user "ftp" in whse home directory the public files will be. An external user sees a file system whose root is that home directory. Look at the man page for ftpd on your system.
+
+p Normally, the public files are kept in /pub or a subdirectory of that.
+
+p Any file with which is accesible using anonymous ftp is accesible as a W3 document with address
+
+html
+ <pre>			file://node.domain/path/path/path</pre>
+
+p for (imaginary) example
+
+html
+ <pre>			file://info.cern.ch/pub/README.txt</pre>
+
+dl
+ dt 
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Provider/AnonymousFTP.html">info.cern.ch/hypertext/WWW/Provider/AnonymousFTP.html</a>
+ addClass copyNote

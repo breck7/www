@@ -1,0 +1,66 @@
+title (No title)
+../site.scroll
+
+h1 Command Keys
+
+p The followiing keys, if pressed while holding down the "Command" key, will have the same effect as the given menu button. Double-click on the command key name for a more detailed description of the special WWW commands. "As usual" below means that the key opertaes in the same way as for normal NeXT applications. Be sure to distinguish between lower case (Command) and uppercase (Command+Shift) keys.
+
+dl
+ dt Command/a
+ dd Select the whole document, as usual.
+ dt Command/c
+ dd Copy selection to clipboard, as usual.
+ dt <a name="2" href="Menus.html#markall">Command/A</a>
+ dd Mark the whole document to be later linked to later.
+ dt <a name="21" href="Menus.html#search">Command/f</a>
+ dd Keyword search of an index.
+ dt <a name="19" href="Menus.html#hide">Command/h</a>
+ dd Hide application, as usual.
+ dt <a name="6" href="Menus.html#Home">Command/H</a>
+ dd Go back to your home page
+ dt <a name="4" href="Menus.html#linktomarked">Command/L</a>
+ dd Create a link from the selection to the marked text
+ dt <a name="1" href="Menus.html#markSelection">Command/M</a>
+ dd Mark the selection to be linked to later
+ dt <a name="13" href="Menus.html#22">Comamnd/n</a>
+ dd Make a new blank file with a new name
+ dt <a name="3" href="Menus.html#16">Command/N</a>
+ dd Link to a new file to be created
+ dt <a name="8" href="Menus.html#10">Command/o</a>
+ dd Open a named file
+ dt <a name="7" href="Menus.html#openfromreference">Command/O</a>
+ dd Open a hypertext document from the full hypertext address.
+ dt <a name="20" href="Menus.html#quit">Command/q</a>
+ dd Quit application, but does not save files.
+ dt <a name="9" href="Menus.html#8">Command/s</a>
+ dd Save the document with the original name.
+ dt <a name="10" href="Menus.html#12">Command/S</a>
+ dd Save all edited windows.
+ dt Command/v
+ dd Paste, as usual
+ dt <a name="12" href="Menus.html#close">Command/w</a>
+ dd Close the main window.
+ dt <a name="11" href="Menus.html#close">Command/W</a>
+ dd Close all unedited windows except this one.
+ dt Command/x
+ dd Cut (deleting) selection to clipboard, as usual.
+ dt <a name="5" href="Menus.html#20">Command/Z</a>
+ dd Unlink anything from the selected text.
+ dt <a name="14" href="Menus.html#23">Command/1</a>
+ dd Copy the style of the selection for later use
+ dt <a name="15" href="Menus.html#24">Command/2</a>
+ dd Apply the style picked up by command/1 to the selection.
+ dt <a name="16" href="Menus.html#back">Command/^</a>
+ dd BACK Move to previous document
+ dt <a name="18" href="Menus.html#Previous">Command / </a>
+ dd Move to previous document then select anchor BEFORE the one selected last time.
+ dt <a name="17" href="Menus.html#Next">Command/></a>
+ dd Move to previous docuement then select the anchor AFTER the one selected last time.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/CommandKeys.html">info.cern.ch/hypertext/WWW/NeXT/CommandKeys.html</a>
+ addClass copyNote

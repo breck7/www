@@ -1,0 +1,40 @@
+title Anchors -- /Architecture
+../site.scroll
+
+h1 Anchors
+
+p Anchors represent parts of graphic objects which may be the sources or destinations of links. Here follows a general description of thir implementation in the <a name="2" href="BrowserOverview.html">WWW architecure</a>. (See <a name="3" href="../Terms.html#anchor">definition</a>)
+
+p An anchor be the source of no, one, or many <a name="4" href="../Terms.html#link">links</a>. It has one "main" link for the (common) case in which it is the source for one link. (In the w3 software, only the main link is normally used - jan 92)
+
+p An anchor may be the destination of no, one, or many links. The anchor module stores all links known by the program, and so in fact manages a copy of a small part of the web.
+
+p There are two types of anchors: Parenet anchors and child anchors.
+
+h2 Parent anchors
+
+p These represent whole documents. Every <a name="1" href="BrowserOverview.html#14">graphic object</a> has an associated parent anchor. Associated with a parent anchor is data including:
+
+ul
+ li The title of the associated document, if known. This allows the document's title to be displayed in lists of previous nodes visited, etc., even when the document itself has been freed.
+ li A flag as to whether the document is an index.
+ li The address of the document. When a new anchor is created, the code ensures that if an anchor with that address already exists, that that anchor is returned instead, so no duplicates can exist.
+ li A list of children
+
+h2 Child anchors
+
+p These represent parts of documents. The graphic object stores the correlation between the id of the anchor and the actual space (time) shape which is referred to. Child anchors contain
+
+ul
+ li A pointer to the parent.
+
+dl
+ dt 
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Architecture/Anchors.html">info.cern.ch/hypertext/WWW/Architecture/Anchors.html</a>
+ addClass copyNote

@@ -1,0 +1,22 @@
+title (No title)
+../site.scroll
+
+h1 Gateway to XFIND
+
+ul
+ li Around 5000 existing documents, including newsletters, help pages from IBM, CERN and Cray, VM news articles, CERN yellow pages, CERN people (to come...).
+ li Server provides keyword search facility.
+ li Several different indexes.
+ li Data mainly in plain text, some SGML, Postscript, etc.
+ li (<a name="3" href="FIND&#95;1.html">objective) </a>
+
+p (<a name="4" href="https://info.cern.ch/hypertext/WWW/Talks/FIND&#95;2.html">achieved by</a>) (<a name="5" href="https://info.cern.ch/hypertext/WWW/Talks/FIND&#95;problems.html">problems</a>)
+
+ul
+ li <a name="3" href="FIND&#95;1.html"></a>
+
+html <address><a name="1" href="../People.html#BernersLee">TBL</a> , <a name="0" href="../People.html#Pollermann">BP</a> .</address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/FINDGateway.html">info.cern.ch/hypertext/WWW/Talks/FINDGateway.html</a>
+ addClass copyNote

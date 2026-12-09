@@ -1,0 +1,21 @@
+title ComputerSeminar -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 Line Mode Browser
+
+ul
+ li <a name="13" href="https://info.cern.ch/hypertext/WWW/Talks/Features&#95;of&#95;LM.html">Overview</a>
+ li <a name="14" href="https://info.cern.ch/hypertext/WWW/Talks/Operation&#95;of&#95;LM.html">Operation</a>
+ li <a name="20" href="https://info.cern.ch/hypertext/WWW/Talks/LM&#95;Architecture.ps">Architecture</a>
+ li Demonstration of program
+ li <a name="19" href="https://info.cern.ch/hypertext/WWW/Talks/LM&#95;Avaliability.html">Availability</a>
+ li <a name="16" href="https://info.cern.ch/hypertext/WWW/Talks/Future&#95;Improv&#95;LM.html">Future Improvements</a>
+
+html <address><a name="1" href="../People.html#Pellow">Nicola Pellow </a>CN<p><a name="22" href="ComputerSeminar.html">(seminar)</a></address>
+
+html
+ <pre></pre>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/Seminar_LM.html">info.cern.ch/hypertext/WWW/Talks/Seminar_LM.html</a>
+ addClass copyNote

@@ -1,0 +1,27 @@
+title Status -- FineWWW
+../site.scroll
+
+h1 Tom Fine's www browser
+
+p This is a tty-based WWW browers writen in perl.
+
+ul
+ li 
+
+dl
+ dt Author
+ dd Thomas A. Fine, Ohio State University. &lt;fine@cis.ohio-state.edu>
+ dt Status
+ dd Beta
+ dt Platforms
+ dd unix
+ dt Prerequisites
+ dd Written in perl language
+ dt More info
+ dd <a name="z1" href="Announcement&#95;00.html">Announcement</a>
+
+html <address></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FineWWW/Status.html">info.cern.ch/hypertext/WWW/FineWWW/Status.html</a>
+ addClass copyNote

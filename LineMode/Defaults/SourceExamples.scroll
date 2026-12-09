@@ -1,0 +1,41 @@
+title SourceExamples -- /Defaults
+../../site.scroll
+
+h1 Using the "SOURCE" prefix
+
+p Note: Version 1.3 and later. The SOURCE (S) prefix to a command within <a name="1" href="QuickGuide.html">www</a> qualifies the execution of that command. It make the command generate raw unformatted text instead of formatting it. Som examples of use are:
+
+h2 Printing Poscscript documents
+
+p Currently, a postscript document comes up on the screen in its postscript form. Printing the display from the screen, formatted, is not a good idea as the postscript is damages by being formatted. Use with PRInt to send the document to the printer directly:
+
+html
+ <pre>			SOURCE PRINT</pre>
+
+p You must have a postscript printer for this to work.
+
+h2 Looking at SGML source code
+
+p If you want to see the SGML source of a document, prefix the FIND or jump command with SOURCE.
+
+html
+ <pre>			SOURCE &gt; temp.html</pre>
+
+p saves the current document in a file temp.html.
+
+html
+ <pre>			SOURCE 1</pre>
+
+p Follows the first link from the current document, displaying the source of the destination document. Note that while the raw data is retrieved without interpretation, it is formatted for display on your terminal in this case.
+
+h2 What it won't do
+
+p SOURCE won't change the format of a document already loaded, so SOURCE by itself won't display the source of the current document.
+
+p SOURCE only works for documents from W3 servers and, to a certain extent, news articles. You can't get original source for for example file directories.
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/SourceExamples.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/SourceExamples.html</a>
+ addClass copyNote

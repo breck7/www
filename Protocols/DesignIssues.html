@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>(No title)</title>
+ <script>/* This HTML was generated from DesignIssues.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/DesignIssues.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="See also: a name=1 href=WhyHTTP.htmlWhy a new protocol?/a , a name=18 href=HTTP.htmlHT">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="(No title)">
+ <meta property="og:description" content="See also: a name=1 href=WhyHTTP.htmlWhy a new protocol?/a , a name=18 href=HTTP.htmlHT">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="DesignIssues.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >HyperText Transfer Protocol Design Issues</h1>
+<p id="particle9" class="scrollParagraph">See also: <a name="1" href="WhyHTTP.html">Why a new protocol?</a> , <a name="18" href="HTTP.html">HTTP as proposed</a>, the HTTP protocol as <a name="12" href="HTTP/AsImplemented.html">currently implemented</a> .</p>
+<p id="particle11" class="scrollParagraph">Here are some design decisions to be made for protocols fro information retrieval for hypertext.</p>
+<h2 id="particle13" >Underlying protocol</h2>
+<p id="particle15" class="scrollParagraph">There are various distinct possible bases for the protocol - we can choose</p>
+<ul id="particle17" ><li id="particle0" >Something based on, and looking like, an Internet protocol. This has the advantage of being well understood, of existing implementations being all over the place. It also leaves open the possibility of a universal FTP/HTTP or NNTP/HTTP server. This is the case for the current HTTP.</li>
+<li id="particle1" >Something based on an RPC standard. This has the advantage of making it easy to generate the code, that the parsing of the messages is done automatically, and that the transfer of binary data is efficient. It has the disadvantage that one needs the RPC code to be available on all platforms. One would have to chose one (or more) styles of RPC. Another disadvantage may be that existing RPC systems are not efficient at transferring large quantities of text over a stream protocol unless (like DD-OC-RPC) one has a let-out and can access the socket directly.</li>
+<li id="particle2" >Something based on the OSI stack, as is Z39.50. This would have to be run over TCP in the internet world.</li></ul>
+<p id="particle19" class="scrollParagraph">Current HTTP uses the first alternative, to make it simple to program, so that it will catch on: conversion to run over an OSI stack will be simple as the structure of the messages is well defined.</p>
+<h2 id="particle21" ><a name="13">Idempotent</a> ?</h2>
+<p id="particle23" class="scrollParagraph">Another choice is whether to make the protocol idempotent or not. That is, does the server need to keep any state informat about the client? (For example, the NFS protocol is idempotent, but the FTP and NNTP protocols are not.) In the case of FTP the state information consists of authorisation, which is not trvial to establish every time but could be, and current directory and transfer mode which are basically trivial. The propsed protocol IS idempotent.</p>
+<p id="particle25" class="scrollParagraph">This causes, in principle, a problem when trying to map a non-dempotent system (such as library search systems which stored "result sets" on behalf of the client) into the web. The problem is that to use them in an idempotent way requires the re-evaluation of the intermediate result sets at each query. This can be solved by the gateway intelligently caching result sets for a reasonable time.</p>
+<h2 id="particle27" >Request: Information transferred from client</h2>
+<p id="particle29" class="scrollParagraph">Parameters below, however represented on the network, are given in upper case, with parameter names in lower case. This set assumes a model of format negociation in which in which the client says what he can take, and the server decides what to give him. One imagines that each function would return a status, as well as information specified below.</p>
+<p id="particle31" class="scrollParagraph">When running over a byte stream protocol, SGML would be an encoding possibility (as well as ASN/1 etc).</p>
+<p id="particle33" class="scrollParagraph">Here are some possible commands and parameters:</p>
+<dl id="particle35" ><dt id="particle0" >GET <a name="9">document name</a></dt>
+<dd id="particle1" >Please transfer a named document back. Transfer the results back in a standard format or one which I have said I can accept. The reply includes the format. In practice, one may want to transfer the document over the same link (a la NNTP) or a different one (a la FTP). There are advantages in each technique. The use of the same link is standard, with moving to a different link by negociation (see<a name="6" href="#5"> PORT</a> ).</dd>
+<dt id="particle2" >SEARCH keywords</dt>
+<dd id="particle3" >Please search the given index document for all items with the given word combination, and transfer the results back as marked up hypertext. This could elaborate to an SQL query. There are many advantages in making the search criterion just a subset of the document name space.</dd>
+<dt id="particle4" >SINCE datetime</dt>
+<dd id="particle5" >For a search, refer to documents only dated on or after this date. Used typically for building a journal, or for incremental update of indexes and maps of the web.</dd>
+<dt id="particle6" >BEFORE datetime</dt>
+<dd id="particle7" >For a search, refer to documents before this dat only.</dd>
+<dt id="particle8" >ACCEPT format penalty</dt>
+<dd id="particle9" >I can accept the given formats . The <a name="3" href="Penalties.html">penalty</a> is a set of numbers giving an estimate of the data degradation and elapsed time penalty which would be suffered at the CLIENT end by data being received in this way. Gateways may add or modify these fields.</dd>
+<dt id="particle10" ><a name="5">PORT</a></dt>
+<dd id="particle11" >See the <a name="4" href="https://info.cern.ch/hypertext/WWW/Protocols/rfc959.txt">RFC959</a> PORT command. We could change the default so that if the port command is NOT specified, then data must be sent back down the same link. In an idempotent world, this information would be included in the <a name="10" href="#9">GET</a> command.</dd>
+<dt id="particle12" >HEAD doc</dt>
+<dd id="particle13" >Like GET, but get only header information. One would have to decide whether the header should be in SGML or in protocol format (e.g. RPC parameters or internet mail header format). The function of this would be to allow overviews and simple indexes to be built without having to retrieve the whole document. See the <a name="8" href="RelevantProtocols.html">RFC977</a> HEAD command. The process of generation of the header of a document from the source (if that is how it is derived) is subject to the same possibilties (caching, etc) as a format convertion from the source.</dd>
+<dt id="particle14" >USER id</dt>
+<dd id="particle15" >The user name for logging purposes, preferably a mail address. Not for authentication unless no other authentication is given.</dd>
+<dt id="particle16" >AUTHORITY authentication</dt>
+<dd id="particle17" >A string to be passed across transparently. The protocol is open to the authentication system used.</dd>
+<dt id="particle18" >HOST</dt>
+<dd id="particle19" >The calling host name - useful when the calling host is not properly registered with a name server.</dd>
+<dt id="particle20" >Client Software</dt>
+<dd id="particle21" >For interest only, the application name and version number of the client software. These values should be preserved by gateways.</dd></dl>
+<h2 id="particle37" >Response</h2>
+<p id="particle39" class="scrollParagraph">Suppose the response is an SGML document, with the document type a function of the status. (<a name="16" href="HTTP/Ex1.html"> Example</a> )</p>
+<dl id="particle41" ><dt id="particle0" >Status</dt>
+<dd id="particle1" >A status is required in machine-readable format. See the 3-figure status codes of FTP for example. Bad status codes should be accompanied by an explantory document, possible conianing links to futher information. A possibility would be to make an error response a special SGML document type. Some special status codes are mentioned <a name="15" href="#14">below</a> .</dd>
+<dt id="particle2" >Format</dt>
+<dd id="particle3" >The format selected by the server</dd>
+<dt id="particle4" >Document</dt>
+<dd id="particle5" >The document in that format</dd></dl>
+<h2 id="particle43" ><a name="14">Status codes</a></h2>
+<dl id="particle45" ><dt id="particle0" >Success</dt>
+<dd id="particle1" >Accompanied by format and document.</dd>
+<dt id="particle2" >Forward</dt>
+<dd id="particle3" >Accompanied by new address. The server indicates a new address to be used by the client for finding the document. the document may have moved, or the server may be a name server.</dd>
+<dt id="particle4" >Need Authorisation</dt>
+<dd id="particle5" >The authorisation is not sufficient. Accompanied by the address prefix for which authorisation is required. The browser should obtain authoisation, and use it every time a request is made for a document name matching that prefix.</dd>
+<dt id="particle6" >Refused</dt>
+<dd id="particle7" >Access has been refused. Sending (more) authorization won't help.</dd>
+<dt id="particle8" >Bad document name</dt>
+<dd id="particle9" >The document name did not refer to a valid document.</dd>
+<dt id="particle10" >Server failure</dt>
+<dd id="particle11" >Not the client's fault. Accompanied by a natural language explanation.</dd>
+<dt id="particle12" >Not available now</dt>
+<dd id="particle13" >Temporary problem - trying at a later time might help. This does not i,ply anything about the document name and authorisation being valid. Accompaned by a natural language explaination.</dd>
+<dt id="particle14" >Search fail</dt>
+<dd id="particle15" >Accompanied by a HTML hit-list without any hits, but possibly containing a natural explanation.</dd></dl>
+<p id="particle47" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle52" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/DesignIssues.html">info.cern.ch/hypertext/WWW/Protocols/DesignIssues.html</a></p>
+</body>
+</html>

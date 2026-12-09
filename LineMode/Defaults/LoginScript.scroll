@@ -1,0 +1,12 @@
+title LoginScript -- /Defaults
+../../site.scroll
+
+h1 Your login script
+
+p Under unix, when you start your shell, a login script is executed. Use the manual page for your shell to find out more about this. If you are using csh, then files .login and .cshrc in your home directory are both executed.
+
+p [Remember that ls -a displays also filenames which start with a dot, whereas ls normally hides them...]
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/LoginScript.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/LoginScript.html</a>
+ addClass copyNote

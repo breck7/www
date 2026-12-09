@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Change history for NextStep WorldWideWeb</title>
+ <script>/* This HTML was generated from Features.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Features.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The following are features added to the a name=0 href=../WorldWideWeb.htmlWWW app on the NeXT">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Change history for NextStep WorldWideWeb">
+ <meta property="og:description" content="The following are features added to the a name=0 href=../WorldWideWeb.htmlWWW app on the NeXT">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Features.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Features and Bug Fixes</h1>
+<p id="particle9" class="scrollParagraph">The following are features added to the <a name="0" href="../WorldWideWeb.html">WWW app on the NeXT</a> with time, in reverse chronological order. See also the outstanding <a name="1" href="Bugs.html">bug list</a> . Credits in brackets are to those who mailed me with the bug reports, to whom thanks.</p>
+<h2 id="particle11" >not yet released: 0.14</h2>
+<p id="particle13" class="scrollParagraph">A minor bug fix release.</p>
+<ul id="particle15" ><li id="particle0" >Cmd/N nodes get neater default heading (no slash)</li>
+<li id="particle1" >SGML generated is better: quotes around href,no more numeric ids, header and body tags, NEXTID has N attribute, trivial entities for &lt; and > and &amp; . PRE supported. (Dan Connolly)</li>
+<li id="particle2" >You can edit the title of a document (at last!).</li>
+<li id="particle3" >The Cmd/O panel is merged with the document inspector (Cmd/3). You can link to something by name without loading it.</li>
+<li id="particle4" >You can inspect links.</li>
+<li id="particle5" >Extra blank lines in HTML free-format text are ignored.</li>
+<li id="particle6" >The default port number for HTTP is 80.</li></ul>
+<h2 id="particle17" >1991: version 0.13</h2>
+<ul id="particle19" ><li id="particle0" >The Search panel appears automatically when an index is the main window and disappears otherwise. The panel appears in the top right hand corner to be out of the way of document windows. The Cmd-F key and menu item are unnecessary.</li>
+<li id="particle1" >The "Open from hypertext reference" text is automatically loaded with the address of the main window as a default. This can be picked up and pasted into mail, etc.</li>
+<li id="particle2" >Bug fix: Plain text windows don't get distortions in the vertical positioning of scan lines when you scroll them any more.</li>
+<li id="particle3" ><a name="9">Bug fix</a> : Inability to access cs.orst.edu. WWW used the FTP "PASV" command when picking up remote files - some servers (eg cs.orst.edu) don't support this. Now it doesn't - it uses "PORT" instead, which is mandatory for servers. (Ira Fuchs)</li>
+<li id="particle4" >Bug fix: Failed attempts to load remote files now only produce one Alert panel instead of two one after the other. (Ira H Fuchs)</li>
+<li id="particle5" >Bug fix: Loading a newsgroup with no articles in crashed the application. Now it doesn't. Also, title bar "Connecting..." no longer left up once the connection has succeeded. (Ira H. Fuchs )</li>
+<li id="particle6" >Info->Panel is now not editable. (Michael D Mellinger )</li></ul>
+<h2 id="particle21" >19 Aug 91 version 0.12</h2>
+<ul id="particle23" ><li id="particle0" >Bug fix: .rtf files were loaded as plain text. ( <a href="mailto:burchard@horizon.math.utah.edu">burchard@horizon.math.utah.edu</a> (Paul Burchard) )</li>
+<li id="particle1" >Default.html file shipped with the .app now has absolute references, and so will work on a remote site. (many people!)</li></ul>
+<h2 id="particle25" >15 Mar 91 version 0.11</h2>
+<ul id="particle27" ><li id="particle0" >Feature: If a file is not available locally, or mounted under /Net/hostname/..., the WWW will attempt to pick it up by anonymous FTP giving user@host as password. (Currently the user name given is always "user"!)</li>
+<li id="particle1" >Bug fix: If one didn't have a personal home file, two error messages would be given on startup. Now the system default is loaded without complaint. (Bug introduced at <a name="8" href="#7">version 0.9</a> )</li></ul>
+<h2 id="particle29" >4 April 91 version 0.10</h2>
+<ul id="particle31" ><li id="particle0" >Bug fix: A dummy window created when following a link to a different application would cause crashes if it was resized, or if the link was followed a second time..</li></ul>
+<h2 id="particle33" >3 April 91 version 0.9</h2>
+<ul id="particle35" ><li id="particle0" >Bug fix: Closing a window which has been edited now prompts for a save as it should. <a name="7">Alert panels</a> have been introduced for some file system, communication and server errors.</li>
+<li id="particle1" >Bug fix: One can now edit files to which one has group access.</li></ul>
+<h2 id="particle37" >26 March 91 version 0.8</h2>
+<ul id="particle39" ><li id="particle0" >Changed anchor highlighting from dark grey to underline, now underline is available. (I may make underline or colour a user preference or style later.)</li>
+<li id="particle1" >Modified paragraph spacing so that dummy spaces are not introduced between two paragraphs neither or which are "Normal" style. Also, now, the space allowed is the larger of the "space before" the next paragraph and the "space after" the preceding paragraph, rather than the sum. Text is generally more compact.</li>
+<li id="particle2" >Bug fix: A few memory leaks removed with the aid of the excellent MallocDebug utility.</li>
+<li id="particle3" >Feature: When a new file is made, it is given a default title generated from the filename, irrespective of the title of the template.</li>
+<li id="particle4" >Fixed version 2 bug: The last run of a bit of text would have its formating information overwritten by the previous run's format. Bug was in v2 [Text rebewRuns:text:frame:tag] not called any more.</li>
+<li id="particle5" >Fixed version 2 bug: Typing within anchor would produce non-anchor text, breaking the paragraph up when the docuement was saved and reloaded. (Not 100% tested)</li>
+<li id="particle6" >Version 2 enhancements came for free: Spell checking, "Windows" menu, "Services" menu. "File" (was "Window") menu is now renamed "Document". Also, random crashes seem to have disappeared since V2 (touch wood).</li>
+<li id="particle7" >Bug fix: Newly created windows can be edited the moment you have given a filename for them to be stored in: the bug which made them uneditable has been removed.</li>
+<li id="particle8" >Bug fix: No longer crshes when paragraph formatting a selection including the last character.</li>
+<li id="particle9" >Bug fix: The restyling of text can only occur if document is editable. It sets the document "edited".</li></ul>
+<h2 id="particle41" >19 March 91 Version 0.7</h2>
+<ul id="particle43" ><li id="particle0" >The annoying vertical fidgeting on loading a new window has been removed.</li>
+<li id="particle1" >"<a name="2" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/NeXT/Menus.html#27"> Print</a> " and "<a name="3" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/NeXT/Menus.html#29"> Page layout</a> " menu items have been added. Page layout maintains the "PageType" default in the NXDefaults database, so it is persisent between invokations.</li>
+<li id="particle2" >"<a name="4" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/NeXT/Menus.html#39"> Help</a> " and "<a name="5" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/NeXT/Menus.html#47"> Open master template</a> " menu items added.</li>
+<li id="particle3" >"Window" menu renamed "File" to match v2.0 standards.</li>
+<li id="particle4" >"<a name="6" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/NeXT/Menus.html#46"> Link to File</a> " menu item allows direct link to files of this or any other application. (Not directories).</li>
+<li id="particle5" >Opening remote mounted hypertext files from the workspace now gives them the correct hypertext address, so that links made to them will be correct.</li></ul>
+<h2 id="particle45" >1 Feb 91 Version 0.5</h2>
+<ul id="particle47" ><li id="particle0" >"New file" and "Link to New" and "Unlink" implemented.</li>
+<li id="particle1" >"Address" style implemented in HTML "ADDRESS" tags.</li>
+<li id="particle2" >Bug fix: Long relative pathnames now treated properly.</li></ul>
+<h2 id="particle49" >30 Jan 91 Version 0.4</h2>
+<ul id="particle51" ><li id="particle0" >Save and open panels have reasonable suggested filenames, and correct directories.</li>
+<li id="particle1" >If one creats an anchor the node becomes "edited". One cannot create anchors in unwritable nodes.</li>
+<li id="particle2" >The "editable" status of a file is deduced from its protection, uid, etc.</li>
+<li id="particle3" >The translation between local filenames of remote files and backnow works properly.</li>
+<li id="particle4" >Save in RTF or plaintext format now supported.</li>
+<li id="particle5" >Bug fix: No longer crashes on Cmd/W.</li></ul>
+<hr>
+<p id="particle54" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/Features.html">info.cern.ch/hypertext/WWW/NeXT/Implementation/Features.html</a></p>
+</body>
+</html>

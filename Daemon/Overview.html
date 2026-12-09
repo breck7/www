@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Overview -- /Daemon</title>
+ <script>/* This HTML was generated from Overview.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Overview.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="A a name=23 href=../index.htmlW3/a server, like the ftp a name=19 href=../Terms.html#dae">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Overview -- /Daemon">
+ <meta property="og:description" content="A a name=23 href=../index.htmlW3/a server, like the ftp a name=19 href=../Terms.html#dae">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Overview.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >W3 Server Software</h1>
+<p id="particle9" class="scrollParagraph">A <a name="23" href="../index.html">W3</a> server, like the ftp <a name="19" href="../Terms.html#daemon">daemon</a> , is a program which responds to an incoming tcp connection and provides a service to the caller.There are many varieties of W3 server software to serve different forms of data.</p>
+<h2 id="particle11" >The basic daemon</h2>
+<p id="particle13" class="scrollParagraph">The basic W3 daemon program serves files already in hypertext or plain text. This daemon then is used as a basis for many other types of server and gateway. Documentation includes:</p>
+<ul id="particle15" ><li id="particle0" ><a name="1" href="User/Guide.html">User guide</a> .</li>
+<li id="particle1" ><a name="18" href="Basic.html">Internals</a> -- a description of the code.</li></ul>
+<p id="particle17" class="scrollParagraph">Much of the above may also apply in whole or part to other servers mentioned below. Whatever server you are running, you will probably be interested in:</p>
+<ul id="particle19" ><li id="particle0" ><a name="21" href="../Tools/Overview.html">Tools for information providers</a></li></ul>
+<h2 id="particle21" >Making a new server</h2>
+<p id="particle23" class="scrollParagraph">This daemon is often used as a basis for a more specific server for a given application. A server which allows a world of data to be seen as part of the W3 universe is known as a gateway. (Most servers could therefore be regarded as gateways, but the term implies some conversion or mapping between dissimilar worlds) . For short tutorials with examples, see:</p>
+<ul id="particle25" ><li id="particle0" ><a name="15" href="JanetAndJohn.html">Writing a server in C</a></li>
+<li id="particle1" ><a name="22" href="../Provider/ShellScript.html">Writing a server as a script</a></li></ul>
+<p id="particle27" class="scrollParagraph">It is a good idea to pick the basic daemon or one of the servers below as a starting point when making a new server.</p>
+<h2 id="particle29" ><a name="20">Other servers and Gateways</a></h2>
+<p id="particle31" class="scrollParagraph">These are servers which provide data extracted from other systems. they are built using code from the basic daemon, or scripts.</p>
+<dl id="particle33" ><dt id="particle0" ><a name="9" href="../FIND/Overview.html">FIND gateway</a></dt>
+<dd id="particle1" >for CERN/VM XFIND which calls a REXX exec to get the information from the XFIND system running on the CERNVM mainframe.</dd>
+<dt id="particle2" ><a name="14" href="../VMSHelp/Overview.html">VMS Help gateway</a></dt>
+<dd id="particle3" >This allows any VMS help files to be made available to WWW clients. Runs on VAX/VMS.</dd>
+<dt id="particle4" ><a name="12" href="WAISGate.html">WAISGate</a></dt>
+<dd id="particle5" >A gateway to information available using the W.A.I.S. protocol.</dd>
+<dt id="particle6" ><a name="DCL" href="DCLServer.html">DCLServer</a></dt>
+<dd id="particle7" >A server for VMS systems which allows you to write a gateway to your own favorite information system using DCL.</dd>
+<dt id="particle8" ><a name="16" href="System33/Gateway.html">System33</a></dt>
+<dd id="particle9" >A (big) csh script server providing data including Xerox System33 documents, man pages in plain text, phone numbers, etc. etc...!</dd>
+<dt id="particle10" ><a name="17" href="Oracle/Overview.html">Oracle</a></dt>
+<dd id="particle11" >A generic server to oracle. Could be used as a basis for gateways to specific Oracle databases.</dd>
+<dt id="particle12" ><a name="24" href="Geography/Overview.html">Geography</a></dt>
+<dd id="particle13" >Gateway to the</dd></dl>
+<p id="particle35" class="scrollParagraph">Geography server at U Michigan</p>
+<dl id="particle37" ><dt id="particle0" ></dt></dl>
+<address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle42" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/Overview.html">info.cern.ch/hypertext/WWW/Daemon/Overview.html</a></p>
+</body>
+</html>

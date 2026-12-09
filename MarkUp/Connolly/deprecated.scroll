@@ -1,0 +1,18 @@
+title HTML Guide: Obscure Usage
+../../site.scroll
+
+h1 Deprecated Usage
+
+p These SGML constructs are too messy to support even in the sample implementation. But they are implemented by, for example, the SGMLs parser by James Clark. It is in direct conflict with the SGML standard not to support these, but tough cookies.
+
+p newline foo. marked sections ignore: ]]>
+
+p marked sections cdata: ]]>
+
+dl
+ dd untermiated end tag
+ dd The start tag for this DL element is not terminated. By virtue of SHORTTAG YES in the SGML declaration, this is legal.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/deprecated.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/deprecated.html</a>
+ addClass copyNote

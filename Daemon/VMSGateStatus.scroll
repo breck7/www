@@ -1,0 +1,19 @@
+title WWW Project Status
+../site.scroll
+
+dl
+ dt 
+
+h1 VMS/Help gateway
+
+p A daemon program which allows VMS users to share information they have which is in help libraries.
+
+dl
+ dt Author:
+ dd <a name="26" href="../People.html#Groff"> JF</a>
+ dt More information:
+ dd <a name="28" href="../VMSHelp/Overview.html"> Overview</a> , <a name="29" href="../VMSHelp/Bugs.html">Bug list</a> , <a name="30" href="../VMSHelp/Features.html">Feature list</a> .
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/VMSGateStatus.html">info.cern.ch/hypertext/WWW/Daemon/VMSGateStatus.html</a>
+ addClass copyNote

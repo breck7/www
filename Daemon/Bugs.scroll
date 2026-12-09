@@ -1,0 +1,20 @@
+title Bugs -- /Daemon
+../site.scroll
+
+h1 Bugs and Improvements needed
+
+p Improvements to be made in the HTTP <a name="2" href="Overview.html">daemon</a> program are as follows. (Se also <a name="1" href="Features.html">Features</a> )
+
+ul
+ li The trace options are needed
+ li Call shell scripts to perform searches on directory trees or documents.
+ li Browse directories.
+ li The HTRetrieve() routine ought to be able to pick up the user node and userid, etc...
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/Bugs.html">info.cern.ch/hypertext/WWW/Daemon/Bugs.html</a>
+ addClass copyNote

@@ -1,0 +1,18 @@
+title World Wide Web
+../site.scroll
+
+h1 Line Mode Browser
+
+p One of several browsers of the <a name="0" href="../index.html">WWW project</a> . The LineMode Browser is suitable for use on dumb terminals, requiring no control sequences except for carriage return and line feed. It is also of course useable from terminal emulators in workstation windows. It can also be used as a text formatter, as part of a mail server, and as a general information retrieval tool. See :
+
+ul
+ li <a name="4" href="Defaults/QuickGuide.html">A quick user quide</a> which gets delivered with the product, and points to (also: the <a name="7" href="More.html">More</a> page)
+ li <a name="9" href="Status.html">Status</a>
+ li <a name="1" href="DocIdeas.html">Documentation guidelines</a>
+ li <a name="3" href="Defaults/Bugs.html">A list of bugs, and improvements needed</a>
+ li <a name="8" href="Internals.html">Internals</a>
+ li <a name="6" href="Defaults/Features.html">Features introduced</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Browser.html">info.cern.ch/hypertext/WWW/LineMode/Browser.html</a>
+ addClass copyNote

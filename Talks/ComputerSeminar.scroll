@@ -1,0 +1,20 @@
+title ComputerSeminar -- /Talk&#95;Feb-91
+../site.scroll
+
+h1 World Wide Web Seminar
+
+p Three parts:
+
+ul
+ li <a name="8" href="Introduction.html">Hypertext - an introduction</a> (<a name="5" href="#3"> RC</a> )
+ li <a name="9" href="Technical.html">WorldWideWeb: Some technical details</a> (<a name="6" href="#4"> TBL</a> )
+ li <a name="2" href="Seminar&#95;LM.html">Line Mode Browser - demonstration</a> (<a name="7" href="#1"> NP</a> )
+ li <a name="10" href="C5&#95;conclusion.html">Conclusion</a>
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="4" href="../People.html#BernersLee">Tim Berners-Lee</a> / CN, <a name="3" href="../People.html#Cailliau">Robert Cailliau</a> /ECP, <a name="1" href="../People.html#Pellow">Nicola Pellow /</a>CN</address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/ComputerSeminar.html">info.cern.ch/hypertext/WWW/Talks/ComputerSeminar.html</a>
+ addClass copyNote

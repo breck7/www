@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>WorldWideWeb source files</title>
+ <script>/* This HTML was generated from SourceFiles.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/SourceFiles.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The files mentioned below are those which form part of thea name=0 href=../../index.html WWW p">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="WorldWideWeb source files">
+ <meta property="og:description" content="The files mentioned below are those which form part of thea name=0 href=../../index.html WWW p">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="SourceFiles.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Source Files</h1>
+<p id="particle9" class="scrollParagraph">The files mentioned below are those which form part of the<a name="0" href="../../index.html"> WWW project.</a> These are divided into common files, and files for each machine. See also:</p>
+<ul id="particle11" ><li id="particle0" >Module dependency <a name="17" href="https://info.cern.ch/hypertext/WWW/Implementation/Browser.draw">diagram</a> (future)</li></ul>
+<h2 id="particle13" ><a name="common">Common files</a></h2>
+<p id="particle15" class="scrollParagraph">These files contain machine-independent draft ANSI-C code, or conditional compilation instructions to select small pieces of code for special environments. The .h files should be included (or imported) by each file using the routines in the corresponding .c file.</p>
+<dl id="particle17" ><dt id="particle0" ><a name="1" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/Implementation/HTAccess.c">HTAccess.c</a> , <a name="2" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/HTAccess.h">.h</a></dt>
+<dd id="particle1" >This module provides access to a hypertext node, whatever its source. It provides a device descriptor which can then be used to read the contents of the node.</dd>
+<dt id="particle2" ><a name="3" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/HTParse.c">HTParse.c</a> , <a name="4" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/HTParse.h">.h</a></dt>
+<dd id="particle3" >Contains routines for parsing, stripping, and simplifying hypertext addresses. (See also: <a name="5" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/Addressing/Addressing.html"> Hypertext Addressing</a> ).</dd>
+<dt id="particle4" ><a name="6" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/HTTP.c">HTTP.c</a> , <a name="7" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/HTTP.h">.h</a></dt>
+<dd id="particle5" >Client access code for HyperText Transfer protocol. (See also: <a name="8" href="https://info.cern.ch/hypertext/WWW/hypertext/WWW/Protocols/HTTP.html">HTTP protocol</a> ).</dd>
+<dt id="particle6" ><a name="12" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/tcp.h">tcp.h</a></dt>
+<dd id="particle7" >A bunch of machine-dependent #include statements and macros for TCP socket code on any system we can compile on.</dd>
+<dt id="particle8" ><a name="9" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/utilities.h">utilities.h</a></dt>
+<dd id="particle9" >Macros of general use throughout the project.</dd>
+<dt id="particle10" ><a name="11" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/WWW.h">WWW.h</a></dt>
+<dd id="particle11" >WWW-specific definitions</dd></dl>
+<h2 id="particle19" >Line Mode Browser</h2>
+<dl id="particle21" ><dt id="particle0" ><a href="http://www.c" target="_blank">www.c</a></dt>
+<dd id="particle1" >The main program for the line mode browser on any machine.</dd></dl>
+<h2 id="particle23" ><a name="next">On the NeXT machine</a></h2>
+<p id="particle25" class="scrollParagraph">For the NeXT, the project is managed by the Interface Builder. The source files are listed, and the Makefile generated from, the interface builder project file:</p>
+<dl id="particle27" ><dt id="particle0" ><a name="10" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/WorldWideWeb.nib">WorldWideWeb.nib</a></dt>
+<dd id="particle1" >Click on this file to launch the interface builder, if you are running on a NeXT with the directory mounted as a file system.</dd></dl>
+<p id="particle29" class="scrollParagraph">The following are currently NeXT-specific but could be made common:</p>
+<dl id="particle31" ><dt id="particle0" ><a name="18" href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/ParseHTML.h">ParseHTML.h</a></dt>
+<dd id="particle1" >An HTML parser and outputter.</dd>
+<dt id="particle2" >HTStyle.m, .h</dt>
+<dd id="particle3" >Styles: Loading, saving, creating, searching for named.</dd></dl>
+<p id="particle33" class="scrollParagraph">The class files which follow are all accessible through the interface builder file. In brackets is the superclass of which each is a subclass.</p>
+<dl id="particle35" ><dt id="particle0" >Anchor.m, .h</dt>
+<dd id="particle1" >A management of anchors (Object)</dd>
+<dt id="particle2" >FileAccess.m ,h</dt>
+<dd id="particle3" >Local and remote NFS mounted file handler <a name="15" href="#13">(HyperAccess)</a></dd>
+<dt id="particle4" >Hypermanager.m, .h</dt>
+<dd id="particle5" >Protocol maanager, Application delegate. <a name="16" href="#13">(HyperAccess)</a></dd>
+<dt id="particle6" >HyperText.m, .h</dt>
+<dd id="particle7" >Subclass of Text, with anchors and window management. (Text)</dd>
+<dt id="particle8" ><a name="13">HyperAccess.m</a> , .h</dt>
+<dd id="particle9" >Dummy superclass of access object. (Object)</dd>
+<dt id="particle10" >NewsAccess.m, .h</dt>
+<dd id="particle11" >NNTP protocol handler (Object)</dd>
+<dt id="particle12" >StyleToy.m, .h</dt>
+<dd id="particle13" >Style manipulation. (Object)</dd>
+<dt id="particle14" >TcpAccess.m, h</dt>
+<dd id="particle15" >Protocol handler for HTTP <a name="14" href="#13">(HyperAccess)</a></dd>
+<dt id="particle16" >TextToy.m, .h</dt>
+<dd id="particle17" >Text manipulation menu items. (Object)</dd></dl>
+<p id="particle37" class="scrollParagraph">The files which follow are generated by the interface builder.</p>
+<dl id="particle39" ><dt id="particle0" >WorldWideWeb&#95;main.m</dt>
+<dd id="particle1" >The main program.</dd></dl>
+<hr>
+<p id="particle42" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/Implementation/SourceFiles.html">info.cern.ch/hypertext/WWW/NeXT/Implementation/SourceFiles.html</a></p>
+</body>
+</html>

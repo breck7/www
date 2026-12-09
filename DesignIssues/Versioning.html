@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HyperText Design Issues: Versioning</title>
+ <script>/* This HTML was generated from Versioning.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Versioning.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Definition: The storage and management of previous copies of a piece of information, for security, d">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HyperText Design Issues: Versioning">
+ <meta property="og:description" content="Definition: The storage and management of previous copies of a piece of information, for security, d">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Versioning.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Versioning</h1>
+<p id="particle9" class="scrollParagraph">Definition: The storage and management of previous copies of a piece of information, for security, diagnostics, and interest.</p>
+<p id="particle11" class="scrollParagraph">Do you want version control?</p>
+<p id="particle13" class="scrollParagraph">Can you reference a version only?</p>
+<p id="particle15" class="scrollParagraph">If you refer to a particular place in a node, how does one follow it in a new version, if that place ceases to exist?</p>
+<p id="particle17" class="scrollParagraph">(ªPeter Aiken is the expert in this areaº - Tim Oren, Apple)</p>
+<p id="particle19" class="scrollParagraph">Yes, at CERN we will want versioning. Very often one wants to correct a news item, even one of limited life, without reissuing it. This is a problem with VAX/NOTES for example. I would suggest that the text for the current version is stored, and separately those modifications necessary to backtrack to previous versions. I would expect previous versions to be regenerated only on the fly, as needed. (Apparaently SCCS stores the original file and the differences. This system does allow you to ditsribute the differences when updating copies.)</p>
+<p id="particle21" class="scrollParagraph">If full differences (deltas) are kept, the first version is just the first delta from a null document. The latest version is not available without regenerating it from all the deltas. For speed, it is obviously useful to <a name="3">keep a copy</a> of the latest version (see <a name="2" href="Caching.html">caching</a> ).</p>
+<p id="particle23" class="scrollParagraph">Versioning is necessary for accountability (--David Durand, <a href="mailto:dgd@cs.bu.edu">dgd@cs.bu.edu</a>). If an author is to be accountable for information published, it should be possible to demonstrate later what he wrote, even if he has later changed it.</p>
+<p id="particle25" class="scrollParagraph">A WWW server may provide versioning, by allowing links between a document version and its previou and succesive versions. This would be a good use of <a name="1" href="LinkTypes.html#1">link typing</a> .</p>
+<p id="particle27" class="scrollParagraph">Keeping track of versions allows one solution to the <a name="4" href="Annotation.html">annotation problem</a>.</p>
+<hr>
+<p id="particle30" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Versioning.html">info.cern.ch/hypertext/WWW/DesignIssues/Versioning.html</a></p>
+</body>
+</html>

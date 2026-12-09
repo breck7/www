@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>The HTTP Protocol As Implemented In W3</title>
+ <script>/* This HTML was generated from AsImplemented.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/AsImplemented.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="This document defines the Hypertext Transfer protocol (HTTP) as currently implemented by the a name">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="The HTTP Protocol As Implemented In W3">
+ <meta property="og:description" content="This document defines the Hypertext Transfer protocol (HTTP) as currently implemented by the a name">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="AsImplemented.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >HTTP as implemented in WWW</h1>
+<p id="particle9" class="scrollParagraph">This document defines the Hypertext Transfer protocol (HTTP) as currently implemented by the <a name="15" href="../../index.html">WorldWideWeb</a> initaitive software. This is a subset of the <a name="1" href="../HTTP.html">proposed</a> full HTTP protocol. No client profile information is transferred with the query. Future HTTP protocols will be back-compatible with this protocol.</p>
+<p id="particle11" class="scrollParagraph">The definition of this protocol is in the public domain (see <a name="16" href="../../Policy.html">policy</a> ).</p>
+<p id="particle13" class="scrollParagraph">The protocol uses the normal internet-style telnet protocol style on a TCP-IP link. The following describes how a client acquires a (hypertext) document from an HTTP server, given an HTTP document <a name="6" href="../../Addressing/HTTPAddressing.html">address</a> .</p>
+<h2 id="particle15" >Connection</h2>
+<p id="particle17" class="scrollParagraph">The client makes a TCP-IP connection to the host using the <a name="7" href="../../Addressing/BNF.html#5">domain name</a> or <a name="8" href="../../Addressing/BNF.html#45">IP number</a> , and the <a name="9" href="../../Addressing/BNF.html#7">port number</a> given in the address.</p>
+<p id="particle19" class="scrollParagraph">If the port number is not specified, 80 is always assumed for HTTP.</p>
+<p id="particle21" class="scrollParagraph">The server accepts the connection.</p>
+<p id="particle23" class="scrollParagraph">Note: HTTP currently runs over TCP, but could run over any connection-oriented service. The interpretation of the protocol below in the case of a sequenced packet service (such as DECnet(TM) or ISO TP4) is that that the request should be one TPDU, but the response may be many.</p>
+<h2 id="particle25" >Request</h2>
+<p id="particle27" class="scrollParagraph">The client sends a document request consisting of a line of ASCII characters terminated by a CR LF (carriage return, line feed) pair. A well-behaved server will not require the carriage return character.</p>
+<p id="particle29" class="scrollParagraph">This request consists of the word "GET", a space, the <a name="10" href="../../Addressing/BNF.html#1">document address</a> , omitting the "http:, host and port parts when they are the coordinates just used to make the connection. (If a gateway is being used, then a full document address may be given specifying a different naming scheme).</p>
+<p id="particle31" class="scrollParagraph">The search functionality of the protocol lies in the ability of the addressing syntax to describe a <a name="14" href="../../Addressing/Search.html">search on a named index</a> .</p>
+<p id="particle33" class="scrollParagraph">A search should only be requested by a client when the index document itself has been descibed as an index using the <a name="12" href="../../MarkUp/Tags.html#18">ISINDEX tag</a> .</p>
+<h2 id="particle35" >Response</h2>
+<p id="particle37" class="scrollParagraph">The response to a simple GET request is a message in hypertext mark-up language (<a name="11" href="../../MarkUp/MarkUp.html"> HTML</a> ). This is a byte stream of ASCII characters.</p>
+<p id="particle39" class="scrollParagraph">Lines shall be delimited by an optional carriage return followed by a mandatory line feed chararcter. The client should not assume that the carriage return will be present. Lines may be of any length. Well-behaved servers should retrict line length to 80 characters excluding the CR LF pair.</p>
+<p id="particle41" class="scrollParagraph">The format of the message is HTML - that is, a trimmed SGML document. Note that this format allows for menus and hit lists to be returned as hypertext. It also allows for plain ASCII text to be returned following the <a name="13" href="../../MarkUp/Tags.html#7">PLAINTEXT tag</a> .</p>
+<p id="particle43" class="scrollParagraph">The message is terminated by the closing of the connection by the server.</p>
+<p id="particle45" class="scrollParagraph">Well-behaved clients will read the entire document as fast as possible. The client shall not wait for user action (output paging for example) before reading the whole of the document. The server may impose a timeout of the order of 15 seconds on inactivity.</p>
+<p id="particle47" class="scrollParagraph">Error responses are supplied in human readable text in HTML syntax. There is no way to distinguish an error response from a satisfactory response except for the content of the text.</p>
+<h2 id="particle49" >Disconnection</h2>
+<p id="particle51" class="scrollParagraph">The TCP-IP connection is broken by the server when the whole document has been transferred.</p>
+<p id="particle53" class="scrollParagraph">The client may abort the transfer by breaking the connection before this, in which case the server shall not record any error condition.</p>
+<p id="particle55" class="scrollParagraph">Requests are <a name="2" href="../HTTP.html#13">idempotent</a> . The server need not store any information about the request after disconnection.</p>
+<p id="particle57" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle62" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Protocols/HTTP/AsImplemented.html">info.cern.ch/hypertext/WWW/Protocols/HTTP/AsImplemented.html</a></p>
+</body>
+</html>

@@ -1,0 +1,20 @@
+title Groff -- /People
+../site.scroll
+
+h1 Jean-Francois Groff
+
+p A <a name="1" href="../People.html#Groff">W3 person</a>. Coordonates at NeXT:
+
+dl
+ dt Email
+ dd jfg@NeXT.com
+ dt Phone
+ dd +41(22) 735 9604
+ dt Fax
+ dd +41(22) 735 9880
+
+html <address></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/People/Groff.html">info.cern.ch/hypertext/WWW/People/Groff.html</a>
+ addClass copyNote

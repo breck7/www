@@ -1,0 +1,36 @@
+title Caching -- /DesignIssues
+../site.scroll
+
+h1 Document caching
+
+p Three operations in the retrieval of a document may take significant time:
+
+ul
+ li <a name="3" href="Formats.html#4">Format conversion</a> by the server, including <a name="5" href="Versioning.html#3">version regeneration</a>
+ li Data transmission across the network
+ li Format conversion by the browser
+
+p At each stage, the server (in the first case) or browser (in the other cases) may decide to keep a temporary copy of the result. This copy should ideally be common to many browsers.
+
+p Automatic caching relieves the user of having to explicitly save things which may be referred to again. It also relieves the system of keeping multiple copies (one for each user who has read the document). It allows local disk space to used optimally. Cache management takes into account such factors as
+
+ul
+ li <a name="2" href="#1">expiry date</a>
+ li file size
+ li time taken to get the file
+ li frequency of access
+ li time since access
+
+h2 <a name="1">Expiry date</a>
+
+p As a guide to help a cache program optimise the data it caches, it is useful if a document is transmitted with an estimate by the server of the lengt of time the data may be kept for. This allows fast changing documents to be flushed from the system, preventing readers from being mislead. (I would not propose any notification of document changes to be distributed to cache managers automatically). For example, an RFC may be cached for years, while the state of the alarm system may be marked as valid for only one minute.
+
+p Window-oriented browsers effectively cache documents when they keep several at a time in memory, in different windows. In this case, for very volatile data, it may be useful to have the browser automatically refresh the window when its data expires.
+
+p (<a name="4" href="Overview.html"> design issues</a> )&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="https://info.cern.ch/WWW/disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/Caching.html">info.cern.ch/hypertext/WWW/DesignIssues/Caching.html</a>
+ addClass copyNote

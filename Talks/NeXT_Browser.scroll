@@ -1,0 +1,28 @@
+title (No title)
+../site.scroll
+
+h1 On the NeXT
+
+p The prototype browser/editor was written for the NeXT machine, using the NeXTStep human intreface software.
+
+p Why the NeXT for prototyping?
+
+ul
+ li Large reusability of NeXT Human Interface libraries using Objective-C
+ li Much higher functionality than Motif, for example
+ li Fast prototyping with the Interface Buildier
+
+p Functionality of prototype:
+
+ul
+ li Full Browser with keyword search, backtracking, etc
+ li Editing and link creation
+ li File, NNTP and HTTP protocols supported.
+ li Import/exprort of HTML, RTF and plain ascii files. Style sheets.
+ li <a name="2" href="https://info.cern.ch/hypertext/WWW/next/WorldWideWeb.html">(More...)</a>
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/WWW/Talks/Authors.html">TBL, RC Feb 1991</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Talks/NeXT_Browser.html">info.cern.ch/hypertext/WWW/Talks/NeXT_Browser.html</a>
+ addClass copyNote

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>CommandLine -- /LineMode</title>
+ <script>/* This HTML was generated from CommandLine.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/CommandLine.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The syntax is:">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="CommandLine -- /LineMode">
+ <meta property="og:description" content="The syntax is:">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="CommandLine.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Command line syntax</h1>
+<p id="particle9" class="scrollParagraph">The syntax is:</p>
+<pre>		www [options]  [docaddress [keywords]]</pre>
+<p id="particle13" class="scrollParagraph">With no arguments, the <a name="1" href="QuickGuide.html">www</a> shell command allows you to browse from the system default page, /usr/local/lib/WWW/default.html.</p>
+<p id="particle15" class="scrollParagraph">Options should be specified before other arguments. Currently available options are:-</p>
+<dl id="particle17" ><dt id="particle0" >-n</dt>
+<dd id="particle1" >Non-interactive mode. Outputs the formatted document to the standard output, then exits. Pages are delimited with form feed (FF) characters.</dd>
+<dt id="particle2" ><a name="4">-</a></dt>
+<dd id="particle3" >A minus sign with no trailing characters indicates that the program will accept <a name="3" href="http://info.cern.ch/hypertext/WWW/MarkUp/MarkUp.html">HTML format</a> input from the standard input. This allows www to be used as a filter from html to plain text for example. Relative links in the input are parsed as though the address of the document was that of the home page (or docaddress if specified). Implies non-interactive mode.</dd>
+<dt id="particle4" ><a name="7">-listrefs</a></dt>
+<dd id="particle5" >Implies non-interactive. Adds a list of the addresses of all documents references to the end.</dd>
+<dt id="particle6" >-pn</dt>
+<dd id="particle7" >where n is a number, specifies the page length. Without a number, makes the page length infinite. Default is 24.</dd>
+<dt id="particle8" ><a name="5">-source</a></dt>
+<dd id="particle9" >Display the original source of a document instead of parsing it. Has effect for HTML from w3 servers, and news articles. (v1.2a or later)</dd>
+<dt id="particle10" >-v</dt>
+<dd id="particle11" >Verbose mode: Gives a running commentary on the program's attempts to read data in various ways.</dd>
+<dt id="particle12" >-wn</dt>
+<dd id="particle13" >where n is a number, specifies the page width in columns. The default is 78, 79 or 80 depending on the system. (v1.0 or later)</dd>
+<dt id="particle14" >-na</dt>
+<dd id="particle15" >Hides anchor positions in the text. Useful, when printing out the document.</dd>
+<dt id="particle16" ><a name="2">-a format</a></dt>
+<dd id="particle17" >Specifies the printf-style format string to be used when printing references. Must contain the two characters "%d" where the numbers should occur. Be sure to escape or quote any special characters you use. For example under unix:</dd></dl>
+<pre>				www -a \&lt;%d\&gt;
+				www -a " (Type %d)"</pre>
+<p id="particle21" class="scrollParagraph">If present, the next argument (docaddress) is the<a name="6" href="http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html"> hypertext address</a> , of the document at which you want to start browsing. You may want to define an alias for www followed by name of your favourite index.</p>
+<p id="particle23" class="scrollParagraph">Any further command line arguments are taken as keywords. The first argument must refer to an index in this case. The index is searched for entries matching the keywords, and a list of matching entries is displayed.</p>
+<address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/CommandLine.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/CommandLine.html</a></p>
+</body>
+</html>

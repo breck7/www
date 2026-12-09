@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Commands -- /LineMode</title>
+ <script>/* This HTML was generated from Commands.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Commands.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="The following commands are available at the prompt withina name=1 href=QuickGuide.html www/a">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Commands -- /LineMode">
+ <meta property="og:description" content="The following commands are available at the prompt withina name=1 href=QuickGuide.html www/a">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Commands.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Commands</h1>
+<p id="particle9" class="scrollParagraph">The following commands are available at the prompt within<a name="1" href="QuickGuide.html"> www</a> . Some are disabled when not applicable. All commands may be abbreviated. Case is not significant.</p>
+<dl id="particle11" ><dt id="particle0" ><a name="8">Help</a></dt>
+<dd id="particle1" >Gives a list of available commands depending on the context, the version number of the www program, and the<a name="4" href="http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html"> hypertext address</a> , (or UDI) of the document you are reading.</dd>
+<dt id="particle2" >&lt.Return&gt.</dt>
+<dd id="particle3" >Just hitting Return displays the next page of the current document.</dd>
+<dt id="particle4" >&lt.number&gt.</dt>
+<dd id="particle5" >Typing a number by itself follows the corresponding reference from the currently displayed document.</dd>
+<dt id="particle6" >Find keywords</dt>
+<dd id="particle7" >Queries the current index with the supplied keywords (separated by blanks). The interpretation of the keywords depends on the particular information server you're looking at. In most cases, it will search a database for entries matching the keywords, and will display the results with possibly links to further details. For more complex queries, instructions should be present in the cover page. The "Find" command can be omitted if the first keyword does not conflict with another www command.</dd>
+<dt id="particle8" >Back</dt>
+<dd id="particle9" >Goes back to the document you were reading before.</dd>
+<dt id="particle10" >Home</dt>
+<dd id="particle11" >Goes back to the first document you were reading.</dd>
+<dt id="particle12" >Recall</dt>
+<dd id="particle13" >Without a parameter, gives a numbered list of the documents you have visited. To select one, type "Recall" followed by the number.</dd>
+<dt id="particle14" ><a name="2">List</a></dt>
+<dd id="particle15" >Gives a numbered list of the links from the current document, giving the title of the target documents (or addresses if no title). To follow a link, type the number by itself as above.</dd>
+<dt id="particle16" >Next, Previous</dt>
+<dd id="particle17" >Goes to the next or previous document in the list of pointers from the document that led to the current one. This is better explained with an example: suppose you are reading a document which looks like a menu, and you want to read all entries in turn. You first type "1" to read the first referred document (by following the first link), and then you type "next" or just "n" to read the next one from the menu, without actually coming back to the menu and typing "2", etc.</dd>
+<dt id="particle18" >Go &lt.address&gt.</dt>
+<dd id="particle19" >Goes to the document represented by the given<a name="5" href="http://info.cern.ch/hypertext/WWW/Addressing/Addressing.html"> hypertext address</a> , which is interpreted relatively to the current document.</dd>
+<dt id="particle20" >Up, Down</dt>
+<dd id="particle21" >Scrolls up or down one page in the current document.</dd>
+<dt id="particle22" ><a name="6">Source</a></dt>
+<dd id="particle23" >Followed by another command, causes raw source to be generated for that command. Useful for printing postscript files without formatting, with SOURCE PRINT. See <a name="7" href="SourceExamples.html">examples</a> .</dd>
+<dt id="particle24" >Top, Bottom</dt>
+<dd id="particle25" >Goes to the top or the bottom of the current document.</dd>
+<dt id="particle26" >Verbose</dt>
+<dd id="particle27" >Toggles verbose mode (for maintenance purposes).</dd>
+<dt id="particle28" >Quit</dt>
+<dd id="particle29" >Leaves the application.</dd></dl>
+<p id="particle13" class="scrollParagraph">On Unix versions, the following extra commands are available:</p>
+<dl id="particle15" ><dt id="particle0" >Print</dt>
+<dd id="particle1" >Prints the current document, without the numbered document references. A background www is launched to do that, and its output is piped to the command defined by the environment variable WWW&#95;PRINT&#95;COMMAND ("lpr" by default).</dd>
+<dt id="particle2" >&gt. file, &gt.&gt. file</dt>
+<dd id="particle3" >Saves or appends the current document to the given file, without the numbered document references. A background www is launched to do that.</dd>
+<dt id="particle4" >| command</dt>
+<dd id="particle5" >Pipes the current document to the given command, without the numbered document references. A background www is launched to do that.</dd>
+<dt id="particle6" >! command</dt>
+<dd id="particle7" >Executes the given shell command without leaving www.</dd>
+<dt id="particle8" >CD (or LCD) directory</dt>
+<dd id="particle9" >Changes the local working directory. "! cd directory" won't do this because it applies to a subshell.</dd></dl>
+<address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle20" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Commands.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Commands.html</a></p>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Macros -- /Project</title>
+ <script>/* This HTML was generated from Macros.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Macros.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="These are macros which make it less tedious to program in portable C. They are defined in a name=1">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Macros -- /Project">
+ <meta property="og:description" content="These are macros which make it less tedious to program in portable C. They are defined in a name=1">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Macros.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Macros used in W3 code</h1>
+<p id="particle9" class="scrollParagraph">These are macros which make it less tedious to program in portable C. They are defined in <a name="13" href="https://info.cern.ch/hypertext/WWW/Implementation/HTUtils.h">HTUtils.h</a>. See <a name="11" href="Language.html">Language features</a>.</p>
+<ul id="particle11" ><li id="particle0" ></li></ul>
+<h2 id="particle13" ><a name="5">ARGS1</a></h2>
+<p id="particle15" class="scrollParagraph">Generates the format parameter list for a function heading. Expands to either an ANSI or non-ANSI argument declaration list. Note in order to do this, it has to take one argument for the type and one for the argument name. This is messy but necessary. See example, also NOARGS, <a name="8" href="#1">PARAMS</a>.</p>
+<h2 id="particle17" ><a name="9">ARGS</a>2</h2>
+<p id="particle19" class="scrollParagraph">As <a name="6" href="#5">ARGS1</a>, macros ARGS2, ARGS3 etc up to ARGS9 generate arguments lists for function headings with different numbers of arguments. See also NOARGS, <a name="7" href="#1">PARAMS</a>.</p>
+<h2 id="particle21" ><a name="10">CONST</a></h2>
+<p id="particle23" class="scrollParagraph">This is used instead of the keyword "const" which does not exist in K&R C. It expands to const when using ANSI C, otherwise nothing.</p>
+<h2 id="particle25" ><a name="3">NOARGS</a></h2>
+<p id="particle27" class="scrollParagraph">Generates the argument list for a function header with no arguments.. See also ARGS1, NOPARAMS.</p>
+<h2 id="particle29" >NOPARAMS</h2>
+<p id="particle31" class="scrollParagraph">This is used to generate the formal parameter list in a function declaration having no parameters. It expands to (void) for ANSI C and () for non-ANSI. See also: <a name="2" href="#1">PARAMS</a></p>
+<h2 id="particle33" ><a name="1">PARAMS</a></h2>
+<p id="particle35" class="scrollParagraph">Define formal parameter list in function declaration. The normal ANSI function header is given enclosed in DOUBLE parentheses. This causes the whole list to be replaced with just () when a non-ANSI compiler is used. See also: <a name="4" href="#3">NOPARAMS</a></p>
+<h2 id="particle37" >StrAllocCopy</h2>
+<p id="particle39" class="scrollParagraph">This is a safe string assignment function. It takes as arguments two pointers. If the first is non-zero, it frees the block it points to. It then allocates a block of size sufficient for the zero-terminated string pointed to by the second, and assigns the first pointer to point to that block. Implemented nowadays in terms of a function. Note that unlike teh function, StrAllocCopy takes its first pointer by name not address (p, not &p).</p>
+<p id="particle41" class="scrollParagraph">(Part of <a name="12" href="Coding.html">style guide</a>)</p>
+<p id="particle43" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle48" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Macros.html">info.cern.ch/hypertext/WWW/Project/Macros.html</a></p>
+</body>
+</html>

@@ -1,0 +1,30 @@
+title Language -- /Project
+../site.scroll
+
+h1 Language features
+
+p Code to be common shared code must (unfortunately!) be written in C, rather than any objective C or C++, to ensure maximum portability. This section does not apply to code written for specific platforms.
+
+p C code must compile under either a conforming ANSI C compiler OR an original Kernighan & Ritchie C compiler. Therefore, the &#95;&#95;STDC&#95;&#95; macro must be used to select alternative code where necessary.. (<a name="1" href="https://info.cern.ch/hypertext/WWW/Project/Ex&#95;Heading.html"> example</a> )
+
+p Code should compile without warnings under an ANSI C compiler such as gcc with all warnings enabled.
+
+dl
+ dt Parameters and Arguments
+ dd The <a name="3" href="Macros.html#1">PARAMS(()) macro</a> is used to give a format parameter list in a declataion so that it will be suppressed if the compiler is not standard C - see <a name="4" href="https://info.cern.ch/hypertext/WWW/Project/Ex&#95;Heading.html">example</a> .. The ARGS1 macro is for the declaration of the implementation, taking first the type then the argument name. For n arguments, macros <a name="5" href="Macros.html#9">ARGn</a> exists taking 2n arguments each.
+ dt #endif
+ dd Do put the ending condition in a comment. Don't put it as code - it won't pass all compilers.
+ dt #elif
+ dd Don't use it. Basic cpp doesn't know it.
+ dt #preprocessor statements
+ dd DON'T indent any preprocessor statements. They must (for some compilers) begin in column 1.
+ dt const
+ dd This keyword does not exist in K&R C, so use the macro <a name="6" href="Macros.html#10">CONST</a> which expands to "const" under standard C and nothing otherwise. -- See HTUtils.h
+
+p (part of: <a name="2" href="Coding.html">style guide</a> ) &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Project/Language.html">info.cern.ch/hypertext/WWW/Project/Language.html</a>
+ addClass copyNote

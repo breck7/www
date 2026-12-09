@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>(No title)</title>
+ <script>/* This HTML was generated from UsingNFS.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/UsingNFS.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="If you have NFS access to a machine which has the software already installed, then mounting that dis">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="(No title)">
+ <meta property="og:description" content="If you have NFS access to a machine which has the software already installed, then mounting that dis">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="UsingNFS.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Using NFS</h1>
+<p id="particle9" class="scrollParagraph">If you have NFS access to a machine which has the software already installed, then mounting that disk may be the preferable alternative, as it will save disk space and ease upgrade management.At CERN, the files are currently stored on cernvax. In order to get access, you will need to have the host name of your machine put into a table by the cernvax system manager. When you have done this, su root in your NeXT, and edit /etc/fstab to contain the line with cernvax/userd as in the following example:</p>
+<pre>#
+# NOTE: This file is never consulted if NetInfo is running. It is only
+# used during bootstrap.
+#
+/dev/sd0a / 4.3 rw,noquota,noauto 0 1
+cernvax:/userd /Net nfs rw,bg,net 0 0</pre>
+<p id="particle13" class="scrollParagraph">Then, you must give the commands</p>
+<pre>		niload fstab . &lt;/etc/fstab
+		mount cernvax:/userd</pre>
+<p id="particle17" class="scrollParagraph">in order to get access. Your directory browser should now be able to see the directory /private/Net/cernvax/userd/tbl/hypertext/WWW/NeXT/Implementation. In the shell, still as root, you can now link the <a name="1" href="Installation.html#4">application</a> and WWW <a name="2" href="Installation.html#5">subdirectory</a> across to your own directories omitting the "tar" step. The commands are (omit the mkdir if you already have /LocalApps)</p>
+<pre>
+mkdir /LocalApps
+ln -s /private/Net/cernvax/userd/tbl/hypertext/WWW/NeXT/Implementation/WorldWideWeb.app /LocalApps</pre>
+<p id="particle21" class="scrollParagraph">Now go on to the <a name="3" href="Installation.html#6">personal setup</a> .</p>
+<p id="particle23" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle28" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/NeXT/UsingNFS.html">info.cern.ch/hypertext/WWW/NeXT/UsingNFS.html</a></p>
+</body>
+</html>

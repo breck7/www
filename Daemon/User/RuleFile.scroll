@@ -1,0 +1,42 @@
+title RuleFile -- /User
+../../site.scroll
+
+h1 The Rule File
+
+p The rule file defines how the server will translate a request into an actual filename. It allows one to provide an extra level of name mapping above that given by links in the file system. It allows, for example, out of date names to mapped onto their more recent counterparts.
+
+p The rule file also allows access to be restricted. This is essential, to prevent, for example, unauthorized access to your password file.
+
+p By default, the rule file /etc/httpd.conf is loaded, unless specified otherwise with the -R or -r <a name="1" href="CommandLine.html#5">options</a> .
+
+p See <a name="3" href="RuleExamples.html">example rule files</a> .
+
+h2 <a name="2">Format</a>
+
+p [The format changed for version 0.2] Each line consists of an operation code and one or two parameters, referred to as the template and the result. Anything on a line after and including a hash sign (#) is ignored, as are empty lines.
+
+p The operation codes are as follows
+
+dl
+ dt map template result
+ dd If the address matches the template, use the result string from now on for future rules.
+ dt pass template
+ dd If the address maches the template, use it as it is, porocessing no further rules.
+ dt fail template
+ dd If the address matches the template, prohibit access, processing no futher rules.
+
+p The template string may contain at most one wildcard asterisk ("&#42;"). The result string may have one wildcard only if the template has one.
+
+p When matching,
+
+ul
+ li Rules are scanned from the top of the file to the bottom.
+ li If a request matches a "map" template exactly, the result string is used from then on.
+ li If the request maches a "map" template with wildcard, then the text of the request which matches the wildcard is inserted in place of the wildcard in the result string to form the translated request. If the result string has no wildcard, it is used as it is.
+ li When a substitution takes place, the rule scan continues with the next rule using the new string in place of the request.
+
+html <address><a name="0" href="https://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Daemon/User/RuleFile.html">info.cern.ch/hypertext/WWW/Daemon/User/RuleFile.html</a>
+ addClass copyNote

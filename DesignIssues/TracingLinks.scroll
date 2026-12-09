@@ -1,0 +1,20 @@
+title TracingLinks -- /DesignIssues
+../site.scroll
+
+h1 Tracing Links
+
+p A form of search in a hypertext base involves tracing the links between given nodes. For example, to find a module suitable for connecting a decstation to SCSI, one might try finding paths between a document on decstations and a document on SCSI. This is similar to relevance feedback in index searching.
+
+p Tracing is made more powerful by using <a name="1" href="Topology.html#4">typed links</a>. In that case, one could perform semantic searches for all document written by people who were part of the same organisation as the author of this one, for example. This can use node typing as well.
+
+p When using link tracing, documents take over from keywords.
+
+p See <a name="2" href="https://info.cern.ch/hypertext/WWW/DesignIssues/Preece.html">Scott Preece's vision</a>.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/DesignIssues/TracingLinks.html">info.cern.ch/hypertext/WWW/DesignIssues/TracingLinks.html</a>
+ addClass copyNote

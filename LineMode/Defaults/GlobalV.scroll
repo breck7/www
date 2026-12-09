@@ -1,0 +1,22 @@
+title GlobalV -- /Defaults
+../../site.scroll
+
+h1 Global Variables under VM/CMS
+
+p (These are the equivalent of <a name="0" href="EnvVariables.html">environment variables</a> under unix.)
+
+p A particular GLOBALV table (CENV) is used to hold the C environment. The command to set a variable VVVV to a value XXXX is
+
+html
+ <pre>		GLOBALV SELECT CENV SET VVVV XXXX</pre>
+
+p for example
+
+html
+ <pre>		GLOBALV SELECT CENV SET WWW_HOME http://info.cern.ch/junk.html</pre>
+
+p Beware of the fact that CMS puts everything into upper case. It is not obvious how to get around this problem without writing a little REXX exec to do what you want.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/GlobalV.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/GlobalV.html</a>
+ addClass copyNote

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>Anchors -- /Architecture</title>
+ <script>/* This HTML was generated from Anchors.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/Anchors.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Anchors represent parts of graphic objects which may be the sources or destinations of links. Here f">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="Anchors -- /Architecture">
+ <meta property="og:description" content="Anchors represent parts of graphic objects which may be the sources or destinations of links. Here f">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="Anchors.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Anchors</h1>
+<p id="particle9" class="scrollParagraph">Anchors represent parts of graphic objects which may be the sources or destinations of links. Here follows a general description of thir implementation in the <a name="2" href="BrowserOverview.html">WWW architecure</a>. (See <a name="3" href="../Terms.html#anchor">definition</a>)</p>
+<p id="particle11" class="scrollParagraph">An anchor be the source of no, one, or many <a name="4" href="../Terms.html#link">links</a>. It has one "main" link for the (common) case in which it is the source for one link. (In the w3 software, only the main link is normally used - jan 92)</p>
+<p id="particle13" class="scrollParagraph">An anchor may be the destination of no, one, or many links. The anchor module stores all links known by the program, and so in fact manages a copy of a small part of the web.</p>
+<p id="particle15" class="scrollParagraph">There are two types of anchors: Parenet anchors and child anchors.</p>
+<h2 id="particle17" >Parent anchors</h2>
+<p id="particle19" class="scrollParagraph">These represent whole documents. Every <a name="1" href="BrowserOverview.html#14">graphic object</a> has an associated parent anchor. Associated with a parent anchor is data including:</p>
+<ul id="particle21" ><li id="particle0" >The title of the associated document, if known. This allows the document's title to be displayed in lists of previous nodes visited, etc., even when the document itself has been freed.</li>
+<li id="particle1" >A flag as to whether the document is an index.</li>
+<li id="particle2" >The address of the document. When a new anchor is created, the code ensures that if an anchor with that address already exists, that that anchor is returned instead, so no duplicates can exist.</li>
+<li id="particle3" >A list of children</li></ul>
+<h2 id="particle23" >Child anchors</h2>
+<p id="particle25" class="scrollParagraph">These represent parts of documents. The graphic object stores the correlation between the id of the anchor and the actual space (time) shape which is referred to. Child anchors contain</p>
+<ul id="particle27" ><li id="particle0" >A pointer to the parent.</li></ul>
+<dl id="particle29" ><dt id="particle0" ></dt></dl>
+<p id="particle31" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle36" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Architecture/Anchors.html">info.cern.ch/hypertext/WWW/Architecture/Anchors.html</a></p>
+</body>
+</html>

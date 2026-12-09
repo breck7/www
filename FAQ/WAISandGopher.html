@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>WAISandGopher -- /FAQ</title>
+ <script>/* This HTML was generated from WAISandGopher.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/WAISandGopher.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Whats the difference betwen W3 and WAIS? Whats the difference between W3 and Gopher? Why invent ye">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="WAISandGopher -- /FAQ">
+ <meta property="og:description" content="Whats the difference betwen W3 and WAIS? Whats the difference between W3 and Gopher? Why invent ye">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="WAISandGopher.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >W3 vs WAIS and Gopher</h1>
+<h2 id="particle9" >Question</h2>
+<p id="particle11" class="scrollParagraph">What's the difference betwen W3 and WAIS? What's the difference between W3 and Gopher? Why invent yet another system? Which one should I use?</p>
+<h2 id="particle13" >The data model</h2>
+<p id="particle15" class="scrollParagraph">W3 is comparable to both <a name="3" href="https://info.cern.ch/hypertext/Products/WAIS/Overview.html">WAIS</a> and <a name="4" href="https://info.cern.ch/hypertext/Products/Gopher/Overview.html">Gopher</a> , in that it is a client-server information system running over the internet. There is a difference in the data models. The W3 model is that everything (document, menu, index etc) is represented to the user as a hypertext (hypermedia) object. There two <a name="8" href="../Terms.html#navigation">navigation</a> operations are available to the user: to follow a link or to send a query to a server. Only certain documents are flagged as having a search facility, and not all documents have links, but some documents have both. That's a pretty simple model, and results in a pretty simple user interface.</p>
+<p id="particle17" class="scrollParagraph">Two neat things fall out of this model. One is that it turns out that almost all other information systems can be represented in terms of W3 documents. A W3 user can interrogate WAIS indexes (<a name="5" href="http://info.cern.ch:8001/microworld.media.mit.edu:8000/POETRY?">example</a>) and Gopher servers (<a name="6" href="https://info.cern.ch/hypertext/DataSources/bySubject/Overview.html#weather">example</a>). This comes from the flexibility of the W3 model to describe other structures. A WAIS database is a searchable document. The hit-list returned by a WAIS server (or any other query engine) is a hypertext document with links to the documents found. Gopher menus (or any other hierarchical menu system, including a file system) are represented as lists of items linked to other objects. The W3 system has an open <a name="2" href="../Addressing/Addressing.html">addressing scheme</a> allowing links to be made to any objects on W3, WAIS, Gopher, FTP, NFS, or Network News servers.</p>
+<p id="particle19" class="scrollParagraph">This flexibility has allowed lots of different kinds of data to be put on-line by writing a <a name="1" href="../Provider/Overview.html#14">simple script</a> to generate a hypertext "view" of the database.</p>
+<p id="particle21" class="scrollParagraph">The hypertext model, then, is flexible. It is also powerful as a communications medium. To author a document in hypertext is to communicate better. It allows one to put in a <a name="7" href="../Terms.html#link">link</a> whenever the reader might need <a name="9" href="../WhatIs.html">background information</a> .</p>
+<h2 id="particle23" >WAIS without links</h2>
+<p id="particle25" class="scrollParagraph">You miss the links in WAIS in two ways. One is when you are looking for an index. You can't follow links from an overview page to "browse" through different indexes. You can only use a master index (the directory of sources) to find indexes. The other way is that when you have retrieved something, whether part of the FORTRAN manual or part of a mail discussion, you get it in isolation. You can't follow links from that document to related documents.</p>
+<h2 id="particle27" >Gopher without text</h2>
+<p id="particle29" class="scrollParagraph">A Gopher menu is a dry list of items. Each line has 80 characters in which to describe an option. In practice, to communicate with the reader, one needs the full power of text formatting in a number of styles. A plain list turns out to be relatively infrequently used when the author or the program generating the document has a choice. Note that the "Panda" project adds some plain text to Gopher menus, but this is only a small step toward the flexible blending of links and text which is hypertext.</p>
+<h2 id="particle31" >Group work</h2>
+<p id="particle33" class="scrollParagraph">The second big difference is that W3 is designed to include collaborative authoring (CSCW) so that groups can share information, rather than simply individuals disseminate it. We only have a first stab at this on the NeXT platform, as we were overtaken by the web's success in dissemination mode.</p>
+<h2 id="particle35" >Deployment levels</h2>
+<p id="particle37" class="scrollParagraph">The W3 software is not (May 92) as deeply deployed as WAIS and Gopher software. This is basically because it takes more time to write a hypertext client than a menu or query client. (Also, because the initial W3 instigators are paid to work for the world of High-Energy Physics primarily).</p>
+<p id="particle39" class="scrollParagraph">However, the W3 world is growing very fast. There is widespread recognition that hypertext is essential for the next generation. It is planned to merge the W3 and Gopher systems, and there is no reason (apart from server simplicity and, perhaps, response time) why both of these systems could not use the WAIS protocol when it settles down.</p>
+<h2 id="particle41" >The Choice</h2>
+<p id="particle43" class="scrollParagraph">Bear in mind:</p>
+<ul id="particle45" ><li id="particle0" >A W3 client can read data from any other system.</li>
+<li id="particle1" >If you run a W3 server you can upgrade certain parts of the documentation to hypertext later.</li>
+<li id="particle2" >Hypertext is neat for representing existing data easily.</li></ul>
+<p id="particle47" class="scrollParagraph">So install W3 clients, and W3 servers. If you want to install a Gopher or WAIS server, fine: the W3 clients will access it. If you install a WAIS server, then you could install the W3-WAIS gateway locally to save bandwidth.</p>
+<p id="particle49" class="scrollParagraph">&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;</p>
+<address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+<hr>
+<p id="particle54" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/FAQ/WAISandGopher.html">info.cern.ch/hypertext/WWW/FAQ/WAISandGopher.html</a></p>
+</body>
+</html>

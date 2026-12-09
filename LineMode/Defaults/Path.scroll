@@ -1,0 +1,22 @@
+title Path -- /Defaults
+../../site.scroll
+
+h1 Unix "path"
+
+p This is the set of directories which the system looks in for executable files. You can find out what your path is by the command
+
+html
+ <pre>			echo $path</pre>
+
+p Normally the path is set by a command in your <a name="1" href="LoginScript.html">login shell script</a> . Remember that if you change your path, then you must type
+
+html
+ <pre>			rehash</pre>
+
+p so that the shell rebuilds the set of executable files which it will accept as commands.
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Path.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Path.html</a>
+ addClass copyNote

@@ -1,0 +1,48 @@
+title Hypertext Markup Language
+../../site.scroll
+
+h1 HyperText Markup Language
+
+h2 A Language for Transmission of Global Hyperdocuments.
+
+h3 Abstract
+
+p The World Wide Web project involves the processing of structured hypertext documents by diverse systems around the globe. The hypertext documents are represented as marked up text.
+
+h2 Specification
+
+p The HyperText Markup Language is defined in terms of the ISO 8879:1986, Standard Generalized Markup Language (SGML). The <a name="id8" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">SGML declaration and document type definition </a> specify the syntax and structure of HTML.
+
+h2 Implementors' Guide
+
+p This is intended as an introduction to the language and a guide to implementors. It does not comprise an integral part of the HTML specification.
+
+h3 Introduction
+
+p <a href="Text.html">Text and Markup</a> is an introduction to SGML text and markup as it applies to HTML. It should prepare you to read <a name="id10" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/html.dtd">the DTD</a>.
+
+h3 HTML by Example
+
+p The following sections describe the HyperText Markup language by example. They are organized in order of complexity, both for the human reader and the SGML processing application.
+
+dl
+ dt <a name="id2" href="recommended.html">Recommended</a>
+ dd Examples of how to write HTML that won't stress the processing software. Some things can't be done this way.
+ dt <a name="id3" href="complete.html">Complete</a>
+ dd Examples of all the constructs necessary to produce HTML documents.
+ dt <a name="id4" href="tolerated.html">Tolerated</a>
+ dd Examples of illegal constructs that are supported for historical reasons.
+ dt <a name="id6" href="deprecated.html">Deprecated</a>
+ dd Some quirks; these are legal SGML, but they are likely to break existing implementations (including the sample).
+ dt <a name="id7" href="errors.html">Errors</a>
+ dd These are just plain broken. Implementors should use these to bullet-proof their code.
+
+h2 A Partial Implementation
+
+p The <a name="id11" href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/libHTML.tar.Z">libHTML software distribution</a> provides the primitive SGML reading functions that you can use to build a conforming implementation.
+
+p This software is written in ANSI C (with some accomodataions for K&amp;R compilers). It supports the lexical constructs demonstrated in <a name="id12" href="supported.html">HTML Extremes</a>.
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/Connolly/MarkUp.html">info.cern.ch/hypertext/WWW/MarkUp/Connolly/MarkUp.html</a>
+ addClass copyNote

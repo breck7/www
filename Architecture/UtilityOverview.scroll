@@ -1,0 +1,22 @@
+title UtilityOverview -- /Architecture
+../site.scroll
+
+h1 Utility modules
+
+dl
+ dt HTChunk
+ dd A module which manipulates flexibly arrays in memory. See <a name="1" href="https://info.cern.ch/hypertext/WWW/Implementation/HTChunk.h">header file</a>.
+ dt HTAtom
+ dd A module which generates unique 32-bit pointers representeing strings, for rapid comparison. See <a name="2" href="https://info.cern.ch/hypertext/WWW/Implementation/HTAtom.h">header file</a>.
+ dt HTList
+ dd A container object for other objects. See <a name="3" href="https://info.cern.ch/hypertext/WWW/Implementation/HTList.h">header file</a>.
+ dt HTFont
+ dd Definition of a font object. See <a name="4" href="https://info.cern.ch/hypertext/WWW/Implementation/HTFont.h">header file</a>. No code. Needs to be changed for different font systems.
+ dt HTTCP
+ dd General TCP-IP routines to be used in combination of the socket library. See <a name="5" href="https://info.cern.ch/hypertext/WWW/Implementation/HTTCP.h">header file</a>.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#11"> CBT</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Architecture/UtilityOverview.html">info.cern.ch/hypertext/WWW/Architecture/UtilityOverview.html</a>
+ addClass copyNote

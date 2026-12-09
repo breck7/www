@@ -1,0 +1,38 @@
+title W3 address syntax for Gopher documents
+../site.scroll
+
+h1 Gopher addressing
+
+p Gopher addresses indicate that the gopher protocol should be used to access the information. The Gopher protocol is a simple internet protocol similar to <a name="1" href="HTTPAddressing.html">HTTP</a> . It allows the transfer of menus or plain text files. (HTTP expresses both menus and plain text files as special cases of hypertext files). See the gopher protocol <a name="6" href="https://info.cern.ch/hypertext/Gopher/gopher&#95;protocol/protocol.rtf">notes</a> .
+
+p The syntax is, with [] indicating optional parts (see <a name="8" href="BNF.html#72">BNF</a> )
+
+html
+ <pre>		gopher:// hostname [: port ] [/gtype/ [selector] ] [ ? search ]</pre>
+
+p There should be no spaces. For example, the following are valid addresses:
+
+html
+ <pre>		gopher://gopher.micro.umn.edu:70
+ 		gopher://gopher.micro.umn.edu:70/1/
+ 		gopher://gopher.micro.umn.edu:70</pre>
+
+p The W3 address for a gopher item may be derived from the fields of a gopher menu line which has the format
+
+dl
+ dt <a name="4" href="BNF.html#43">host</a>
+ dd This is the name of the server in internet form. A numeric form (e.g. 128.141.201.74) may be used, by the domain name form (e.g. info.cern.ch) is preferred. The hostname is mandatory.
+ dt <a name="3" href="BNF.html#7">port</a>
+ dd This is a numeric port number. If a non-numeric string is used, it must be a defined service name. Note that as there is no central repository for service names (they are defined locaaly for each host), a service name is NOT an appropriate way to specify a port number for a hypertext address. If the port number is omitted the preceding colon must also be omitted. In this case, port number 70 is assumed.
+ dt <a name="7" href="BNF.html#70">gtype</a>
+ dd This is a gopher item type number, a (hopefully printable!) ASCII character. Currently these types are all ASCII decimal digit characters. Character "0" (hex 30) signifies a plain text file. Character "1" signifies a Menu. Character "7" signifies a searchable index. Character "8" should not be used in a W3 address: use <a name="2" href="TelnetAddressing.html">telnet addressing</a> instead. In general W3 terms, the type is the first part of the path. The rest of the path is the gopher selector string. The type field is a hint to the client as to how to represent the anchor, and how to follow it.
+ dt <a name="9" href="BNF.html#75">selector</a>
+ dd This is the string to be sent to the gopher server to identify the information required.
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;
+
+html <address><a name="0" href="http://info.cern.ch./hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/Addressing/GopherAddressing.html">info.cern.ch/hypertext/WWW/Addressing/GopherAddressing.html</a>
+ addClass copyNote

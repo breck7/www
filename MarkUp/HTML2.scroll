@@ -1,0 +1,36 @@
+title HTML2 -- /MarkUp
+../site.scroll
+
+html <address>Last Modified 10/6/92 by CTB</address>
+
+h1 Updates To HTML
+
+p In order to improve the functionality of the World Wide Web, the HyperText Markup Language must be tidied up, to allow it to be processed by generic SGML engines, and not just the WWW one.
+
+p The updated HTML will have a greater structure than the original version, including a header section, separate from the body.
+
+p This header section will allow the following tags:
+
+html
+ <pre>&lt;KEYWORDS&gt;...&lt;/KEYWORDS&gt;
+ &lt;TITLE&gt;...&lt;/TITLE&gt;
+ &lt;NEXTID ID="NNN"&gt;
+ &lt;ISINDEX&gt;</pre>
+
+p In the body section, the following tags will be recognised:
+
+html
+ <pre>&lt;A NAME="XXX" HREF="XXX" TYPE="XXX"&gt;...&lt;/A&gt;
+ &lt;PLAINTEXT&gt;
+ &lt;LISTING&gt;...&lt;/LISTING&gt;
+ &lt;P&gt;
+ &lt;H1&gt;...&lt;/H1&gt;, &lt;H2&gt;...&lt;/H2&gt;, &lt;H3&gt;...&lt;/H3&gt;, &lt;H4&gt;...&lt;/H4&gt;, &lt;H5&gt;...&lt;H5&gt;, &lt;H6&gt;...&lt;H6&gt;
+ &lt;ADDRESS&gt;...&lt;/ADDRESS&gt;
+ &lt;DL&gt;&lt;DT&gt;...&lt;DD&gt;...&lt;/DL&gt;
+ &lt;UL&gt;&lt;LI&gt;...&lt;/UL&gt;</pre>
+
+p &#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;&#95;<a name="0" href="http://info.cern.ch/hypertext/WWW/People.html#11"> CTB</a>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/HTML2.html">info.cern.ch/hypertext/WWW/MarkUp/HTML2.html</a>
+ addClass copyNote

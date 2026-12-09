@@ -1,0 +1,20 @@
+title Porting -- /LineMode
+../../site.scroll
+
+h1 Porting to a new machine
+
+p Read this secion if the browser has not already been ported to a binary-compatible machine.We assume you have a unix-like environment, including some sort of C (either Kernigan and Ritchie or ANSI) compiler, and a socket library supporting TCP/IP communications. The browser has been ported to many systems, and so you should not have much trouble with a new one.
+
+ul
+ li Make a new subdirectory under WWW/LineMode for your combination of machine and operating system.
+ li Copy the Makefile from another (similar) machine's subdirectory.
+ li Modify the Makefile as necessary to compile and install on your system. This involves selecting the compiler command, flags, etc, to be used, and specifying directory names. See the file Implementation/CommonMakefile which is included in the Makefile. Type "make" to generate an executable file.
+ li Mail the Makefile, and any other changes you found were necessary, back to us for the use of others. This is <a name="1" href="http://info.cern.ch/hypertext/Copyright.html">mandatory</a>
+
+p Now <a name="2" href="Installation.html#8">install the software</a> .
+
+html <address><a name="0" href="http://info.cern.ch/hypertext/TBL_Disclaimer.html">Tim BL</a></address>
+
+html <hr>
+p This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Porting.html">info.cern.ch/hypertext/WWW/LineMode/Defaults/Porting.html</a>
+ addClass copyNote

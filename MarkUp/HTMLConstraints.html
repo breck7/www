@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <title>HTML Design Constraints</title>
+ <script>/* This HTML was generated from HTMLConstraints.scroll by 📜 Scroll v180.5.0. https://scroll.surf */</script>
+ <style>@media print {.doNotPrint {display: none !important;}}</style>
+ <link rel="canonical" href="/HTMLConstraints.html">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="When designing the a name=0 href=https://info.cern.ch/hypertext/WWW/MarkUp/HTML.htmlHTML/a d">
+ 
+ <meta name="generator" content="Scroll v180.5.0">
+ <meta property="og:title" content="HTML Design Constraints">
+ <meta property="og:description" content="When designing the a name=0 href=https://info.cern.ch/hypertext/WWW/MarkUp/HTML.htmlHTML/a d">
+ <meta property="og:image" content="">
+ 
+ <link rel="source" type="application/git" title="Source Code Repository" href="HTMLConstraints.scroll">
+ 
+ <meta name="twitter:card" content="summary_large_image">
+ 
+</head>
+<body>
+<style>html, body { background: #fff; color: #000; }
+body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+h2 { font-size: 1.5em; margin: 0.83em 0; color: #000; }
+h3 { font-size: 1.17em; margin: 1em 0; color: #000; }
+h4 { font-size: 1em; margin: 1.33em 0; color: #000; }
+h5 { font-size: 0.83em; margin: 1.67em 0; }
+h6 { font-size: 0.67em; margin: 2.33em 0; }
+p, .scrollParagraph { margin: 1em 0; text-align: left; }
+a { color: #00e; text-decoration: underline; }
+dl, ul, ol { margin: 1em 0; }
+dd { margin-left: 40px; }
+ul, ol { padding-left: 40px; }
+pre { font-family: monospace; margin: 1em 0; }
+address { font-style: italic; }
+.copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+.copyNote a { color: #555; }</style>
+<h1 id="particle7" >Design Constraints</h1>
+<p id="particle9" class="scrollParagraph">When designing the <a name="0" href="https://info.cern.ch/hypertext/WWW/MarkUp/HTML.html">HTML</a> document type, consideration was given to a certain simplicity in order to allow many browsers and hopefully editors to be developed on many platforms.</p>
+<h2 id="particle11" >Lack of nesting</h2>
+<p id="particle13" class="scrollParagraph">Many text editing systems (Microsoft Word, The NeXT text object, the Mac text object, etc) handle text in a variety of styles but do not have any concept of nestable structure in the SGML sense.</p>
+<p id="particle15" class="scrollParagraph">The constraint here is therefore that HTML be able to be mapped into a sequence of paragraphs of styled text, and that if that text is edited that the editor should be able to map the sequence of styles back onto a sequence of elements in a well-defined way. This allows some limited trivial nesting (eg LI within UL) but no general nesting, as a finite and small set of styles is used. In particular, the styles are not parameterized by the nesting level.</p>
+<h2 id="particle17" >Logical Markup</h2>
+<p id="particle19" class="scrollParagraph">It is required that HTML be a common language between all platforms. This implies no device-specific markup, or anything which requires control over fonts or colors, for example. This is in keeping with the SGML ideal.</p>
+<hr>
+<p id="particle22" class="copyNote">This is a Scroll copy of <a href="https://info.cern.ch/hypertext/WWW/MarkUp/HTMLConstraints.html">info.cern.ch/hypertext/WWW/MarkUp/HTMLConstraints.html</a></p>
+</body>
+</html>
