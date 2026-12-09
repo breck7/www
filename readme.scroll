@@ -1,0 +1,55 @@
+title The World Wide Web project
+description A Scroll copy of the first web page, The World Wide Web project, by Tim Berners-Lee at CERN.
+permalink index.html
+buildHtml
+openGraphImage og.png
+metaTags
+
+h1 World Wide Web
+
+The WorldWideWeb (W3) is a wide-area <a href="https://info.cern.ch/hypertext/WWW/WhatIs.html">hypermedia</a> information retrieval initiative aiming to give universal access to a large universe of documents.
+
+Everything there is online about W3 is linked directly or indirectly to this document, including an <a href="https://info.cern.ch/hypertext/WWW/Summary.html">executive summary</a> of the project, <a href="https://info.cern.ch/hypertext/WWW/Administration/Mailing/Overview.html">Mailing lists</a> , <a href="https://info.cern.ch/hypertext/WWW/Policy.html">Policy</a> , November's <a href="https://info.cern.ch/hypertext/WWW/News/9211.html">W3 news</a> , <a href="https://info.cern.ch/hypertext/WWW/FAQ/List.html">Frequently Asked Questions</a> .
+
+dl
+ dt <a href="https://info.cern.ch/hypertext/DataSources/Top.html">What's out there?</a>
+ dd Pointers to the world's online information,<a href="https://info.cern.ch/hypertext/DataSources/bySubject/Overview.html"> subjects</a> , <a href="https://info.cern.ch/hypertext/DataSources/WWW/Servers.html">W3 servers</a>, etc.
+ dt <a href="https://info.cern.ch/hypertext/WWW/Help.html">Help</a>
+ dd on the browser you are using
+ dt <a href="https://info.cern.ch/hypertext/WWW/Status.html">Software Products</a>
+ dd A list of W3 project components and their current state. (e.g. <a href="https://info.cern.ch/hypertext/WWW/LineMode/Browser.html">Line Mode</a> ,X11 <a href="https://info.cern.ch/hypertext/WWW/Status.html#35">Viola</a> , <a href="https://info.cern.ch/hypertext/WWW/NeXT/WorldWideWeb.html">NeXTStep</a> , <a href="https://info.cern.ch/hypertext/WWW/Daemon/Overview.html">Servers</a> , <a href="https://info.cern.ch/hypertext/WWW/Tools/Overview.html">Tools</a> ,<a href="https://info.cern.ch/hypertext/WWW/MailRobot/Overview.html"> Mail robot</a> ,<a href="https://info.cern.ch/hypertext/WWW/Status.html#57"> Library</a> )
+ dt <a href="https://info.cern.ch/hypertext/WWW/Technical.html">Technical</a>
+ dd Details of protocols, formats, program internals etc
+ dt <a href="https://info.cern.ch/hypertext/WWW/Bibliography.html">Bibliography</a>
+ dd Paper documentation on W3 and references.
+ dt <a href="https://info.cern.ch/hypertext/WWW/People.html">People</a>
+ dd A list of some people involved in the project.
+ dt <a href="https://info.cern.ch/hypertext/WWW/History.html">History</a>
+ dd A summary of the history of the project.
+ dt <a href="https://info.cern.ch/hypertext/WWW/Helping.html">How can I help</a> ?
+ dd If you would like to support the web..
+ dt <a href="https://info.cern.ch/hypertext/README.html">Getting code</a>
+ dd Getting the code by<a href="https://info.cern.ch/hypertext/WWW/LineMode/Defaults/Distribution.html"> anonymous FTP</a> , etc.
+
+---
+
+p This is a Scroll copy of the first web page. <a href="https://info.cern.ch/hypertext/WWW/TheProject.html">Original at info.cern.ch</a>
+ addClass copyNote
+
+css
+ html, body { background: #fff; color: #000; }
+ body { margin: 8px; padding: 0; font-family: "Times New Roman", Times, serif; font-size: 16px; line-height: normal; }
+ h1 { font-size: 2em; font-weight: bold; margin: 0.67em 0; color: #000; }
+ p { margin: 1em 0; }
+ a { color: #00e; text-decoration: underline; }
+ dl { margin: 1em 0; }
+ dd { margin-left: 40px; }
+ .copyNote { margin-top: 2em; font-size: 0.85em; color: #555; }
+ .copyNote a { color: #555; }
+
+// Procedures
+// Build: from this folder run `node /Users/breck/scroll/scroll.js build`. It writes index.html.
+// Source: copied from https://info.cern.ch/hypertext/WWW/TheProject.html (the first web page). CERN made the WWW public domain. Fetch it with `curl -k` (its TLS certificate has expired). Relative links were made absolute: pages under /hypertext/WWW/, and ../DataSources/... and ../README.html under /hypertext/. The original's stray closing </A> after "etc." was dropped.
+// Inline links use raw <a> tags because Scroll's inline URL syntax shows the URL itself as the link text.
+// OG image: og.png is a 1200x630 headless Chrome screenshot of index.html (no remote assets).
+// Style: plain browser defaults (Times, blue underlined links) to match the original. No external fonts or CDNs.
